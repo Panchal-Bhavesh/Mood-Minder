@@ -1,0 +1,121 @@
+.viewActivityheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+    margin-left: 250px;
+}
+
+.viewActivityh {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* position: absolute;
+    left: 650px;
+    margin-top: 50px; */
+}
+
+.viewActivityh .viewActivity-text {
+    color: var(--primary-color);
+}
+
+.vr_viewActivity_line1 {
+    width: 230px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_viewActivity_line2 {
+    width: 230px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 880px;
+    top: 70px; */
+}
+
+.container_viewActivity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 800px;
+    height: 550px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    background-color: white;
+    margin: auto;
+    margin-top: 30px;
+    margin-left: 575px;
+    /* position: absolute;
+    margin-top: 115px;
+    margin-left: 335px; */
+}
+
+.row_viewActivity {
+    /* position: absolute; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.col-1_viewActivity img {
+    /* margin-top: 135px; */
+    inline-size: 250px;
+    margin-right: 70px;
+    /* margin-left: 100px; */
+    /* position: absolute;
+    top: 100px;
+    right: 80px; */
+}
+
+.col-2_viewActivity {
+    display: flex;
+    /* align-items: center; */
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 70px;
+    gap: 50px;
+    /* padding: 0 100px; */
+    /* margin-left: 20px;
+    margin-top: 100px; */
+    /* margin-bottom: 30px; */
+}
+
+.viewActivity-btn {
+    border-radius: 50px;
+    display: block;
+    width: fit-content;
+    border: none;
+    background-color: #0e2ab2;
+    color: white;
+    padding: 6px 50px;
+    cursor: pointer;
+    margin-top: 25px;
+}
+
+.viewActivity-btn:hover {
+    background-color: var(--primary-color);
+}
+
+.vr_viewActivity {
+    width: 0.5px;
+    height: 65vh;
+    background-color: #000000;
+    opacity: 0.2;
+    display: flex;
+    align-self: center;
+    justify-self: center;
+    /* margin-top: 100px;
+    position: relative;
+    right: 90px; */
+}
+

@@ -1,0 +1,153 @@
+.uroleheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 250px;
+}
+
+.uroleh {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* position: absolute;
+    left: 700px;
+    margin-top: 50px; */
+}
+
+.uroleh .urole-text {
+    color: var(--primary-color);
+}
+
+.vr_urole_line1 {
+    width: 220px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_urole_line2 {
+    width: 220px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 840px;
+    top: 70px; */
+}
+
+.updateRoleContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+    width: 800px;
+    height: 450px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    background-color: white;
+    margin-left: 575px;
+    /* position: absolute; */
+    /* margin: auto; */
+    margin-top: 30px;
+}
+
+.row_urole {
+    /* position: absolute;
+    top: -50px;
+    left: 0; */
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.col-1_urole {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-right: 120px;
+    /* padding-right: 60px; */
+    /* padding: 0 100px; */
+    /* margin-left: 20px;
+    margin-top: 100px; */
+    /* margin-bottom: 30px; */
+}
+
+.col-1_urole p {
+    margin-top: 20px;
+    font-size: 12px;
+    font-weight: 400;
+    display: flex;
+    flex-wrap: wrap;
+    width: 80%;
+    justify-content: center;
+}
+
+.col-1_urole a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.in1_urole {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+.col-1_urole button {
+    justify-content: center;
+}
+
+.urole-btn {
+    border-radius: 50px;
+    display: flex;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 6px 50px;
+    cursor: pointer;
+}
+
+.urole-btn:hover {
+    background-color: #647afb;
+}
+
+.vr_urole_line {
+    width: 0.5px;
+    height: 50vh;
+    background-color: #000000;
+    opacity: 0.2;
+    display: flex;
+    align-self: center;
+    justify-self: center;
+    /* margin-top: 100px; */
+    /* position: relative; */
+    /* right: 20px; */
+}
+
+
+.col-2_urole img {
+    /* margin-top: 135px; */
+    inline-size: 200px;
+    margin-left: 120px;
+    /* margin-left: 80px; */
+    /* position: absolute;
+    top: 80px;
+    right: 80px; */
+}

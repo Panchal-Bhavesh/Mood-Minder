@@ -1,0 +1,97 @@
+.viewuserheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 250px;
+}
+
+.viewuserh .viewuser-text {
+    color: var(--primary-color);
+}
+
+.vr_viewuser_line1 {
+    width: 210px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_viewuser_line2 {
+    width: 210px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 840px;
+    top: 70px; */
+}
+
+.container_userdetails {
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+    width: 750px;
+    height: 800px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    background-color: white;
+    /* position: absolute; */
+    margin-left: 570px;
+    /* margin: auto; */
+    margin-top: 30px;
+  }
+  
+  .row_userdetails {
+    /* position: absolute;
+      top: -50px;
+      left: 0; */
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      /* justify-content: center; */
+      flex-direction: column;
+  }
+  
+  .col-1_userdetails {
+    display: flex;
+    margin-bottom: 250px;
+    margin-left: 30px;
+    position: relative;
+    top: -120px;
+  }
+  
+  .col-1_userdetails img {
+    border-radius: 50%;
+    height: 150px;
+    width: 160px;
+  }
+  
+  .in1_userdetails {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 95%;
+    /* margin-bottom: 10px; */
+  }
+  
+  .col-2_userdetails {
+    margin-left: 50px;
+    margin-top: 20px;
+  }
+  
+  .col-2_userdetails h4 {
+    margin-top: 20px;
+    display: inline-block;
+  }
+  

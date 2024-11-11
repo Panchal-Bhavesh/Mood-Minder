@@ -1,0 +1,144 @@
+.updateActivityheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+    margin-left: 250px;
+}
+
+.updateActivityh {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* position: absolute;
+    left: 700px;
+    margin-top: 50px; */
+}
+
+.updateActivityh .updateActivity-text {
+    color: var(--primary-color);
+}
+
+.vr_updateActivity_line1 {
+    width: 120px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_updateActivity_line2 {
+    width: 120px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 840px;
+    top: 70px; */
+}
+
+.updateActivityContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    justify-content: center;
+    width: 500px;
+    height: 350px;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    background-color: white;
+    margin-left: 725px;
+    /* position: absolute; */
+    /* margin: auto; */
+    margin-top: 30px;
+}
+
+.col-1_updateactivity {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    /* margin-right: 70px; */
+    /* padding: 0 100px; */
+    /* margin-left: 20px;
+    margin-top: 100px; */
+    /* margin-bottom: 30px; */
+}
+
+.in1_updateactivity {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 350px;   
+    margin-top: 20px;
+}
+
+
+#updateActivityImage {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 250px;
+    margin-top: 20px;
+}
+
+#updateActivityImage img {
+    width: 35px;
+    height: 35px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    /* margin-top: 20px; */
+}
+
+.custom-file-upload {
+    cursor: pointer;
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font: 100 0.8vmax cursive;
+    color: rgba(0, 0, 0, 0.623);
+    background-color: rgb(255, 255, 255);
+    transition: background-color 0.5s;
+}
+
+.custom-file-upload:hover {
+    background-color: rgb(235, 235, 235);
+}
+
+#updateActivityImage input[type="file"] {
+    background-color: var(--bg-color);
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 305px;
+}
+
+#avatarInput {
+    margin-top: 10px;
+}
+
+.updateActivityForm button {
+    padding: 0.5rem;
+    border: none;
+    background-color: #0e2ab2;
+    color: white;
+    font-size: 0.85rem;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: background-color 0.3s;
+}
+
+.updateActivityForm button:hover {
+    background-color: var(--primary-color);
+}

@@ -1,0 +1,15 @@
+.speedDialClass {
+  position: fixed;
+  right: 0;
+  top: 0;
+  margin-right: 10px;
+  margin-top: 1px;
+}
+
+.speedDialIconClass {
+  width: 60px;
+  box-shadow: none;
+  height: 56px;
+  border-radius: 50%;
+  background-color: white;
+}

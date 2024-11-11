@@ -1,0 +1,145 @@
+const { spawn } = require('child_process');
+const fs = require('fs');
+const Papa = require('papaparse');
+
+exports.getRecommendation = (req, res) => {
+    const { mood, weather } = req.body;
+
+    const pythonProcess = spawn('python', ['recco.py', mood, weather]);
+
+    pythonProcess.stdout.on('data', (data) => {
+        const output = data.toString().trim();
+        console.log('Received data from Python:', output);
+
+        try {
+            const recommendations = JSON.parse(output);
+            res.status(200).json({ success: true, recommendations });
+        } catch (error) {
+            console.error('Error parsing data:', error);
+            res.status(500).json({ success: false, message: 'Failed to parse recommendation' });
+        }
+    });
+
+    pythonProcess.stderr.on('data', (error) => {
+        console.error('Python error:', error.toString());
+        res.status(500).json({ success: false, message: 'An error occurred while processing your request.' });
+    });
+
+    pythonProcess.on('close', (code) => {
+        console.log(`Python process exited with code: ${code}`);
+    });
+};
+    
+exports.getFoodRecommendation = (req, res) => {
+    const { diet, course } = req.body;
+    console.log(diet, course);
+    const pythonProcess = spawn('python', ['reccofood.py', diet, course]);
+
+    pythonProcess.stdout.on('data', (data) => {
+        const output = data.toString().trim();
+        console.log('Received data from Python:', output);
+
+        try {
+            const recommendations = JSON.parse(output);
+            res.status(200).json({ success: true, recommendations });
+        } catch (error) {
+            console.error('Error parsing data:', error);
+            res.status(500).json({ success: false, message: 'Failed to parse recommendation' });
+        }
+    });
+
+    pythonProcess.stderr.on('data', (error) => {
+        console.error('Python error:', error.toString());
+        res.status(500).json({ success: false, message: 'An error occurred while processing your request.' });
+    });
+
+    pythonProcess.on('close', (code) => {
+        console.log(`Python process exited with code: ${code}`);
+    });
+};
+
+exports.getMusicRecommendation = (req, res) => {
+    const { mood, weather } = req.body;
+
+    console.log(mood, weather);
+    const pythonProcess = spawn('python', ['reccomusic.py', mood, weather]);
+
+    pythonProcess.stdout.on('data', (data) => {
+        const output = data.toString().trim();
+        console.log('Received data from Python:', output);
+
+        try {
+            const recommendations = JSON.parse(output);
+            res.status(200).json({ success: true, recommendations });
+        } catch (error) {
+            console.error('Error parsing data:', error);
+            res.status(500).json({ success: false, message: 'Failed to parse recommendation' });
+        }
+    });
+
+    pythonProcess.stderr.on('data', (error) => {
+        console.error('Python error:', error.toString());
+        res.status(500).json({ success: false, message: 'An error occurred while processing your request.' });
+    });
+
+    pythonProcess.on('close', (code) => {  
+        console.log(`Python process exited with code: ${code}`);
+    });
+};
+
+exports.getMusic = (req,res) => {
+    fs.readFile('C:/Users/ranpu/Downloads/music_new.csv', 'utf8', (err, data) => {
+        if (err) {
+          console.error('Error reading the file', err);
+          return;
+        }
+      
+        const results = Papa.parse(data, {
+          header: true, 
+          dynamicTyping: true,
+        });
+      
+        console.log(results.data);
+        const result = results.data
+        res.status(201).json(result);
+
+      });
+}
+
+exports.getFood = (req,res) => {
+    fs.readFile('C:/Users/ranpu/Downloads/food_new.csv', 'utf8', (err, data) => {
+        if (err) {
+          console.error('Error reading the file', err);
+          return;
+        }
+      
+        const results = Papa.parse(data, {
+          header: true, 
+          dynamicTyping: true,
+        });
+      
+        console.log(results.data);
+        const result = results.data
+        res.status(201).json(result);
+
+      });
+}
+
+exports.getActivity = (req,res) => {
+    fs.readFile('C:/Users/ranpu/Downloads/activity_new3.csv', 'utf8', (err, data) => {
+        if (err) {
+          console.error('Error reading the file', err);
+          return;
+        }
+      
+        const results = Papa.parse(data, {
+          header: true, 
+          dynamicTyping: true,
+        });
+      
+        console.log(results.data);
+        const result = results.data
+        res.status(201).json(result);
+
+      });
+}

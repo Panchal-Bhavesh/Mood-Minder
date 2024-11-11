@@ -1,0 +1,84 @@
+.admincontent {
+    left: 280px;
+    padding: 20px;
+}
+
+.adminpage-title {
+    margin-top: 20px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.chartheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 250px;
+}
+
+.charth {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* position: absolute;
+    left: 700px;
+    margin-top: 50px; */
+}
+
+.charth .chart-text {
+    color: var(--primary-color);
+}
+
+.vr_chart_line1 {
+    width: 280px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_chart_line2 {
+    width: 280px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 840px;
+    top: 70px; */
+}
+
+.chart-container {
+    /* position: absolute; */
+    /* left: 350px; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: center;
+    flex-wrap: wrap;
+    /* left: 10px; */
+    width: 1100px;
+    margin-top: 30px;
+    background-color: white;
+    border-radius: 25px;
+    padding: 20px;
+    margin-left: 410px;
+}
+
+.chart {
+    width: 350px;
+    padding: 15px;
+}
+
+.chart h4 {
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+canvas[Attributes ] {
+    aspect-ratio: auto 658 / 658;
+}

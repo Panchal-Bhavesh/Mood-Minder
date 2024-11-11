@@ -1,0 +1,135 @@
+/* :root {
+    --primary-color: #2443E9;
+    --bg-color: #EEEEE4;
+    --text-dark: #000000;
+    --text-light: #858585;
+    --extra-light: #E5E4E4;
+  }
+  
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 936px;
+    height: 500px;
+    margin-left: 16%;
+    margin-bottom: 2%;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    background-color: white;
+    position: absolute;
+    margin-top: 60px;
+    margin-right: 235px;
+  }
+  
+  .row {
+    position: absolute;
+    top: -56px;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+  }
+  
+  .col-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 0 100px;
+    margin-left: 5%;
+    margin-top: 10%;
+  }
+  
+  .in1 {
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 100%;
+  }
+  .in12 {
+    margin-top: 7%;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 100%;
+  }
+  
+  select {
+    margin-top: 7%;
+    padding: 8px 16px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 100%;
+  }
+  
+  .dob {
+    margin-top: 7%;
+    padding: 7px 36px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background-color: var(--bg-color);
+    width: 100%;
+  }
+  
+  .signup-btn,
+  .login-btn,
+  .submit-btn {
+    border-radius: 50px;
+    display: block;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 6px 50px;
+    cursor: pointer;
+    margin-top: 25px;
+  }
+  
+  
+  .signup-btn:hover,
+  .login-btn:hover,
+  .submit-btn:hover {
+    background-color: #647afb;
+  }
+  
+  .col-1 p {
+    margin-top: 10%;
+    font-size: 12px;
+    font-weight: 400;
+  }
+  
+  .col-1 a {
+    color: var(--primary-color);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 400;
+    cursor: pointer;
+  }
+  
+  .vr {
+    width: 0.5px;
+    height: 60vh;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-top: 110px;
+  }
+  
+  .col-2 {
+    margin-right: 18%;
+  }
+  
+  .col-2 img {
+    inline-size: 250px;
+    margin-left: 24px;  
+  } */

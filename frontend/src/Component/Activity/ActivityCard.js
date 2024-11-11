@@ -1,0 +1,18 @@
+import React from "react";
+import { Link } from "react-router-dom";
+import './ActivityCard.css';
+const ActivityCard = ({ activity }) => {
+    return (
+        <Link className="productCard" to={`/activity/${activity._id}`}>
+            {/* <img src={activity.image.url} alt={activity.name} /> */}
+            <p>{activity.Activity_Name}</p>
+            <p>{activity.name}</p>
+            <p>{activity.Activity_Description}</p>
+            <p>{activity.description}</p>
+            <p>{activity.Activity_Type}</p>
+            <p>{activity.type}</p>
+        </Link>
+    )
+}
+
+export default ActivityCard;

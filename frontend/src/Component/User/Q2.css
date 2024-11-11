@@ -1,0 +1,113 @@
+.containers2 {
+    margin-top: 3rem;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    text-align: center;
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.questions2 {
+    font-size: 1.7em;
+    margin-bottom:20px;
+    font-weight: 500;
+    margin-right: 52%;
+}
+
+.type-options2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    margin-bottom: 10px;
+    margin-right: 64%;
+}
+
+.forus2 {
+    padding: 6px 12px;
+    background-color: #f5f5f5;
+    border-style: none;
+    border-radius: 17px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.forus2.selected-genre {
+    background-color: #67a9f9;
+    color: #fff;
+}
+
+.music-optionss2 {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.music-options2 {
+    border-radius: 40px;
+    margin: 10px;
+    padding: 10px;
+    text-align: center;
+    width: 40%;
+    max-width: 270px;
+    height: 180px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    background-color: #f5f5f5;
+}
+
+.music-options2 img {
+    border-radius: 8px;
+    height: 100%;
+    width: 80%;
+}
+
+.music-options2:hover {
+    background-color: #67a9f9;
+}
+
+.music-options2.selected-artist {
+    background-color: #d4edda;
+    border: 2px solid #28a745;
+}
+
+.back-button2 {
+    background: #0e2ab2;
+    border: none;
+    border-radius: 50px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 20px;
+    padding: 5px 25px;
+    transition: background 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    position: relative;
+    left: -450px;
+    top: 55px;
+}
+
+.next-buttons2 {
+    background: #0e2ab2;
+    border: none;
+    border-radius: 25px;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1em;
+    margin-top: 20px;
+    margin-left: 81%;
+    padding: 5px 25px;
+    transition: background 0.3s ease;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.next-buttons2:hover {
+    background: var(--primary-color);
+}

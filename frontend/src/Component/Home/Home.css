@@ -1,0 +1,605 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+:root{
+    --primary-color:#2443E9;
+    --bg-color:#EEEEE4;
+    --text-dark:#000000;
+    --text-light:#858585;
+    --extra-light:#E5E4E4;
+    --max-width:1200px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+}
+
+nav{
+    position: sticky;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: white;
+    width: 100%;
+    height: 60px;
+    z-index: 1;
+}
+
+.logo{
+    display: flex;
+    padding: 10px 20px;
+}
+
+.nav-logo img{
+    margin-top: auto;
+    height: 50px;
+    inline-size: 50px;
+}
+
+.mood{
+    display: flex;
+    color: var(--primary-color);
+    align-items: center;
+    justify-content: space-between;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+.minder{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 5px;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+
+.search-bar{
+    width: 16%;
+    max-width: 700px;
+    background-color:#EEEEEE;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 50px;
+    padding: 10px 20px; 
+    box-shadow: 0 0 20px 10px rgba(0, 0, 0, 0.03);
+}
+
+.search-bar input{
+    background-color:#EEEEEE;
+    flex:1;
+    border: 0;
+    outline: none;
+    font-size: 11px;
+    color: #000000;
+}
+
+.search-bar button{
+    margin-right:5px ;
+    border: 0;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    background: var(--bg-color);
+    cursor: pointer;
+}
+
+.link a{
+    text-decoration: none;
+    text-transform: capitalize;
+    color: var(--primary-color);
+    font-size: 15px;
+    color: var(--text-dark);
+    position: relative;
+ }
+ 
+.link a:hover{
+    color: var(--primary-color);
+    
+}
+
+.nav-links{
+    margin-left: 100px;
+    margin-right: 80px;
+    
+}
+.profile{
+    margin-right: 20px;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* ----------------------------------main part---------------------- */
+
+.welcome{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+}
+
+.home-img{
+    inline-size: 220px;
+}
+
+.rec{
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: #858585;
+}
+
+#recomm{
+    padding: 50px 0;
+}
+
+.row{
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.col-1{
+    flex-basis: 35%;
+}
+
+.col-1 img{
+    width: 100%;
+    height: 300px;
+    margin-left: 30px;
+    border-radius: 15px;
+}
+
+.col-2 p{
+    margin-top: 80px;
+    flex-basis: 40%;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+
+/* -----------------------music recom----------------- */
+.music-recom {
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+.music-container img{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 220px;
+    width: 320px;
+    border-radius: 30px;
+}
+
+.music-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: auto;
+}
+
+.explore{
+    margin-top: 5rem;
+    border-radius: 50px;
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 50px;
+    cursor: pointer;
+} 
+
+/* -------------------------------------food recom-------------------------- */
+
+.food-recom{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+
+.food-container img{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 220px;
+    width: 320px;
+    border-radius: 30px;
+}
+
+.food-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: auto;
+}
+
+.food-container p{
+    margin-top: 20px;
+    margin-left: 40%;
+    margin-right: 20px;
+    align-items: center;
+    font-weight: 600;
+}
+
+
+.explore{
+    margin-top: 5rem;
+    border-radius: 50px;
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 50px;
+    cursor: pointer;
+}
+
+/* ----------------------------------------activity recom-------------------------------------------- */
+
+.activity-recom{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+
+.rec{
+    margin-top: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    color: #858585;
+}
+
+#recom{
+    padding: 50px 0;
+}
+
+.row1{
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+.col2 img{
+    margin-left: 10px;
+    width: 80%;
+    height: 300px;
+    border-radius: 15px;
+}
+
+.col1{
+    margin-top: 100px;
+    flex-basis: 60%;
+    font-size: 25px;
+    
+}
+
+.col1 p{
+    margin-top: 20px;
+    margin-left: 20%;
+    font-weight: 800;
+}
+
+/* -----------------------------------indoor activity------------------------------------------- */
+
+.indoor-recom{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+
+.indoor-container img{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 220px;
+    width: 320px;
+    border-radius: 30px;
+}
+
+.indoor-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: auto;
+}
+
+.explore{
+    margin-top: 5rem;
+    border-radius: 50px;
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 50px;
+    cursor: pointer;
+}
+
+/* -----------------------outdoor recom--------------------------- */
+
+.outdoor-recom{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+
+.outdoor-container img{
+    margin-top: 50px;
+    margin-left: 20px;
+    margin-right: 20px;
+    height: 220px;
+    width: 320px;
+    border-radius: 30px;
+}
+
+.outdoor-container{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    width: 100%;
+    height: auto;
+}
+
+.explore{
+    margin-top: 5rem;
+    border-radius: 50px;
+    display: block;
+    margin: 50px auto;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 50px;
+    cursor: pointer;
+}
+
+/* -----------feedback------------------- */
+
+.feedback{
+    margin-top: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #858585;
+}
+
+#fb{
+    padding: 50px 0;
+}
+
+.row{
+    display:flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.col-1{
+    flex-basis: 35%;
+}
+
+.col-1 img{
+    width: 100%;
+    height: 300px;
+    margin-left: 30px;
+    border-radius: 15px;
+}
+
+.col-2 p{
+    margin: 70px;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.pro-btn{
+    border-radius: 50px;
+    display: block;
+    margin: 5px auto;
+    width: fit-content;
+    border: none;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 8px 50px;
+    cursor: pointer;
+}
+
+/* ------------------footer----------------------------------- */
+
+.footer{
+    background-color:white;
+    height: 30vh;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footer-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 20px;
+    color: #000000;
+}
+
+.footer-row a{
+    text-decoration: none;
+    color: #000000;
+}
+
+.footer-row a:hover{
+    color: var(--primary-color);
+}
+
+.vr{
+    width: 0.5px;
+    height: 60px;
+    background-color: #000000;
+}
+
+
+/* --------------------------- */
+@media only screen and (max-width: 500px) {
+        /* Header and Navigation */
+        nav {
+            flex-direction: column;
+            align-items: center;
+            padding: 10px;
+            height: auto;
+        }
+    
+        .logo {
+            margin-bottom: 10px;
+            text-align: center;
+        }
+    
+        .nav-logo img {
+            height: 40px; /* Smaller logo size */
+        }
+    
+        .search-bar {
+            width: 20%;
+            
+            margin: 10px 0;
+        }
+    
+        .search-bar input {
+            font-size: 14px; /* Adjust text size for readability */
+        }
+    
+        .nav-links {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-left: 0;
+            padding: 10px 0;
+        }
+    
+        .nav-links li {
+            margin: 5px 0;
+        }
+    
+        .profile {
+            margin: 10px 0;
+            font-size: 20px;
+        }
+    
+        /* Main Content */
+        .welcome {
+            margin-top: 30px;
+            text-align: center;
+        }
+    
+        .home-img {
+            width: 100%;
+            height: auto;
+        }
+    
+        .rec, .music-recom, .food-recom, .activity-recom, .indoor-recom, .outdoor-recom, .feedback {
+            text-align: center;
+           
+        }
+    
+        .music-container, .food-container, .indoor-container, .outdoor-container {
+            flex-direction: column;
+            align-items: center;
+            padding: 0 10px;
+        }
+    
+        .music-container img, .food-container img, .indoor-container img, .outdoor-container img {
+            width: 80%;
+            height: auto;
+            margin: 10px 0;
+        }
+    
+        .explore {
+            padding: 8px 30px;
+            margin: 30px auto;
+            display: block;
+        }
+    
+        .col-2 p, .col1 p, .food-container p {
+            text-align: center; /* Center-align paragraphs */
+            margin: 20px 0;
+            margin-left: 50%;
+        }
+    
+        .col-2 p {
+            font-size: 18px;
+        }
+    
+        /* Feedback Section */
+        .feedback {
+            margin-top: 40px;
+            text-align: center;
+        }
+    
+        .pro-btn {
+            padding: 8px 30px;
+            margin: 20px auto;
+        }
+    
+        /* Footer */
+        .footer {
+            height: auto;
+            padding: 20px;
+        }
+    
+        .footer-row {
+            flex-direction: column;
+            align-items: center;
+        }
+    
+        .footer-row a {
+            margin: 5px 0;
+        }
+    
+        .vr {
+            height: 30px; /* Smaller vertical rule */
+        }
+    }

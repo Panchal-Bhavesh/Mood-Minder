@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loading Page</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            position: relative;
+        }
+        .loader {
+            text-align: center;
+            position: relative;
+            margin-bottom: 15%;
+        }
+        .loader img{
+            inline-size: 70px;
+        }
+        
+        .emoji, .loading-text {
+            font-size: 20px;
+            transition: opacity 0.5s ease-in-out;
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            opacity: 0;
+        }
+        .active, .text-active {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+<div class="loader">
+    <div class="emoji active"><img src="C:\Users\ranpu\Downloads\physical.png"></div>
+    <div class="emoji"><img src="C:\Users\ranpu\Downloads\love-song.png"></div>
+    <div class="emoji"><img src="C:\Users\ranpu\Downloads\burger.png"></div>
+    <div class="emoji"><img src="C:\Users\ranpu\Downloads\music_16387789.png"></div> 
+    <div class="emoji"><img src="C:\Users\ranpu\Downloads\ramen.png"></div>
+</div>
+<div class="Massage">
+    <div class="loading-text text-active">Good things are on the way 🎉</div>
+    <div class="loading-text">Patience is a virtue 😀</div>
+    <div class="loading-text">Great things take time ✨</div>
+    <div class="loading-text">Your wait will be worth it 🚀</div>
+    <div class="loading-text">We're almost there! 🎉</div>
+</div>
+
+<script>
+    const emojis = document.querySelectorAll('.emoji');
+    const texts = document.querySelectorAll('.loading-text');
+    let currentIndex = 0;
+
+    setInterval(() => {
+        emojis[currentIndex].classList.remove('active');
+        texts[currentIndex].classList.remove('text-active');
+        
+        currentIndex = (currentIndex + 1) % emojis.length;
+        
+        emojis[currentIndex].classList.add('active');
+        texts[currentIndex].classList.add('text-active');
+    }, 1500); // Change emoji and text every 1.5 seconds
+</script>
+
+</body>
+</html>

@@ -9,10 +9,10 @@ import ReccoLoader from '../Layout/Loader/ReccoLoader';
 const Food = () => {
     const dispatch = useDispatch();
     const alert = useAlert();
-
+    // food
     const { recommendations, loading, error } = useSelector(state => state.reccoFood); 
     const { food, error: FoodError} = useSelector(state => state.food);
-
+    
     useEffect(() => {
 
         if(error){

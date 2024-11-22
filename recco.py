@@ -58,10 +58,8 @@ if __name__ == "__main__":
 
     mood_input = 'Calm'
     weather_input = 'Rainy'
-    recommendations = recommend_activities(mood_input, weather_input)
+    recommendations = recommend_activities(activity_type_input)
     
-    # Print only the JSON output
-    print(json.dumps(recommendations))
-    # end_time = time.time()  # End timing
-    # elapsed_time = end_time - start_time
-    # print(f"Execution Time: {elapsed_time:.4f} seconds")
+    # If recommendations are valid, print them as JSON output
+    if recommendations:
+        print(json.dumps(recommendations, indent=4))

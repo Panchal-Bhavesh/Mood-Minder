@@ -7,13 +7,18 @@ import json
 from sklearn.preprocessing import LabelEncoder
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestRegressor
+import pymongo
 
 # Suppress warnings
 import warnings
 warnings.filterwarnings("ignore")
 
+# Connect to MongoDB (local or cloud)
+client = pymongo.MongoClient("mongodb://localhost:27017/")  # Replace with your MongoDB URI if needed
+db = client['music_recommendations']  # Use your database name
+collection = db['activities']  # Use your collection name
 # Load Data
-data = pd.read_csv('C:/Users/ranpu/Downloads/activity_new3.csv')
+data = pd.read_csv('C:/Users/ranpu/Downloads/Updated_Music_Recommendation_Data (3).csv')
 
 # Encode categorical variables
 mood_encoder = LabelEncoder()

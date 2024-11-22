@@ -4,10 +4,10 @@ import './MusicCard.css';
 const MusicCard = ({ music }) => {
     return (
         <Link className="productCard" to={`/music/${music._id}`}>
-            {/* <img src={music.image.url} alt={music.name} /> */}
+            <img src={music.Links} alt={music.name} />
             <p>{music.Song_Name}</p>
             <p>{music.Artist}</p>
-            <p>{music.Genre}</p>
+            {/* <p>{music.Genre}</p> */}
         </Link>
     )
 }

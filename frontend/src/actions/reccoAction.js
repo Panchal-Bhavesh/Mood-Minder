@@ -47,7 +47,7 @@ export const getFoodRecommendations = (diet, course) => {
     };
 };
 
-export const getSongRecommendations = (mood, weather) => {
+export const getSongRecommendations = (music, artist, weather) => {
     return async (dispatch) => {
         dispatch({ type: GET_MUSIC_RECOMMENDATIONS });
 
@@ -57,7 +57,7 @@ export const getSongRecommendations = (mood, weather) => {
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ mood, weather })
+                body: JSON.stringify({ music, artist, weather })
             });
             const data = await response.json();
             console.log('Data received:', data);

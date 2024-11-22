@@ -22,6 +22,7 @@ const Header = () => {
                         <li className="link"><a href="/music">Music</a></li>
                         <li className="link"><a href="/food">Food</a></li>
                         <li className="link"><a href="/activity">Activity</a></li>
+                        <li className="link"><a href="/feed">Feedback</a></li>
                     </ul>
 
                 ) : (

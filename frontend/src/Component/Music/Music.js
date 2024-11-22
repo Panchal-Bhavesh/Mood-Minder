@@ -24,7 +24,6 @@ const Music = () => {
     const [hasRequestedRecommendations, setHasRequestedRecommendations] = useState(false);  
 
     const API_KEY = "4e709302cce31bbceeb45e98792b0f7b";
-
     const fetchWeatherByCoords = async (lat, lon) => {
         try {
             const response = await axios.get(

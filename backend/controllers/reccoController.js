@@ -2,10 +2,12 @@ const { spawn } = require('child_process');
 const fs = require('fs');
 const Papa = require('papaparse');
 
-exports.getRecommendation = (req, res) => {
-    const { mood, weather } = req.body;
-
-    const pythonProcess = spawn('python', ['recco.py', mood, weather]);
+exports.getRecommendation = (req, res) => {   
+    const { activity, weather } = req.body;
+  
+    console.log(activity, weather);
+    const pythonProcess = spawn('python', ['recco.py', activity, weather]);
+    console.log(activity, weather);
 
     pythonProcess.stdout.on('data', (data) => {
         const output = data.toString().trim();

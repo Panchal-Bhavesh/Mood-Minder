@@ -7,7 +7,7 @@ db = client['MoodMinder']  # Use your database name
 collection = db['activities']  # Use your collection name
 
 # Read CSV file using pandas
-csv_file_path = "C:/Users/ranpu/Downloads/activity_new3.csv"
+csv_file_path = "C:/Users/ranpu/Downloads/activity_new3 (1).csv"
 data = pd.read_csv(csv_file_path)
 
 # Convert DataFrame to dictionary (one document per row)

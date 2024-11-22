@@ -7,19 +7,66 @@ import { getRecommendations, getActivityAction } from '../../actions/reccoAction
 import "./ActivityCard.css"
 import ActivityCard from './ActivityCard';
 import ReccoLoader from "../Layout/Loader/ReccoLoader";
+import { useState } from "react";
+import axios from "axios";
 
 const Activity = () => {
     const dispatch = useDispatch();
     const alert = useAlert();
 
-    const { recommendations, loading, error: reccoError } = useSelector(state => state.reccoActivity);
+    // activity, weather
+    const { recommendations, loading: reccoloading, error: reccoError } = useSelector(state => state.reccoActivity);
     const { activity, error: activityError } = useSelector((state) => state.activityData);
     const { activities, error } = useSelector((state) => state.activities);
+    const { user } = useSelector((state) => state.user);
+
+    const user_activity = (user && user.activity) ? user.activity : "Indoor";
+
+    const [weatherData, setWeatherData] = useState(null);
+    const [loading, setLoading] = useState(true);
+    const [hasRequestedRecommendations, setHasRequestedRecommendations] = useState(false);
+
+    const API_KEY = "4e709302cce31bbceeb45e98792b0f7b";
+
+    const fetchWeatherByCoords = async (lat, lon) => {
+        try {
+            const response = await axios.get(
+                `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${API_KEY}`
+            );
+            setWeatherData(response.data);
+        } catch (error) {
+            console.error("Error fetching weather data by coordinates", error);
+            alert.error("Error fetching weather data.");
+        } finally {
+            setLoading(false);
+        }
+    };
 
     useEffect(() => {
+        if (navigator.geolocation) {
+            navigator.geolocation.getCurrentPosition(
+                (position) => {
+                    const { latitude, longitude } = position.coords;
+                    fetchWeatherByCoords(latitude, longitude);
+                },
+                (error) => {
+                    console.error("Error getting location:", error);
+                    setLoading(false);
+                }
+            );
+        } else {
+            console.log("Geolocation is not supported by this browser.");
+            setLoading(false);
+        }
+
         dispatch(listActivityAction());
-        dispatch(getRecommendations('Calm', 'Rainy')); // Example mood and weather
-        // dispatch(getActivityAction());
+        dispatch(getActivityAction());
+
+        // Only fetch recommendations if weatherData is available
+        if (weatherData && weatherData.weather && !hasRequestedRecommendations) {
+            setHasRequestedRecommendations(true);  // Prevent multiple requests
+            dispatch(getRecommendations(user_activity, weatherData.weather[0].main)); // Example mood and weather
+        }
 
         if (error) {
             alert.error(error.message || "Something went wrong!");
@@ -35,11 +82,11 @@ const Activity = () => {
             alert.error(reccoError.message || "Something went wrong with recommendations!");
             dispatch(clearErrors());
         }
-    }, [dispatch, alert, error, reccoError, activityError]);
+    }, [dispatch, alert, error, reccoError, activityError, user_activity, weatherData, hasRequestedRecommendations]);
 
     return (
         <Fragment>
-            {loading ? (
+            {loading || reccoloading ? (
                 <ReccoLoader />
             ) : (
                 <div>
@@ -49,34 +96,30 @@ const Activity = () => {
                         {Array.isArray(recommendations) && recommendations.length > 0 ? (
                             recommendations.map((item, index) => (
                                 <ActivityCard key={index} activity={item} />
-
                             ))
-                        ) : (
+                        ) : (   
                             <p>No recommendations available.</p>
                         )}
                     </div>
-                    <h2>Activity</h2>
-                    {/* <div className='container' id='container'>
-                {Array.isArray(activity) && activity.length > 0 ? (
-                    activity.map((item, index) => (
-                        <ActivityCard key={index} activity={item} />
-
-                    ))
-                ) : (
-                    <p>No Activity available.</p>
-                )}
-            </div> */}
+                    <h2>Activity</h2> 
+                    <div className='container' id='container'>
+                        {Array.isArray(activity) && activity.length > 0 ? (
+                            activity.map((item, index) => (
+                                <ActivityCard key={index} activity={item} />
+                            ))
+                        ) : (
+                            <p>No Activity available.</p>
+                        )}
+                    </div>
                     <div className="container" id="container">
                         {activities && activities.map((item, index) => (
                             <ActivityCard key={index} activity={item} />
                         ))}
                     </div>
                 </div>
-            )
-            }
+            )}  
         </Fragment>
-
-    )
+    ); 
 }
 
 export default Activity;

@@ -3,19 +3,18 @@ import { useDispatch, useSelector } from 'react-redux';
 import { getRecommendations } from '../../actions/reccoAction';
 import Loader from '../Layout/Loader/Loader';
 import MetaData from '../Layout/MetaData';
-
+  
 const ReccActivity = () => {
     const dispatch = useDispatch();
     const { recommendations, loading, error } = useSelector(state => state.reccoActivity); 
-
     useEffect(() => {
-        dispatch(getRecommendations('Calm', 'Rainy')); // Example mood and weather
+        dispatch(getRecommendations('indoor', 'Rainy')); // Example mood and weather
         
     }, [dispatch]);
 
     if (error) return <p>Error: {error.message}</p>;
 
-    return (
+    return (  
         <Fragment>
             {loading ? <Loader /> : (
                 <div>

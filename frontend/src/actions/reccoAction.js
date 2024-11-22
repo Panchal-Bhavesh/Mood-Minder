@@ -3,17 +3,17 @@ import { GET_MUSIC_FAIL,GET_MUSIC_REQUEST,GET_MUSIC_SUCCESS,GET_MUSIC_RECOMMENDA
 import axios from "axios";
 
 import { GET_RECOMMENDATIONS, GET_RECOMMENDATIONS_SUCCESS, GET_RECOMMENDATIONS_FAILURE, GET_FOOD_RECOMMENDATIONS, GET_FOOD_RECOMMENDATIONS_SUCCESS, GET_FOOD_RECOMMENDATIONS_FAILURE } from '../constants/reccoConstants';
-export const getRecommendations = (mood, weather) => {
+export const getRecommendations = (activity, weather) => {
     return async (dispatch) => {
         dispatch({ type: GET_RECOMMENDATIONS });
-
+  
         try {
             const response = await fetch('/api/v1/recco', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ mood, weather })
+                body: JSON.stringify({ activity, weather })
             });
             const data = await response.json();
             console.log('Data received:', data); // Log the data

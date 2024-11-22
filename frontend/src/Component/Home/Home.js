@@ -1,35 +1,43 @@
 import React, { Fragment } from "react";
 import MetaData from "../Layout/MetaData";
-import feedback from "../../images/feedback.png";
+// import feedback from "../../images/feedback.png";
 import navlogo from "../../images/navlogo.png";
-import recc from "../../images/recomm.png";
-import img1 from "../../images/img1.png";
-import img2 from "../../images/img2.jpg";
-import img3 from "../../images/img3.jpg";
-import img4 from "../../images/img4.png";
-import img5 from "../../images/img5.png";
-import img6 from "../../images/img6.png";
-import img7 from "../../images/img7.png";
-import img8 from "../../images/img8.png";
-import img9 from "../../images/img9.png";
-import img10 from "../../images/img10.png";
-import img11 from "../../images/img11.png";
-import img12 from "../../images/img12.png";
-import activityg from "../../images/activity-g.png";
+// import recc from "../../images/recomm.png";
+// import img1 from "../../images/img1.png";
+// import img2 from "../../images/img2.jpg";
+// import img3 from "../../images/img3.jpg";
+// import img4 from "../../images/img4.png";
+// import img5 from "../../images/img5.png";
+// import img6 from "../../images/img6.png";
+// import img7 from "../../images/img7.png";
+// import img8 from "../../images/img8.png";
+// import img9 from "../../images/img9.png";
+// import img10 from "../../images/img10.png";
+// import img11 from "../../images/img11.png";
+// import img12 from "../../images/img12.png";
+// import activityg from "../../images/activity-g.png";
 import "./Home.css";
+import { useSelector } from "react-redux";
 
 const Home = () => {
+
+    const { isAuthenticated, user } = useSelector((state) => state.user);
+
     return (
         <Fragment>
             <MetaData title="Home" />
-            <div className="header">
-             {/* Bhavesh */}
-                <div className="welcome">
-                    <h1>Welcome</h1>
-                    <img src={navlogo} className="home-img" alt="img" />
-                </div>
+            <div>
+                {
+                    isAuthenticated ? (
+                        <div className="header">
 
+                            <div className="welcome">
+                                <h1>Welcome {user && user.name}</h1>
 
+                                <img src={navlogo} className="home-img" alt="img" />
+                            </div>
+
+                            {/* 
                 <h2 className="rec">Recommendation</h2>
 
                 <div id="recomm">
@@ -130,8 +138,8 @@ const Home = () => {
 
                     </div>
                 </div>
-                <button className="explore">Explore</button>
-
+                <button className="explore">Explore</button> */}
+                            {/* 
                 <h2 className="feedback">Feedback</h2>
 
                 <div id="fb">
@@ -147,28 +155,36 @@ const Home = () => {
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> */}
 
-                <div className="footer">
-                    <div className="footer-container">
-                        <div className="footer-col">
-                            <div className="logo">
-                                <div className="nav-logo"><img src={navlogo} alt="img"/></div>
-                                <div className="mood"> Mood </div> <div className="minder">  Minder </div>
-                            </div>
-                            <div className="footer-row">
-                                <a href="#home">Home </a>
-                                <div className="vr"></div>
-                                <a href="#recommendation">Recommendation </a>
-                                <div className="vr"></div>
-                                <a href="#feedback">Feedback </a>
-                                <div className="vr"></div>
-                                <a href="#profile">Profile </a>
+                            <div className="footer">
+                                <div className="footer-container">
+                                    <div className="footer-col">
+                                        <div className="logo">
+                                            <div className="nav-logo"><img src={navlogo} alt="img" /></div>
+                                            <div className="mood"> Mood </div> <div className="minder">  Minder </div>
+                                        </div>
+                                        <div className="footer-row">
+                                            <a href="#home">Home </a>
+                                            <div className="vr"></div>
+                                            <a href="#recommendation">Recommendation </a>
+                                            <div className="vr"></div>
+                                            <a href="#feedback">Feedback </a>
+                                            <div className="vr"></div>
+                                            <a href="#profile">Profile </a>
+                                        </div>
+                                    </div>
+                                </div>
                             </div>
                         </div>
-                    </div>
-                </div>
+                    ) : (
+                        <div>
+                            <h1>Welcome to Mood Minder</h1>
+                        </div>
+                    )
+                }
             </div>
+
         </Fragment>
     )
 }

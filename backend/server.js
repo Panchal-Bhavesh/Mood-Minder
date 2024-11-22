@@ -3,16 +3,16 @@ const dotenv = require("dotenv")
 const connectDatabase = require("./config/database")
 const cloudinary = require("cloudinary")
 
-//Handling uncaught exception
+//Handling uncaught exception  
 process.on('uncaughtException',(err)=>{
     console.log(`Error: ${err.message}`);
     console.log(`Shutting down the server due to unhandled promise rejection`);
-    process.exit(1);
+    process.exit(1);  
 })
-
+ 
 //config
 dotenv.config({path:"backend/config/config.env"})
-  
+    
 //database
 connectDatabase();
 

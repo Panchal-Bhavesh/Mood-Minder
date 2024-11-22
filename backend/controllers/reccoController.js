@@ -59,10 +59,11 @@ exports.getFoodRecommendation = (req, res) => {
 };
 
 exports.getMusicRecommendation = (req, res) => {
-    const { mood, weather } = req.body;
-
-    console.log(mood, weather);
-    const pythonProcess = spawn('python', ['reccomusic.py', mood, weather]);
+    const { music, artist, weather } = req.body;
+  
+    console.log(music, artist, weather);
+  
+    const pythonProcess = spawn('python', ['reccomusic.py', music, artist, weather]);
 
     pythonProcess.stdout.on('data', (data) => {
         const output = data.toString().trim();
@@ -88,7 +89,7 @@ exports.getMusicRecommendation = (req, res) => {
 };
 
 exports.getMusic = (req,res) => {
-    fs.readFile('C:/Users/ranpu/Downloads/music_new.csv', 'utf8', (err, data) => {
+    fs.readFile('C:/Users/ranpu/Downloads/Updated_Music_New.csv', 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);
           return;

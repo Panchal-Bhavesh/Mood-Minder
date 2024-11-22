@@ -14,9 +14,14 @@ const Music = () => {
 
     const { recommendations, loading: reccoloading, error } = useSelector(state => state.reccoMusic);
     const { music, loading: music_loading, error: music_error } = useSelector(state => state.music);
+    const { user } = useSelector((state) => state.user);
+
+    const user_music = (user && user.music) ? user.music : "Romantic,Calm,Happy";
+    const user_artist = (user && user.artist) ? user.artist : "Atif Aslam,Lata Mangeshkar";
 
     const [weatherData, setWeatherData] = useState(null);
     const [loading, setLoading] = useState(true);
+    const [hasRequestedRecommendations, setHasRequestedRecommendations] = useState(false);  
 
     const API_KEY = "4e709302cce31bbceeb45e98792b0f7b";
 
@@ -35,6 +40,7 @@ const Music = () => {
     };
 
     useEffect(() => {
+        // Handle errors
         if (error) {
             alert.error(error);
         }
@@ -59,15 +65,17 @@ const Music = () => {
             setLoading(false);
         }
 
-        // Dispatch song recommendations only after weather data is available
-        if (weatherData && weatherData.weather && !recommendations?.length) {
-            dispatch(getSongRecommendations('Happy', weatherData.weather[0].main)); // Example mood and weather
-        }
-
         if (!music?.length) {
             dispatch(getMusicAction());
         }
-    }, [dispatch, alert, error, music_error, recommendations, music, weatherData]);
+
+        if (weatherData && weatherData.weather && !hasRequestedRecommendations && !recommendations?.length) {
+            setHasRequestedRecommendations(true); 
+
+            console.log("Requesting song recommendations...");
+            dispatch(getSongRecommendations(user_music, user_artist, weatherData.weather[0].main));
+        }
+    }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations]);
 
     return (
         <Fragment>
@@ -77,8 +85,8 @@ const Music = () => {
                     <h2>Music Recommendations</h2>
 
                     <div className='container' id='container'>
-                        {Array.isArray(recommendations) && recommendations.length > 0 ? (
-                            recommendations.map((item, index) => (
+                        {recommendations && recommendations.recommendations && recommendations.recommendations.length > 0 ? (
+                            recommendations.recommendations.map((item, index) => (
                                 <MusicCard key={index} music={item} />
                             ))
                         ) : (

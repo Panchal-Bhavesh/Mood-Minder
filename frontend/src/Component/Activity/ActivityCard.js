@@ -4,7 +4,7 @@ import './ActivityCard.css';
 const ActivityCard = ({ activity }) => {
     return (
         <Link className="productCard" to={`/activity/${activity._id}`}>
-            {/* <img src={activity.image.url} alt={activity.name} /> */}
+            <img src={activity.Links} alt={activity.name} />
             <p>{activity.Activity_Name}</p>
             <p>{activity.name}</p>
             <p>{activity.Activity_Description}</p>
@@ -15,4 +15,4 @@ const ActivityCard = ({ activity }) => {
     )
 }
 
-export default ActivityCard;
+export default ActivityCard; 

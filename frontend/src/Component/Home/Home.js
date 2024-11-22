@@ -20,24 +20,21 @@ import "./Home.css";
 import { useSelector } from "react-redux";
 
 const Home = () => {
+  const { isAuthenticated, user } = useSelector((state) => state.user);
 
-    const { isAuthenticated, user } = useSelector((state) => state.user);
+  return (
+    <Fragment>
+      <MetaData title="Home" />
+      <div>
+        {isAuthenticated ? (
+          <div className="header">
+            <div className="welcome">
+              <h1>Welcome {user && user.name}</h1>
 
-    return (
-        <Fragment>
-            <MetaData title="Home" />
-            <div>
-                {
-                    isAuthenticated ? (
-                        <div className="header">
+              <img src={navlogo} className="home-img" alt="img" />
+            </div>
 
-                            <div className="welcome">
-                                <h1>Welcome {user && user.name}</h1>
-
-                                <img src={navlogo} className="home-img" alt="img" />
-                            </div>
-
-                            {/* 
+            {/* 
                 <h2 className="rec">Recommendation</h2>
 
                 <div id="recomm">
@@ -139,7 +136,7 @@ const Home = () => {
                     </div>
                 </div>
                 <button className="explore">Explore</button> */}
-                            {/* 
+            {/* 
                 <h2 className="feedback">Feedback</h2>
 
                 <div id="fb">
@@ -156,37 +153,23 @@ const Home = () => {
                         </div>
                     </div>
                 </div> */}
-
-                            <div className="footer">
-                                <div className="footer-container">
-                                    <div className="footer-col">
-                                        <div className="logo">
-                                            <div className="nav-logo"><img src={navlogo} alt="img" /></div>
-                                            <div className="mood"> Mood </div> <div className="minder">  Minder </div>
-                                        </div>
-                                        <div className="footer-row">
-                                            <a href="#home">Home </a>
-                                            <div className="vr"></div>
-                                            <a href="#recommendation">Recommendation </a>
-                                            <div className="vr"></div>
-                                            <a href="#feedback">Feedback </a>
-                                            <div className="vr"></div>
-                                            <a href="#profile">Profile </a>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    ) : (
-                        <div>
-                            <h1>Welcome to Mood Minder</h1>
-                        </div>
-                    )
-                }
+          </div>
+        ) : (
+          <section className="container-welcome-title">
+            <img src={navlogo} className="home-img" alt="img" />
+            <div className="welcome-card">
+              <h1>Welcome to Mood Minder</h1>
+              <div>
+                <a href="/login"><button className="login-welcome-button">Login</button></a>
+                <a href="/register"><button className="login-welcome-button">Sign up</button></a>
+              </div>
             </div>
-
-        </Fragment>
-    )
-}
+            <img src={navlogo} className="home-img" alt="img" />
+          </section>
+        )}
+      </div>
+    </Fragment>
+  );
+};
 
 export default Home;

@@ -482,6 +482,48 @@ nav ul li{
     background-color: #000000;
 }
 
+.container-welcome-title {
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.welcome-card {
+    background-color: white;
+    height: 450px;
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+.welcome-card h1 {
+    margin-left: 18px;
+    align-content: center;
+}
+
+.login-welcome-button {
+    display: flex;
+    justify-self: center;
+    margin-top: 20px;
+    height: 50px;
+    width: 130px;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+}
+
 
 /* --------------------------- */
 @media only screen and (max-width: 500px) {
@@ -603,3 +645,4 @@ nav ul li{
             height: 30px; /* Smaller vertical rule */
         }
     }
+

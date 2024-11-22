@@ -56,7 +56,7 @@ const Q1 = () => {
     return (
         <Fragment>
             <div className="container_music">
-                <div className="question">What music do you like?</div>
+                <div className="question">What kind of music do you prefer?</div>
                 <div className="music-options">
                     {musicGenres.map((genre) => (
                         <button

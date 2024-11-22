@@ -17,8 +17,9 @@
 .question {
     font-size: 1.7em;
     margin-bottom: 20px;
-    margin-right: 65%;
+    margin-right: 50%;
     font-weight: 500;
+    width: 530px;
 }
 
 .music-options {

@@ -1,6 +1,6 @@
 .containerQ3{
     width: 950px;
-    height: 450px;
+    height: 480px;
     margin-left:22% ;
     margin-bottom: 1%;
     border-radius: 25px;
@@ -34,7 +34,7 @@ span{
     margin-right: 20%;
 }
 .containerQ3 .col-2Q3 img{  
-    margin-top: -30%;
+    /* margin-top: -30%; */
     margin-right: 40%;
     inline-size: 240px;
 }

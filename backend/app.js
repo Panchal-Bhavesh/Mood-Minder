@@ -9,7 +9,7 @@ app.use(express.json())
 app.use(cookieParser())
 app.use(bodyParser.urlencoded({ limit:"50mb",extended: true }))
 app.use(fileUpload())
- 
+    
 const user = require("./routes/userRoute");
 const activity = require("./routes/activityRoute");  
 const recco = require("./routes/reccoRoute");

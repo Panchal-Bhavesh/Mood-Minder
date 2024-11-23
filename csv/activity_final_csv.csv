@@ -1,0 +1,347 @@
+Activity_Name,Activity_Description,Activity_Type,Image_Id,Weather_Condition,Mood,Popularity,Links
+Hiking,"Outdoor activity, involves walking on trails",Outdoor,1,clear sky,Energetic,85,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Hiking,"Outdoor activity, involves walking on trails",Outdoor,2, few clouds,Energetic,86,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Hiking,"Outdoor activity, involves walking on trails",Outdoor,3,broken clouds,Energetic,87,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Cooking,"Indoor activity, involves preparing meals",Indoor,2,Mist,Motivational,78,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking,"Indoor activity, involves preparing meals",Indoor,3,Fog,Motivational,79,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking,"Indoor activity, involves preparing meals",Indoor,4,Haze,Motivational,80,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,3,clear sky,Happy,90,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,4,Hot,Happy,91,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,5,Smoke,Happy,92,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,4,clear sky,Romantic,82,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,5,Rain,Romantic,83,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,6,Smoke,Romantic,84,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,5,Mist,Energetic,88,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,5,Smoke,Energetic,88,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,5,Scattered Clouds,Energetic,88,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Yoga,"Indoor activity, involves performing yoga exercises",Outdoor,6,Mist,Calm,74,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga,"Indoor activity, involves performing yoga exercises",Indoor,7,Clear,Calm,75,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga,"Indoor activity, involves performing yoga exercises",Indoor,8,Calm,Calm,76,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,7,Mist,Motivational,80,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,8,Fog,Motivational,81,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,9,Haze,Motivational,82,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,8, few clouds,Happy,92,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880787
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,9,broken clouds,Happy,93,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880788
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,10,clear sky,Happy,94,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880789
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,9,clear sky,Romantic,76,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,10,Mist,Romantic,77,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,11,Haze,Romantic,78,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,10,Clear,Energetic,84,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,11, few clouds,Energetic,85,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,12,broken clouds,Energetic,86,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Baking,"Indoor activity, involves making baked goods",Indoor,11,mist,Motivational,77,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=1
+Baking,"Indoor activity, involves making baked goods",Indoor,12,Fog,Motivational,78,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=2
+Baking,"Indoor activity, involves making baked goods",Indoor,13,Cold,Motivational,79,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=3
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,12,Snow,Happy,89,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,13,Snow,Happy,90,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,14,light snow,Happy,91,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,13,clear sky,Romantic,83,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309929
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,14,Hot,Romantic,84,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309930
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,15,Smoke,Romantic,85,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309931
+Tennis,"Outdoor activity, involves playing tennis",Outdoor,14,Smoke,Energetic,81,https://www.clublasanta.com/app/webroot/uploads/pages/sports/tennis/racket-sports-at-club-la-santa.jpg?timestamp=1721218902
+Tennis,"Outdoor activity, involves playing tennis",Outdoor,15,clear sky,Energetic,82,https://www.clublasanta.com/app/webroot/uploads/pages/sports/tennis/racket-sports-at-club-la-santa.jpg?timestamp=1721218903
+Pilates,"Indoor activity, involves performing pilates exercises",Indoor,15,mist,Calm,73,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Pilates,"Indoor activity, involves performing pilates exercises",Indoor,16,Fog,Calm,74,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,16,mist,Motivational,79,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,17,Fog,Motivational,80,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,18,Haze,Motivational,81,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,17, few clouds,Happy,91,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,18,Clear,Happy,92,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,19,broken clouds,Happy,93,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,18,Mist,Romantic,75,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,19,Haze,Romantic,76,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,20,Smoke,Romantic,77,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,19,clear sky,Energetic,87,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,20, few clouds,Energetic,88,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,21,broken clouds,Energetic,89,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,20,mist,Motivational,70,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,21,fog,Motivational,71,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,22,Haze,Motivational,72,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,21,Snow,Happy,85,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,22,Snow,Happy,86,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,23,light snow,Happy,87,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,22,Clear,Romantic,77,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,23,Calm,Romantic,78,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,24,Rain,Romantic,79,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,23,Clear,Energetic,82,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,24,Smoke,Energetic,83,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,25,broken clouds,Energetic,84,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Meditating,"Indoor activity, involves engaging in meditation practices",Indoor,24,Calm,Calm,72,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditating,"Indoor activity, involves engaging in meditation practices",Indoor,25,Mist,Calm,73,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditating,"Indoor activity, involves engaging in meditation practices",Indoor,26,haze,Calm,74,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Crafting,"Indoor activity, involves making crafts",Indoor,25,mist,Motivational,78,https://blog.childrensbulletins.com/wp-content/uploads/2022/08/Photo-of-boy-doing-a-craft.jpg
+Crafting,"Indoor activity, involves making crafts",Indoor,26,fog,Motivational,79,https://blog.childrensbulletins.com/wp-content/uploads/2022/08/Photo-of-boy-doing-a-craft.jpg
+Crafting,"Indoor activity, involves making crafts",Indoor,27,haze,Motivational,80,https://blog.childrensbulletins.com/wp-content/uploads/2022/08/Photo-of-boy-doing-a-craft.jpg
+Barbecue,"Outdoor activity, involves grilling food outdoors",Outdoor,26,clear sky,Happy,90,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Barbecue,"Outdoor activity, involves grilling food outdoors",Outdoor,27,Smoke,Happy,91,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Barbecue,"Outdoor activity, involves grilling food outdoors",Outdoor,28,broken clouds,Happy,92,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Reading,"Indoor activity, involves reading books or articles",Indoor,27,Mist,Romantic,76,https://images.stockcake.com/public/8/2/b/82bb1b13-5085-4e95-89a7-8f5ef6bd9bfb_large/reading-in-library-stockcake.jpg
+Reading,"Indoor activity, involves reading books or articles",Indoor,28,fog,Romantic,77,https://images.stockcake.com/public/8/2/b/82bb1b13-5085-4e95-89a7-8f5ef6bd9bfb_large/reading-in-library-stockcake.jpg
+Reading,"Indoor activity, involves reading books or articles",Indoor,29,haze,Romantic,78,https://images.stockcake.com/public/8/2/b/82bb1b13-5085-4e95-89a7-8f5ef6bd9bfb_large/reading-in-library-stockcake.jpg
+Mountain Biking,"Outdoor activity, involves biking on rough terrain",Outdoor,28,Clear,Energetic,84,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A5
+Mountain Biking,"Outdoor activity, involves biking on rough terrain",Outdoor,29,smoke,Energetic,85,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A6
+Mountain Biking,"Outdoor activity, involves biking on rough terrain",Outdoor,30,broken clouds,Energetic,86,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A7
+Sculpting,"Indoor activity, involves creating sculptures",Indoor,29,mist,Motivational,71,https://www.filepicker.io/api/file/f4CfiNuFQtGoVJRTs7Bv
+Sculpting,"Indoor activity, involves creating sculptures",Indoor,30,Fog,Motivational,72,https://www.filepicker.io/api/file/f4CfiNuFQtGoVJRTs7Bv
+Sculpting,"Indoor activity, involves creating sculptures",Indoor,31,Cold,Motivational,73,https://www.filepicker.io/api/file/f4CfiNuFQtGoVJRTs7Bv
+Ice Skating,"Outdoor activity, involves skating on ice",Outdoor,30,Snow,Happy,88,https://todaysparent.mblycdn.com/tp/resized/2017/01/767x431/what-to-know-when-teaching-your-toddler-to-ice-skate-1280x960.jpg
+Ice Skating,"Outdoor activity, involves skating on ice",Outdoor,31,Snow,Happy,89,https://todaysparent.mblycdn.com/tp/resized/2017/01/767x431/what-to-know-when-teaching-your-toddler-to-ice-skate-1280x960.jpg
+Ice Skating,"Outdoor activity, involves skating on ice",Outdoor,32,light snow,Happy,90,https://todaysparent.mblycdn.com/tp/resized/2017/01/767x431/what-to-know-when-teaching-your-toddler-to-ice-skate-1280x960.jpg
+Gardening,"Outdoor activity, involves planting and maintaining a garden",Outdoor,31,clear sky,Romantic,83,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880787
+Gardening,"Outdoor activity, involves planting and maintaining a garden",Outdoor,32, few clouds,Romantic,84,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880788
+Gardening,"Outdoor activity, involves planting and maintaining a garden",Outdoor,33,broken clouds,Romantic,85,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880789
+Chess,"Indoor activity, involves playing chess",Indoor,32,Mist,Energetic,77,https://media.npr.org/assets/img/2016/10/24/gettyimages-492378344-189a27a578d77ae118bb5f9c3e8e38111afe5971.jpg
+Chess,"Indoor activity, involves playing chess",Indoor,33,fog,Energetic,78,https://media.npr.org/assets/img/2016/10/24/gettyimages-492378344-189a27a578d77ae118bb5f9c3e8e38111afe5971.jpg
+Chess,"Indoor activity, involves playing chess",Indoor,34,haze,Energetic,79,https://media.npr.org/assets/img/2016/10/24/gettyimages-492378344-189a27a578d77ae118bb5f9c3e8e38111afe5971.jpg
+Running,"Outdoor activity, involves jogging or running for exercise",Outdoor,33,clear sky,Energetic,90,https://cdn.mos.cms.futurecdn.net/n3QqXJQDgGvk2QPUnrLkAV-1200-80.jpg
+Running,"Outdoor activity, involves jogging or running for exercise",Outdoor,34, few clouds,Energetic,91,https://cdn.mos.cms.futurecdn.net/n3QqXJQDgGvk2QPUnrLkAV-1200-80.jpg
+Running,"Outdoor activity, involves jogging or running for exercise",Outdoor,35,Rain,Energetic,92,https://cdn.mos.cms.futurecdn.net/n3QqXJQDgGvk2QPUnrLkAV-1200-80.jpg
+Playing Video Games,"Indoor activity, involves playing electronic games",Indoor,38,mist,Energetic,82,https://media.nature.com/lw767/magazine-assets/d41586-024-02643-8/d41586-024-02643-8_27472350.jpg
+Playing Video Games,"Indoor activity, involves playing electronic games",Indoor,39,Fog,Energetic,83,https://media.nature.com/lw767/magazine-assets/d41586-024-02643-8/d41586-024-02643-8_27472350.jpg
+Playing Video Games,"Indoor activity, involves playing electronic games",Indoor,40,haze,Energetic,84,https://media.nature.com/lw767/magazine-assets/d41586-024-02643-8/d41586-024-02643-8_27472350.jpg
+Camping,"Outdoor activity, involves staying overnight in nature",Outdoor,39,clear sky,Happy,91,https://settocamp.com/wp-content/uploads/2021/06/Benefits-of-camping.jpg
+Camping,"Outdoor activity, involves staying overnight in nature",Outdoor,40,smoke,Happy,92,https://settocamp.com/wp-content/uploads/2021/06/Benefits-of-camping.jpg
+Camping,"Outdoor activity, involves staying overnight in nature",Outdoor,41,broken clouds,Happy,93,https://settocamp.com/wp-content/uploads/2021/06/Benefits-of-camping.jpg
+Kayaking,"Outdoor activity, involves paddling a kayak on water",Outdoor,44,clear sky,Motivational,80,https://laketahoewatertrail.org/wp-content/uploads/2020/10/Alexys-and-Alma-Chimney-Beach-1024x683.jpg
+Kayaking,"Outdoor activity, involves paddling a kayak on water",Outdoor,45,smoke,Motivational,81,https://laketahoewatertrail.org/wp-content/uploads/2020/10/Alexys-and-Alma-Chimney-Beach-1024x683.jpg
+Kayaking,"Outdoor activity, involves paddling a kayak on water",Outdoor,46,Rain,Motivational,82,https://laketahoewatertrail.org/wp-content/uploads/2020/10/Alexys-and-Alma-Chimney-Beach-1024x683.jpg
+Dancing,"Indoor activity, involves performing dance routines",Indoor,47,Mist,Romantic,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppwg8aBfWhjPDVFTw_GroiISFQC1pI8gg4g&s
+Dancing,"Indoor activity, involves performing dance routines",Indoor,48,Fog,Romantic,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppwg8aBfWhjPDVFTw_GroiISFQC1pI8gg4g&s
+Dancing,"Indoor activity, involves performing dance routines",Indoor,49,haze,Romantic,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSppwg8aBfWhjPDVFTw_GroiISFQC1pI8gg4g&s
+Making Jewelry,"Indoor activity, involves designing and creating jewelry",Indoor,49,mist,Motivational,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsBJISkkxS52s-4aU9sWRHlduvOWrHh4sqvA&s
+Making Jewelry,"Indoor activity, involves designing and creating jewelry",Indoor,50,fog,Motivational,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsBJISkkxS52s-4aU9sWRHlduvOWrHh4sqvA&s
+Making Jewelry,"Indoor activity, involves designing and creating jewelry",Indoor,51,haze,Motivational,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsBJISkkxS52s-4aU9sWRHlduvOWrHh4sqvA&s
+Snowshoeing,"Outdoor activity, involves walking on snow with special footwear",Outdoor,50,Snow,Happy,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjiFA8uk4H_5-_s2puslL6CZjyUloxHJz-Sw&s
+Snowshoeing,"Outdoor activity, involves walking on snow with special footwear",Outdoor,51,Snow,Happy,84,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjiFA8uk4H_5-_s2puslL6CZjyUloxHJz-Sw&s
+Snowshoeing,"Outdoor activity, involves walking on snow with special footwear",Outdoor,52,light snow,Happy,85,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRjiFA8uk4H_5-_s2puslL6CZjyUloxHJz-Sw&s
+Board Games,"Indoor activity, involves playing traditional games",Indoor,51,Mist,Energetic,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlRDf6rjFcSLnOIeCjAnjq1M0yJwmz-am4pA&s
+Board Games,"Indoor activity, involves playing traditional games",Indoor,52,Fog,Energetic,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlRDf6rjFcSLnOIeCjAnjq1M0yJwmz-am4pA&s
+Board Games,"Indoor activity, involves playing traditional games",Indoor,53,Haze,Energetic,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlRDf6rjFcSLnOIeCjAnjq1M0yJwmz-am4pA&s
+Outdoor Yoga,"Outdoor activity, involves practicing yoga outside",Outdoor,52,clear sky,Romantic,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScGSqTMkld5SQg6dxWMslgbkeF2JrgQ-jTRQ&s
+Outdoor Yoga,"Outdoor activity, involves practicing yoga outside",Outdoor,53, few clouds,Romantic,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScGSqTMkld5SQg6dxWMslgbkeF2JrgQ-jTRQ&s
+Outdoor Yoga,"Outdoor activity, involves practicing yoga outside",Outdoor,54,broken clouds,Romantic,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScGSqTMkld5SQg6dxWMslgbkeF2JrgQ-jTRQ&s
+Cooking Classes,"Indoor activity, involves learning to cook from professionals",Indoor,53,mist,Calm,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkcI2VJzkLNnipIWMSgB_osQViFosMsVk1Lg&s
+Cooking Classes,"Indoor activity, involves learning to cook from professionals",Indoor,54,Fog,Calm,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkcI2VJzkLNnipIWMSgB_osQViFosMsVk1Lg&s
+Cooking Classes,"Indoor activity, involves learning to cook from professionals",Indoor,55,Haze,Calm,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkcI2VJzkLNnipIWMSgB_osQViFosMsVk1Lg&s
+Stargazing,"Outdoor activity, involves observing stars and celestial objects",Outdoor,55,clear sky,Romantic,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5aYHKPELvU705Ol-qx1sgvg37iJgEFO2_Q&s
+Stargazing,"Outdoor activity, involves observing stars and celestial objects",Outdoor,56,smoke,Romantic,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5aYHKPELvU705Ol-qx1sgvg37iJgEFO2_Q&s
+Stargazing,"Outdoor activity, involves observing stars and celestial objects",Outdoor,57,broken clouds,Romantic,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTK5aYHKPELvU705Ol-qx1sgvg37iJgEFO2_Q&s
+Home Improvement,"Indoor activity, involves making home repairs and upgrades",Indoor,56,Mist,Motivational,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPYc7sa7JtAlmOpO4tQzJS-nuzTzaKDXliEA&s
+Home Improvement,"Indoor activity, involves making home repairs and upgrades",Indoor,57,fog,Motivational,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPYc7sa7JtAlmOpO4tQzJS-nuzTzaKDXliEA&s
+Home Improvement,"Indoor activity, involves making home repairs and upgrades",Indoor,58,Haze,Motivational,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPYc7sa7JtAlmOpO4tQzJS-nuzTzaKDXliEA&s
+Golfing,"Outdoor activity, involves playing golf on a course",Outdoor,57,clear sky,Happy,87,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX4GFGy-3K2neuMMI0FWrWnEVI8ftBUvZQyQ&s
+Golfing,"Outdoor activity, involves playing golf on a course",Outdoor,58, few clouds,Happy,88,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX4GFGy-3K2neuMMI0FWrWnEVI8ftBUvZQyQ&s
+Golfing,"Outdoor activity, involves playing golf on a course",Outdoor,59,broken clouds,Happy,89,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX4GFGy-3K2neuMMI0FWrWnEVI8ftBUvZQyQ&s
+Pottery,"Indoor activity, involves shaping and firing clay",Indoor,58,mist,Calm,70,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ_IcJG7H_wtRxM-5Q0SdJNqzyiBPdqa6HDA&s
+Pottery,"Indoor activity, involves shaping and firing clay",Indoor,59,Fog,Calm,71,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ_IcJG7H_wtRxM-5Q0SdJNqzyiBPdqa6HDA&s
+Pottery,"Indoor activity, involves shaping and firing clay",Indoor,60,Haze,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ_IcJG7H_wtRxM-5Q0SdJNqzyiBPdqa6HDA&s
+Baking Bread,"Indoor activity, involves making homemade bread",Indoor,60,Mist,Motivational,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQneNlPPbNw4c9GhhLDlveoSwPJBLdhl6V4yg&s
+Baking Bread,"Indoor activity, involves making homemade bread",Indoor,61,fog,Motivational,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQneNlPPbNw4c9GhhLDlveoSwPJBLdhl6V4yg&s
+Baking Bread,"Indoor activity, involves making homemade bread",Indoor,62,Haze,Motivational,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQneNlPPbNw4c9GhhLDlveoSwPJBLdhl6V4yg&s
+Skating,"Outdoor activity, involves skating on roller skates or a skateboard",Outdoor,61,clear sky,Romantic,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKx1NzGfbDHxfjlxcaHoiVn0E5BVTvlxA4Vg&s
+Skating,"Outdoor activity, involves skating on roller skates or a skateboard",Outdoor,62,Snow,Romantic,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKx1NzGfbDHxfjlxcaHoiVn0E5BVTvlxA4Vg&s
+Skating,"Outdoor activity, involves skating on roller skates or a skateboard",Outdoor,63,light snow,Romantic,84,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKx1NzGfbDHxfjlxcaHoiVn0E5BVTvlxA4Vg&s
+Mountain Hiking,"Outdoor activity, involves climbing and hiking mountainous regions",Outdoor,65,clear sky,Romantic,77,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A5
+Mountain Hiking,"Outdoor activity, involves climbing and hiking mountainous regions",Outdoor,66,smoke,Romantic,78,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A6
+Mountain Hiking,"Outdoor activity, involves climbing and hiking mountainous regions",Outdoor,67,broken clouds,Romantic,79,https://www.travelyukon.com/sites/default/files/styles/fullscreen_medium/public/2024-07/DE3A3918-73.jpg?itok=5pFSV5A7
+Volunteering,"Indoor activity, involves contributing time to various causes",Indoor,67,mist,Motivational,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmy1IASQm9UeUWt8qwnAF2oi3bCNSPRunZA&s
+Volunteering,"Indoor activity, involves contributing time to various causes",Indoor,68,Fog,Motivational,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmy1IASQm9UeUWt8qwnAF2oi3bCNSPRunZA&s
+Volunteering,"Indoor activity, involves contributing time to various causes",Indoor,69,Haze,Motivational,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJmy1IASQm9UeUWt8qwnAF2oi3bCNSPRunZA&s
+Potluck Dinner,"Outdoor activity, involves sharing meals with a group",Outdoor,68,Mist,Calm,70,https://stpierrebakery-com.s3.amazonaws.com/app/uploads/2023/10/Friends-Partying-Outside-Around-Table-Full-of-The-Best-Savoury-Halloween-Food-Ideas-1440x960.jpg
+Potluck Dinner,"Outdoor activity, involves sharing meals with a group",Outdoor,69,Fog,Calm,71,https://stpierrebakery-com.s3.amazonaws.com/app/uploads/2023/10/Friends-Partying-Outside-Around-Table-Full-of-The-Best-Savoury-Halloween-Food-Ideas-1440x960.jpg
+Potluck Dinner,"Outdoor activity, involves sharing meals with a group",Outdoor,70,Haze,Calm,72,https://stpierrebakery-com.s3.amazonaws.com/app/uploads/2023/10/Friends-Partying-Outside-Around-Table-Full-of-The-Best-Savoury-Halloween-Food-Ideas-1440x960.jpg
+Home Crafting,"Indoor activity, involves making arts and crafts at home",Indoor,69,Mist,Happy,75,https://www.chrysaliskids.com/blog/wp-content/uploads/2023/04/How-to-Engage-Kids-with-Drawing-and-Craft-Activities-at-Home.jpg
+Home Crafting,"Indoor activity, involves making arts and crafts at home",Indoor,70,fog,Happy,76,https://www.chrysaliskids.com/blog/wp-content/uploads/2023/04/How-to-Engage-Kids-with-Drawing-and-Craft-Activities-at-Home.jpg
+Home Crafting,"Indoor activity, involves making arts and crafts at home",Indoor,71,haze,Happy,77,https://www.chrysaliskids.com/blog/wp-content/uploads/2023/04/How-to-Engage-Kids-with-Drawing-and-Craft-Activities-at-Home.jpg
+Outdoor Concert,"Outdoor activity, involves enjoying live music in an open setting",Outdoor,70,clear sky,Romantic,84,https://thumbs.6sqft.com/wp-content/uploads/2021/07/13123945/The-Rooftop-at-Pier-17-concert.jpg?w=1560&format=webp
+Outdoor Concert,"Outdoor activity, involves enjoying live music in an open setting",Outdoor,71, few clouds,Romantic,85,https://thumbs.6sqft.com/wp-content/uploads/2021/07/13123945/The-Rooftop-at-Pier-17-concert.jpg?w=1560&format=webp
+Outdoor Concert,"Outdoor activity, involves enjoying live music in an open setting",Outdoor,72,broken clouds,Romantic,86,https://thumbs.6sqft.com/wp-content/uploads/2021/07/13123945/The-Rooftop-at-Pier-17-concert.jpg?w=1560&format=webp
+Creative Writing,"Indoor activity, involves writing poems or stories",Indoor,71,Mist,Energetic,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUp8iX-YYBuuIfJl23nrC5kBNAe9u2xiR08A&s
+Creative Writing,"Indoor activity, involves writing poems or stories",Indoor,72,Fog,Energetic,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUp8iX-YYBuuIfJl23nrC5kBNAe9u2xiR08A&s
+Creative Writing,"Indoor activity, involves writing poems or stories",Indoor,73,haze,Energetic,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUp8iX-YYBuuIfJl23nrC5kBNAe9u2xiR08A&s
+Swimming Laps,"Outdoor activity, involves continuous swimming for exercise",Outdoor,72,clear sky,Motivational,76,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming Laps,"Outdoor activity, involves continuous swimming for exercise",Outdoor,73,smoke,Motivational,77,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming Laps,"Outdoor activity, involves continuous swimming for exercise",Outdoor,74,Rain,Motivational,78,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Indoor Gardening,"Indoor activity, involves growing plants inside",Indoor,73,Mist,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Gp27sZ6usL-9onzoqN2HurTz34v9VuA8eQ&s
+Indoor Gardening,"Indoor activity, involves growing plants inside",Indoor,74,Fog,Calm,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Gp27sZ6usL-9onzoqN2HurTz34v9VuA8eQ&s
+Indoor Gardening,"Indoor activity, involves growing plants inside",Indoor,75,haze,Calm,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ5Gp27sZ6usL-9onzoqN2HurTz34v9VuA8eQ&s
+Barbecue Party,"Outdoor activity, involves hosting a grilling event",Outdoor,74,clear sky,Happy,88,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Barbecue Party,"Outdoor activity, involves hosting a grilling event",Outdoor,75, few clouds,Happy,89,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Barbecue Party,"Outdoor activity, involves hosting a grilling event",Outdoor,76,broken clouds,Happy,90,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Cooking Dinner,"Indoor activity, involves preparing an evening meal",Indoor,75,mist,Romantic,77,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking Dinner,"Indoor activity, involves preparing an evening meal",Indoor,76,fog,Romantic,78,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking Dinner,"Indoor activity, involves preparing an evening meal",Indoor,77,Haze,Romantic,79,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Snowball Fight,"Outdoor activity, involves playing in the snow with snowballs",Outdoor,76,Snow,Energetic,85,https://img.freepik.com/premium-photo/group-friends-are-having-snowball-fight-snow_36682-250281.jpg
+Snowball Fight,"Outdoor activity, involves playing in the snow with snowballs",Outdoor,77,Snow,Energetic,86,https://img.freepik.com/premium-photo/group-friends-are-having-snowball-fight-snow_36682-250281.jpg
+Snowball Fight,"Outdoor activity, involves playing in the snow with snowballs",Outdoor,78,light snow,Energetic,87,https://img.freepik.com/premium-photo/group-friends-are-having-snowball-fight-snow_36682-250281.jpg
+Yoga Classes,"Indoor activity, involves attending group yoga sessions",Indoor,77,mist,Motivational,80,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga Classes,"Indoor activity, involves attending group yoga sessions",Indoor,78,fog,Motivational,81,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga Classes,"Indoor activity, involves attending group yoga sessions",Indoor,79,Haze,Motivational,82,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Rock Climbing Gym,"Indoor activity, involves climbing in a specialized facility",Indoor,78,mist,Happy,76,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing Gym,"Indoor activity, involves climbing in a specialized facility",Indoor,79,Fog,Happy,77,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing Gym,"Indoor activity, involves climbing in a specialized facility",Indoor,80,haze,Happy,78,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Winter Hiking,"Outdoor activity, involves trekking through snow-covered trails",Outdoor,79,Snow,Romantic,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdsni1guwd9L72zDEr7E5wJG25jv9fJHJHDA&s
+Winter Hiking,"Outdoor activity, involves trekking through snow-covered trails",Outdoor,80,Snow,Romantic,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdsni1guwd9L72zDEr7E5wJG25jv9fJHJHDA&s
+Winter Hiking,"Outdoor activity, involves trekking through snow-covered trails",Outdoor,81,light snow,Romantic,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQdsni1guwd9L72zDEr7E5wJG25jv9fJHJHDA&s
+Art Exhibits,"Indoor activity, involves viewing art collections",Indoor,80,Mist,Calm,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyto0z--mtAdLPN9MKXMHNdugBGVobzK0wGw&s
+Art Exhibits,"Indoor activity, involves viewing art collections",Indoor,81,Fog,Calm,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyto0z--mtAdLPN9MKXMHNdugBGVobzK0wGw&s
+Art Exhibits,"Indoor activity, involves viewing art collections",Indoor,82,Haze,Calm,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyto0z--mtAdLPN9MKXMHNdugBGVobzK0wGw&s
+Picnic in the Park,"Outdoor activity, involves enjoying a meal in a park setting",Outdoor,81,clear sky,Energetic,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfXgW6hSbEaCJAmeUoPL6U2DnjJqADLa_DUw&s
+Picnic in the Park,"Outdoor activity, involves enjoying a meal in a park setting",Outdoor,82, few clouds,Energetic,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfXgW6hSbEaCJAmeUoPL6U2DnjJqADLa_DUw&s
+Picnic in the Park,"Outdoor activity, involves enjoying a meal in a park setting",Outdoor,83,broken clouds,Energetic,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQfXgW6hSbEaCJAmeUoPL6U2DnjJqADLa_DUw&s
+Reading Novels,"Indoor activity, involves immersing in fictional books",Indoor,82,Mist,Romantic,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlakqtSvUeTi-hBPRrgNLe1hZocXtxkYQlg&s
+Reading Novels,"Indoor activity, involves immersing in fictional books",Indoor,83,fog,Romantic,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlakqtSvUeTi-hBPRrgNLe1hZocXtxkYQlg&s
+Reading Novels,"Indoor activity, involves immersing in fictional books",Indoor,84,Haze,Romantic,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlakqtSvUeTi-hBPRrgNLe1hZocXtxkYQlg&s
+Mountain Biking Trails,"Outdoor activity, involves biking on rugged trails",Outdoor,83,clear sky,Happy,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX5eARb-O-2fjihLM96U-vCGO0ao9N5vqvMA&s
+Mountain Biking Trails,"Outdoor activity, involves biking on rugged trails",Outdoor,84, few clouds,Happy,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX5eARb-O-2fjihLM96U-vCGO0ao9N5vqvMA&s
+Mountain Biking Trails,"Outdoor activity, involves biking on rugged trails",Outdoor,85,broken clouds,Happy,84,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTX5eARb-O-2fjihLM96U-vCGO0ao9N5vqvMA&s
+Cooking New Recipes,"Indoor activity, involves experimenting with new dishes",Indoor,84,mist,Motivational,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFYnC3UGmy4FzauSxgRFeryhIMK7i-z4Mfg&s
+Cooking New Recipes,"Indoor activity, involves experimenting with new dishes",Indoor,85,Fog,Motivational,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFYnC3UGmy4FzauSxgRFeryhIMK7i-z4Mfg&s
+Cooking New Recipes,"Indoor activity, involves experimenting with new dishes",Indoor,86,haze,Motivational,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLFYnC3UGmy4FzauSxgRFeryhIMK7i-z4Mfg&s
+Ice Fishing,"Outdoor activity, involves fishing through holes in ice",Outdoor,85,Snow,Calm,70,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVoE6FZh0jeO-bkU87-c9HaSu3N5lSwvEpPA&s
+Ice Fishing,"Outdoor activity, involves fishing through holes in ice",Outdoor,86,Snow,Calm,71,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVoE6FZh0jeO-bkU87-c9HaSu3N5lSwvEpPA&s
+Ice Fishing,"Outdoor activity, involves fishing through holes in ice",Outdoor,87,light snow,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVoE6FZh0jeO-bkU87-c9HaSu3N5lSwvEpPA&s
+Potluck Lunch,"Outdoor activity, involves sharing a midday meal with others",Outdoor,86,Mist,Romantic,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNqoJhKJWPqQ2j_JFYeonJM3JXwto8Fu8TIQ&s
+Potluck Lunch,"Outdoor activity, involves sharing a midday meal with others",Outdoor,87,fog,Romantic,77,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNqoJhKJWPqQ2j_JFYeonJM3JXwto8Fu8TIQ&s
+Potluck Lunch,"Outdoor activity, involves sharing a midday meal with others",Outdoor,88,haze,Romantic,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNqoJhKJWPqQ2j_JFYeonJM3JXwto8Fu8TIQ&s
+Meditation Retreat,"Indoor activity, involves extended meditation practice",Indoor,87,Mist,Energetic,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShV7JlaKpnn323-akM1Dkb9uP2UXqIwHJNew&s
+Meditation Retreat,"Indoor activity, involves extended meditation practice",Indoor,88,Fog,Energetic,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShV7JlaKpnn323-akM1Dkb9uP2UXqIwHJNew&s
+Meditation Retreat,"Indoor activity, involves extended meditation practice",Indoor,89,Haze,Energetic,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcShV7JlaKpnn323-akM1Dkb9uP2UXqIwHJNew&s
+Outdoor Photography,"Outdoor activity, involves capturing nature or events with a camera",Outdoor,88,clear sky,Happy,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkBdUeDehp_mzEw0qsnAdvH7gdhGOBHMEIMA&s
+Outdoor Photography,"Outdoor activity, involves capturing nature or events with a camera",Outdoor,89,Clouds,Happy,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkBdUeDehp_mzEw0qsnAdvH7gdhGOBHMEIMA&s
+Outdoor Photography,"Outdoor activity, involves capturing nature or events with a camera",Outdoor,90,broken clouds,Happy,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQkBdUeDehp_mzEw0qsnAdvH7gdhGOBHMEIMA&s
+Creative Workshops,"Indoor activity, involves attending sessions for creative skills",Indoor,89,mist,Motivational,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdOdtanh4jQDRBR_E_cOKYVVP5QDMcD0mUqQ&s
+Creative Workshops,"Indoor activity, involves attending sessions for creative skills",Indoor,90,Fog,Motivational,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdOdtanh4jQDRBR_E_cOKYVVP5QDMcD0mUqQ&s
+Creative Workshops,"Indoor activity, involves attending sessions for creative skills",Indoor,91,Haze,Motivational,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSdOdtanh4jQDRBR_E_cOKYVVP5QDMcD0mUqQ&s
+Winter Sports,"Outdoor activity, involves engaging in sports like snowboarding or skiing",Outdoor,90,Snow,Romantic,75,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Winter Sports,"Outdoor activity, involves engaging in sports like snowboarding or skiing",Outdoor,91,Snow,Romantic,76,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Winter Sports,"Outdoor activity, involves engaging in sports like snowboarding or skiing",Outdoor,92,light snow,Romantic,77,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Cooking with Friends,"Indoor activity, involves preparing meals with friends",Indoor,91,mist,Calm,71,https://t3.ftcdn.net/jpg/01/40/28/82/360_F_140288274_jTiaolzDaAQrbshtv7scEIfvAdIZEnLn.jpg
+Cooking with Friends,"Indoor activity, involves preparing meals with friends",Indoor,92,fog,Calm,72,https://t3.ftcdn.net/jpg/01/40/28/82/360_F_140288274_jTiaolzDaAQrbshtv7scEIfvAdIZEnLn.jpg
+Cooking with Friends,"Indoor activity, involves preparing meals with friends",Indoor,93,haze,Calm,73,https://t3.ftcdn.net/jpg/01/40/28/82/360_F_140288274_jTiaolzDaAQrbshtv7scEIfvAdIZEnLn.jpg
+Nature Walks,"Outdoor activity, involves walking in natural environments",Outdoor,92,clear sky,Energetic,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICPCgr1QpasiXqvZMSD-a4U5y4ZMV-sqzBg&s
+Nature Walks,"Outdoor activity, involves walking in natural environments",Outdoor,93,Clouds,Energetic,84,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICPCgr1QpasiXqvZMSD-a4U5y4ZMV-sqzBg&s
+Nature Walks,"Outdoor activity, involves walking in natural environments",Outdoor,94,broken clouds,Energetic,85,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRICPCgr1QpasiXqvZMSD-a4U5y4ZMV-sqzBg&s
+Art Projects,"Indoor activity, involves working on various art endeavors",Indoor,93,Mist,Motivational,76,https://www.weareteachers.com/wp-content/uploads/collaborative-art-thumbprints.jpg
+Art Projects,"Indoor activity, involves working on various art endeavors",Indoor,94,Fog,Motivational,77,https://www.weareteachers.com/wp-content/uploads/collaborative-art-thumbprints.jpg
+Art Projects,"Indoor activity, involves working on various art endeavors",Indoor,95,haze,Motivational,78,https://www.weareteachers.com/wp-content/uploads/collaborative-art-thumbprints.jpg
+Indoor Sports,"Indoor activity, involves playing sports within an enclosed space",Indoor,94,mist,Happy,78,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTURz2EnNoP9LG4qa_D-a_MI4RKB0m1S8Tw5A&s
+Indoor Sports,"Indoor activity, involves playing sports within an enclosed space",Indoor,95,Fog,Happy,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTURz2EnNoP9LG4qa_D-a_MI4RKB0m1S8Tw5A&s
+Indoor Sports,"Indoor activity, involves playing sports within an enclosed space",Indoor,96,haze,Happy,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTURz2EnNoP9LG4qa_D-a_MI4RKB0m1S8Tw5A&s
+Building Models,"Indoor activity, involves assembling model kits",Indoor,95,Mist,Romantic,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5JSIfUxaTuUSDy3PjJcVUCNRaZ55qIwiPWg&s
+Building Models,"Indoor activity, involves assembling model kits",Indoor,96,fog,Romantic,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5JSIfUxaTuUSDy3PjJcVUCNRaZ55qIwiPWg&s
+Building Models,"Indoor activity, involves assembling model kits",Indoor,97,Haze,Romantic,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5JSIfUxaTuUSDy3PjJcVUCNRaZ55qIwiPWg&s
+Spring Cleaning,"Indoor activity, involves thoroughly cleaning the home",Indoor,96,Mist,Calm,70,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_qe_bz3RWooNbw9O4PeOR8HxiV0AX9xJs0A&s
+Spring Cleaning,"Indoor activity, involves thoroughly cleaning the home",Indoor,97,Fog,Calm,71,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_qe_bz3RWooNbw9O4PeOR8HxiV0AX9xJs0A&s
+Spring Cleaning,"Indoor activity, involves thoroughly cleaning the home",Indoor,98,Haze,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ_qe_bz3RWooNbw9O4PeOR8HxiV0AX9xJs0A&s
+Winter Hiking Trails,"Outdoor activity, involves hiking in winter conditions",Outdoor,97,Snow,Energetic,80,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMqhp6vS8E6cM_aFw-6edBBA5nvCJyfR51KA&s
+Winter Hiking Trails,"Outdoor activity, involves hiking in winter conditions",Outdoor,98,Snow,Energetic,81,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMqhp6vS8E6cM_aFw-6edBBA5nvCJyfR51KA&s
+Winter Hiking Trails,"Outdoor activity, involves hiking in winter conditions",Outdoor,99,light snow,Energetic,82,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMqhp6vS8E6cM_aFw-6edBBA5nvCJyfR51KA&s
+Pottery Classes,"Indoor activity, involves learning pottery techniques",Indoor,98,mist,Motivational,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStpurlcbA5BPwzTyyfLqRZYR4kFgca13P0FA&s
+Pottery Classes,"Indoor activity, involves learning pottery techniques",Indoor,99,Fog,Motivational,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStpurlcbA5BPwzTyyfLqRZYR4kFgca13P0FA&s
+Pottery Classes,"Indoor activity, involves learning pottery techniques",Indoor,100,haze,Motivational,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStpurlcbA5BPwzTyyfLqRZYR4kFgca13P0FA&s
+Nature Photography,"Outdoor activity, involves photographing landscapes and wildlife",Outdoor,99,clear sky,Happy,85,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRj_t-C5e7_l5Bt0CWOfaArrswq9vDaor1LQ&s
+Nature Photography,"Outdoor activity, involves photographing landscapes and wildlife",Outdoor,100,Clouds,Happy,86,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRj_t-C5e7_l5Bt0CWOfaArrswq9vDaor1LQ&s
+Nature Photography,"Outdoor activity, involves photographing landscapes and wildlife",Outdoor,101,broken clouds,Happy,87,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRj_t-C5e7_l5Bt0CWOfaArrswq9vDaor1LQ&s
+Hiking,"Outdoor activity, involves exploring trails",Outdoor,100,clear sky,Energetic,82,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Hiking,"Outdoor activity, involves exploring trails",Outdoor,101,Clouds,Energetic,83,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Hiking,"Outdoor activity, involves exploring trails",Outdoor,102,broken clouds,Energetic,84,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Cooking,"Indoor activity, involves preparing meals",Indoor,101,mist,Motivational,77,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking,"Indoor activity, involves preparing meals",Indoor,102,fog,Motivational,78,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Cooking,"Indoor activity, involves preparing meals",Indoor,103,haze,Motivational,79,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,102,clear sky,Happy,89,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,103, few clouds,Happy,90,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Swimming,"Outdoor activity, involves swimming in a pool",Outdoor,104,broken clouds,Happy,91,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,103,clear sky,Romantic,83,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,104, few clouds,Romantic,84,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Cycling,"Outdoor activity, involves riding a bicycle",Outdoor,105,broken clouds,Romantic,85,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,104,clear sky,Energetic,86,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,105,Clouds,Energetic,87,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Jogging,"Outdoor activity, involves running or jogging",Outdoor,106,broken clouds,Energetic,88,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Yoga,"Indoor activity, involves performing yoga exercises",Indoor,105,mist,Calm,74,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga,"Indoor activity, involves performing yoga exercises",Indoor,106,Fog,Calm,75,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Yoga,"Indoor activity, involves performing yoga exercises",Indoor,107,Haze,Calm,76,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,106,mist,Motivational,79,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,107,Fog,Motivational,80,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Painting,"Indoor activity, involves creating art on a canvas",Indoor,108,haze,Motivational,81,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,107,clear sky,Happy,91,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880787
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,108,Clouds,Happy,92,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880788
+Gardening,"Outdoor activity, involves tending to plants",Outdoor,109,broken clouds,Happy,93,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880789
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,108,Mist,Romantic,77,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,109,fog,Romantic,78,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Meditation,"Indoor activity, involves practicing mindfulness",Indoor,110,haze,Romantic,79,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,109,clear sky,Energetic,85,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,110, few clouds,Energetic,86,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Rock Climbing,"Outdoor activity, involves climbing rock formations",Outdoor,111,broken clouds,Energetic,87,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Baking,"Indoor activity, involves making baked goods",Indoor,110,Mist,Motivational,72,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=1
+Baking,"Indoor activity, involves making baked goods",Indoor,111,fog,Motivational,73,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=2
+Baking,"Indoor activity, involves making baked goods",Indoor,112,Haze,Motivational,74,https://www.eatthis.com/wp-content/uploads/sites/4/2022/08/Woman-decorating-cake.jpg?quality=82&strip=3
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,111,Snow,Happy,84,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,112,Snow,Happy,85,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Skiing,"Outdoor activity, involves skiing on snow",Outdoor,113,light snow,Happy,86,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,112,clear sky,Romantic,80,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309929
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,113, few clouds,Romantic,81,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309930
+Surfing,"Outdoor activity, involves riding waves on a surfboard",Outdoor,114,broken clouds,Romantic,82,https://cdn.shopify.com/s/files/1/0398/0253/files/IMG_5026-2_800x.jpg?v=1707309931
+Tennis,"Outdoor activity, involves playing tennis",Outdoor,113,clear sky,Energetic,78,https://www.clublasanta.com/app/webroot/uploads/pages/sports/tennis/racket-sports-at-club-la-santa.jpg?timestamp=1721218902
+Tennis,"Outdoor activity, involves playing tennis",Outdoor,114,Clouds,Energetic,79,https://www.clublasanta.com/app/webroot/uploads/pages/sports/tennis/racket-sports-at-club-la-santa.jpg?timestamp=1721218903
+Tennis,"Outdoor activity, involves playing tennis",Outdoor,115,broken clouds,Energetic,80,https://www.clublasanta.com/app/webroot/uploads/pages/sports/tennis/racket-sports-at-club-la-santa.jpg?timestamp=1721218904
+Pilates,"Indoor activity, involves performing pilates exercises",Indoor,114,Mist,Calm,73,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Pilates,"Indoor activity, involves performing pilates exercises",Indoor,115,fog,Calm,74,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Pilates,"Indoor activity, involves performing pilates exercises",Indoor,116,Haze,Calm,75,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,115,mist,Motivational,75,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,116,fog,Motivational,76,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Drawing,"Indoor activity, involves sketching or drawing",Indoor,117,haze,Motivational,77,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,116,clear sky,Happy,88,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,117, few clouds,Happy,89,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Picnicking,"Outdoor activity, involves having a meal outdoors",Outdoor,118,broken clouds,Happy,90,https://picnicpeoplesandiego.com/wp-content/uploads/2020/08/NINTCHDBPICT000581839612-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,117,mist,Romantic,76,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,118,fog,Romantic,77,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Listening to Podcasts,"Indoor activity, involves listening to audio programs",Indoor,119,haze,Romantic,78,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,118,Clear,Energetic,83,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,119, few clouds,Energetic,84,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Horseback Riding,"Outdoor activity, involves riding horses",Outdoor,120,broken clouds,Energetic,85,https://itmglobal.in/wp-content/uploads/2020/07/Horse-Riding-1024x492.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,119,Mist,Motivational,72,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,119,Mist,Motivational,72,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,120,Fog,Motivational,73,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Knitting,"Indoor activity, involves making knitted items",Indoor,121,Haze,Motivational,74,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,120,Snow,Happy,87,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,121,Snow,Happy,88,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Snowboarding,"Outdoor activity, involves snowboarding on slopes",Outdoor,122,light snow,Happy,89,https://cdn.leselfes.com/wp-content/uploads/2020/01/272-foto-de-snowboard.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,121,Clear,Romantic,79,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,122, few clouds,Romantic,80,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Fishing,"Outdoor activity, involves catching fish",Outdoor,123,broken clouds,Romantic,81,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,122,clear sky,Energetic,82,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,123, few clouds,Energetic,83,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Basketball,"Outdoor activity, involves playing basketball",Outdoor,124,broken clouds,Energetic,84,"https://media.newyorker.com/photos/66115b11ed520115c4e52664/2:3/w_1142,h_1713,c_limit/AP24097061825588.jpg"
+Cooking,"Indoor activity, involves preparing and cooking meals",Indoor,34,Thunderstorm,Motivational,74,https://i.pinimg.com/1200x/e2/56/85/e25685798124d13d26ad06168ca745d8.jpg
+Reading,"Indoor activity, involves enjoying books or literature",Indoor,35,thunderstorm,Calm,73,https://images.stockcake.com/public/8/2/b/82bb1b13-5085-4e95-89a7-8f5ef6bd9bfb_large/reading-in-library-stockcake.jpg
+Hiking,"Outdoor activity, involves exploring trails",Outdoor,36,clear sky,Happy,89,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Meditation,"Indoor activity, involves practicing mindfulness and relaxation",Indoor,37,sand,Romantic,78,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Yoga,"Indoor activity, involves stretching and relaxation exercises",Indoor,40,fog,Motivational,75,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Swimming,"Outdoor activity, involves exercising in the water",Outdoor,41,clear sky,Romantic,84,https://swimstars.co/wp-content/uploads/2023/04/WhatsApp-Image-2023-04-03-at-11.34.19.jpg
+Fishing,"Outdoor activity, involves catching fish for leisure",Outdoor,42,clear sky,Happy,86,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Crafting,"Indoor activity, involves creating handmade items",Indoor,43,sleet,Energetic,74,https://blog.childrensbulletins.com/wp-content/uploads/2022/08/Photo-of-boy-doing-a-craft.jpg
+Jogging,"Outdoor activity, involves running for fitness",Outdoor,59,fog,Energetic,84,https://cdn.cdnparenting.com/articles/2019/01/21120025/1195922569-H.webp
+Drawing,"Indoor activity, involves creating art with pencils or pens",Indoor,62,Rain,Happy,79,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Fishing,"Outdoor activity, involves catching fish in lakes or rivers",Outdoor,63,clear sky,Calm,74,https://makeithappen.co.in/wp-content/uploads/2022/08/Rod-fishing.jpg
+Cooking,"Indoor activity, involves preparing a variety of dishes",Indoor,64,tornado,Energetic,88,https://smashboard.org/content/images/2022/03/photo5879483377374050613.jpg
+Skiing,"Outdoor activity, involves sliding down snow-covered slopes",Outdoor,66,Snow,Happy,81,https://static.independent.co.uk/2024/10/21/14/newFile.jpg
+Rock Climbing,"Outdoor activity, involves climbing natural rock formations",Outdoor,54,Clear,Energetic,82,https://d26dp53kz39178.cloudfront.net/media/uploads/products/5_32.jpg
+Playing Board Games,"Indoor activity, involves playing tabletop games",Indoor,45,Tornado,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9KtCdIZZgRfG0T5pdIF-8RzwK7vapDzcgJQ&s
+Cycling,"Outdoor activity, involves riding bicycles on trails",Outdoor,46,clear sky,Energetic,88,https://www.vingo.fit/wp-content/uploads/2022/09/8-ways-cycling-combats-aging.jpg
+Hiking,"Outdoor activity, involves exploring mountainous trails",Outdoor,48,Clear,Happy,85,https://media.self.com/photos/6470bfe9ba253cb4b6e01343/4:3/w_2560%2Cc_limit/hiking.jpeg
+Yoga,"Both activity, involves performing yoga exercises",Both,7,Clear,Calm,75,https://ohmyoga.dk/wp-content/uploads/2022/04/Hatha-1-scaled.jpg
+Meditation,"Both activity, involves practicing mindfulness",Both,10,Mist,Romantic,77,https://images.healthshots.com/healthshots/en/uploads/2023/10/28081114/meditation-2.jpg
+Drawing,"Both activity, involves sketching or drawing",Both,16,Haze,Motivational,79,https://www.dummies.com/wp-content/uploads/man-drawing-sketching.jpg
+Knitting,"Both activity, involves making knitted items",Both,20,mist,Motivational,70,https://www.buttonbag.co.uk/wp-content/uploads/2020/09/lucas-knitting-960x1280.jpg
+Gardening,"Both activity, involves planting and maintaining a garden",Both,32,Clouds,Romantic,84,https://cdn.shopify.com/s/files/1/2318/5061/files/Gardening_with_Family.jpg?v=1575880788
+Cooking Classes,"Both activity, involves learning to cook from professionals",Both,53,Clear,Calm,74,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRkcI2VJzkLNnipIWMSgB_osQViFosMsVk1Lg&s
+Creative Writing,"Both activity, involves writing poems or stories",Both,71,Mist,Energetic,79,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUp8iX-YYBuuIfJl23nrC5kBNAe9u2xiR08A&s
+Barbecue Party,"Both activity, involves hosting a grilling event",Both,74,clear sky,Happy,88,https://i2.pngimg.me/thumb/f/720/e7af7d7373fc4639b307.jpg
+Reading Novels,"Both activity, involves immersing in fictional books",Both,82,Mist,Romantic,75,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNlakqtSvUeTi-hBPRrgNLe1hZocXtxkYQlg&s
+Chess,"Both activity, involves playing chess",Both,32,Haze,Energetic,77,https://media.npr.org/assets/img/2016/10/24/gettyimages-492378344-189a27a578d77ae118bb5f9c3e8e38111afe5971.jpg
+Pottery Classes,"Both activity, involves learning pottery techniques",Both,98,mist,Motivational,73,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStpurlcbA5BPwzTyyfLqRZYR4kFgca13P0FA&s
+Painting,"Both activity, involves creating art on a canvas",Both,106,Mist,Motivational,79,"https://m.media-amazon.com/images/I/711TvQfpgxL._AC_UF1000,1000_QL80_.jpg"
+Pilates,"Both activity, involves performing pilates exercises",Both,114,Smoke,Calm,73,https://bswh-p-001.sitecorecontenthub.cloud/api/public/content/31e5ea941dd646eab650764cef8d040f?v=e273104a
+Listening to Podcasts,"Both activity, involves listening to audio programs",Both,117,Haze,Romantic,76,https://wintringham.org/wp-content/uploads/2020/01/listening-to-the-wintringham-podcast-scaled.jpg
+Playing Board Games,"Both activity, involves playing tabletop games",Both,45,Rain,Calm,72,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9KtCdIZZgRfG0T5pdIF-8RzwK7vapDzcgJQ&s

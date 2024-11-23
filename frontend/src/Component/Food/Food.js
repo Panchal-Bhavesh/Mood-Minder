@@ -12,21 +12,21 @@ const Food = () => {
     // food
     const { recommendations, loading, error } = useSelector(state => state.reccoFood); 
     const { food, error: FoodError} = useSelector(state => state.food);
-    
+      
     useEffect(() => {
-
+  
         if(error){
             alert.error(error);
         }
 
         if(FoodError){
             alert.error(FoodError)
-        }
+        }  
 
-        dispatch(getFoodRecommendations('non-veg', 'Main Course')); 
+        dispatch(getFoodRecommendations("Both", "Main Course"));   
         dispatch(getFoodAction())
     }, [dispatch, alert, error,FoodError]);
-
+  
 
     return (
         <Fragment>

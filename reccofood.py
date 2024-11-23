@@ -13,49 +13,76 @@ warnings.filterwarnings("ignore")
 # os.environ['TF_CPP_MIN_LOG_LEVEL'] = '2'
 
 # Load Data
-data = pd.read_csv('C:/Users/ranpu/Downloads/food_new.csv')
+data = pd.read_csv('./csv/food_new (1).csv')
 
-# Encode categorical variables
+# 2. Encode categorical variables
 diet_encoder = LabelEncoder()
 course_encoder = LabelEncoder()
-data['Diet_encoded'] = diet_encoder.fit_transform(data['diet'])
-data['Course_encoded'] = course_encoder.fit_transform(data['course'])
 
-# Prepare features and target variable
-X = data[['Diet_encoded', 'Course_encoded']]
+data['Diet_Encoded'] = diet_encoder.fit_transform(data['Diet'])
+data['Course_Encoded'] = course_encoder.fit_transform(data['Course'])
+
+# 3. Prepare features and target variable
+X = data[['Diet_Encoded', 'Course_Encoded']]
 y = data['Popularity']
 
-# Split the data into training and testing sets
+
+# 4. Split the data into training and testing sets
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
-# Standardize the features
+# 5. Standardize the features
 scaler = StandardScaler()
 X_train = scaler.fit_transform(X_train)
 X_test = scaler.transform(X_test)
 
-# Define and train the RandomForestRegressor model
+# 6. Define and train the RandomForestRegressor model
 model = RandomForestRegressor(n_estimators=100, random_state=42)
 model.fit(X_train, y_train)
 
-# Recommendation function
-def recommend_foods(diet, course):
-    # Transform diet and course input
-    diet_encoded = diet_encoder.transform([diet])[0]
+def recommend_food(diet_type, course):
+    
+    # Get unique values for validation
+    valid_diets = set(data['Diet'])
+    valid_courses = set(data['Course'])
+
+    # Check if the input diet is valid
+    if diet_type not in valid_diets and diet_type != "Both":
+        print(f"Invalid diet type: '{diet_type}'. Valid options are: {', '.join(valid_diets)}.")
+        return []
+
+    if course not in valid_courses:
+        print(f"Static course '{course}' is invalid. Valid options are: {', '.join(valid_courses)}.")
+        return []
+
+    # Encode the diet type and course condition
+    diet_encoded = diet_encoder.transform([diet_type])[0] if diet_type != "Both" else None
     course_encoded = course_encoder.transform([course])[0]
-    
-    # Predict popularity based on input diet and course
-    input_data = scaler.transform([[diet_encoded, course_encoded]])
-    predicted_popularity = model.predict(input_data)[0]
-    
-    # Get all food items and predict their popularity
-    top_foods = data.copy()
-    top_foods['Predicted_Popularity'] = model.predict(scaler.transform(top_foods[['Diet_encoded', 'Course_encoded']]))
-    top_foods_sorted = top_foods.sort_values(by='Predicted_Popularity', ascending=False)
-    
-    # Filter by diet and course, then select top recommendations
-    filtered_foods = top_foods_sorted[(top_foods_sorted['diet'] == diet) & (top_foods_sorted['course'] == course)]
-    top_recommendations = filtered_foods[['Food_Name', 'Ingredients']].head(10)
-    
+
+    # Predict popularity based on valid inputs
+    input_data = scaler.transform([[diet_encoded, course_encoded]]) if diet_type != "Both" else None
+    predicted_popularity = model.predict(input_data) if input_data is not None else None
+
+    # Get all foods and predict their popularity
+    all_foods = data.copy()
+    all_foods['Predicted_Popularity'] = model.predict(
+        scaler.transform(all_foods[['Diet_Encoded', 'Course_Encoded']])
+    )
+    all_foods_sorted = all_foods.sort_values(by='Predicted_Popularity', ascending=False)
+
+    # Filter by diet type and static course for 'All'
+    if diet_type == "Both":
+        filtered_foods = all_foods_sorted[
+            (all_foods_sorted['Course'] == course)
+        ]
+    else:
+        filtered_foods = all_foods_sorted[
+            (all_foods_sorted['Diet'] == diet_type) & 
+            (all_foods_sorted['Course'] == course)
+        ]
+
+    # Get the top 10 recommendations
+    top_recommendations = filtered_foods[['Food_Name', 'Ingredients','Links']].head(10)
+
     return top_recommendations.to_dict(orient='records')
 
 if __name__ == "__main__":
@@ -64,9 +91,9 @@ if __name__ == "__main__":
         sys.exit(1)
     
     # Get diet and course input from command line arguments
-    diet_input = sys.argv[1]
+    diet_input = (sys.argv[1]).strip()
     course_input = sys.argv[2]
-    recommendations = recommend_foods(diet_input, course_input)
     
-    # Print recommendations as JSON output
+    recommendations = recommend_food(diet_input, course_input)
+    
     print(json.dumps(recommendations))

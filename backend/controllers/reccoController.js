@@ -1,7 +1,7 @@
 const { spawn } = require('child_process');
 const fs = require('fs');
 const Papa = require('papaparse');
-
+ 
 exports.getRecommendation = (req, res) => {   
     const { activity, weather } = req.body;
   
@@ -10,7 +10,7 @@ exports.getRecommendation = (req, res) => {
     console.log(activity, weather);
 
     pythonProcess.stdout.on('data', (data) => {
-        const output = data.toString().trim();
+        const output = data.toString().trim(); 
         console.log('Received data from Python:', output);
 
         try {
@@ -29,7 +29,7 @@ exports.getRecommendation = (req, res) => {
 
     pythonProcess.on('close', (code) => {
         console.log(`Python process exited with code: ${code}`);
-    });
+    }); 
 };
     
 exports.getFoodRecommendation = (req, res) => {
@@ -88,15 +88,15 @@ exports.getMusicRecommendation = (req, res) => {
     pythonProcess.on('close', (code) => {  
         console.log(`Python process exited with code: ${code}`);
     });
-};
+};  
 
 exports.getMusic = (req,res) => {
-    fs.readFile('C:/Users/ranpu/Downloads/Updated_Music_New.csv', 'utf8', (err, data) => {
+    fs.readFile(`${__dirname}/csv/Updated_Music_New.csv`, 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);
           return;
         }
-      
+         
         const results = Papa.parse(data, {
           header: true, 
           dynamicTyping: true,
@@ -110,7 +110,7 @@ exports.getMusic = (req,res) => {
 }
 
 exports.getFood = (req,res) => {
-    fs.readFile('C:/Users/ranpu/Downloads/food_new.csv', 'utf8', (err, data) => {
+    fs.readFile(`${__dirname}/csv/food_new (1).csv`, 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);
           return;
@@ -129,7 +129,7 @@ exports.getFood = (req,res) => {
 }
 
 exports.getActivity = (req,res) => {
-    fs.readFile('C:/Users/ranpu/Downloads/activity_new3.csv', 'utf8', (err, data) => {
+    fs.readFile(`${__dirname}/csv/activity_final.csv`, 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);
           return;

@@ -10,7 +10,7 @@ import warnings
 warnings.filterwarnings("ignore")   
 
 # Load the dataset
-data = pd.read_csv("C:/Users/ranpu/Downloads/Updated_Music_New.csv")
+data = pd.read_csv("./csv/Updated_Music_New.csv")
 
 # Encode categorical variables
 mood_encoder = LabelEncoder() 

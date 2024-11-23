@@ -34,10 +34,31 @@ const Register = ({ history }) => {
 
         reader.readAsDataURL(e.target.files[0]);
 
-    }
+    };
+
+    //DOB Validation  //1
+    const validateDOB=(dob) =>{
+        const selectedDate = new Date(dob);
+        const  currentDate = new Date();
+        if (selectedDate > currentDate){
+            return false;
+        }
+        return true;
+    };
 
     const signup = (e) => {
-     
+        e.preventDefault();  //2
+
+        if (!validateDOB(dob)){  //3
+            alert.error("Date of Birth cannot be in the future.");
+            return;
+        }
+
+        if(avatar === "/Profile.png"){  //4
+            alert.error("Please upload a profile image.");
+            return;
+        }
+
         const data = {
             name,
             email,
@@ -46,14 +67,14 @@ const Register = ({ history }) => {
             gender,
             dob,
             avatar
-        }
+        };
     
         sessionStorage.setItem("RegisterInfo", JSON.stringify(data));
         history.push("/q1")
 
         alert.success("Hooray! You did it!");
 
-    }
+    };
     
     return (
         <Fragment>
@@ -123,6 +144,7 @@ const Register = ({ history }) => {
                                 value={dob}
                                 name="dob"
                                 onChange={value => setDob(value.target.value)}
+                                required
                             />
                             <div id="RegisterProfileImage">
                                 <img src={avatarPreview} alt="Avatar Preview" />

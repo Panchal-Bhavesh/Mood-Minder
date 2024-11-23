@@ -3,7 +3,7 @@ import './Q4.css';
 import { useSelector, useDispatch } from "react-redux";
 import { registerAction, clearErrors } from "../../actions/userAction";
 import MetaData from "../Layout/MetaData";
-import foodque from '../../images/foodques.png';
+import activityque from '../../images/activity-g.png';
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
 import { useAlert } from "react-alert";
 
@@ -110,7 +110,7 @@ const Q4 = ({ location }) => {
                         </div>
                     </div>
                     <div class="col-2Q4">
-                        <img src={foodque} alt="foodques" /> <br />
+                        <img src={activityque} alt="activityque" /> <br />
                         <a href='/register'><button className="back-button4">Back</button></a>
                         <button onClick={handleSubmit}>Submit</button>
                     </div>

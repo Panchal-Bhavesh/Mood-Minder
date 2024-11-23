@@ -4,7 +4,7 @@ import './ActivityCard.css';
 const ActivityCard = ({ activity }) => {
     return (
         <Link className="productCard" to={`/activity/${activity._id}`}>
-            <img src={activity.Links} alt={activity.name} />
+            <img src={activity.Links} alt={activity.name}  height={200} />
             <p>{activity.Activity_Name}</p>
             <p>{activity.name}</p>
             <p>{activity.Activity_Description}</p>

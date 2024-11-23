@@ -14,13 +14,13 @@ const Activity = () => {
     const dispatch = useDispatch();
     const alert = useAlert();
 
-    // activity, weather
-    const { recommendations, loading: reccoloading, error: reccoError } = useSelector(state => state.reccoActivity);
-    const { activity, error: activityError } = useSelector((state) => state.activityData);
-    const { activities, error } = useSelector((state) => state.activities);
-    const { user } = useSelector((state) => state.user);
-
-    const user_activity = (user && user.activity) ? user.activity : "Indoor";
+     // activity, weather
+     const { recommendations, loading: reccoloading, error: reccoError } = useSelector(state => state.reccoActivity);
+     const { activity, error: activityError, loading: activityloading } = useSelector((state) => state.activityData);
+     const { activities, error, loading: acloading } = useSelector((state) => state.activities);
+     const { user } = useSelector((state) => state.user);
+ 
+    const user_activity = "Indoor"
 
     const [weatherData, setWeatherData] = useState(null);
     const [loading, setLoading] = useState(true);
@@ -33,7 +33,11 @@ const Activity = () => {
             const response = await axios.get(
                 `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&units=metric&appid=${API_KEY}`
             );
-            setWeatherData(response.data);
+            if (response && response.data) {
+                setWeatherData(response.data);
+            } else {
+                throw new Error("Weather data not found in response");
+            }
         } catch (error) {
             console.error("Error fetching weather data by coordinates", error);
             alert.error("Error fetching weather data.");
@@ -59,36 +63,39 @@ const Activity = () => {
             setLoading(false);
         }
 
-        dispatch(listActivityAction());
-        dispatch(getActivityAction());
+        // if(!activity?.length){
+        //     dispatch(getActivityAction());
+        // }
 
-        // Only fetch recommendations if weatherData is available
-        if (weatherData && weatherData.weather && !hasRequestedRecommendations) {
+
+        if(!activities?.length){
+            dispatch(listActivityAction());
+        }
+
+        if (weatherData && weatherData.weather && weatherData.weather[0] && !hasRequestedRecommendations) {
             setHasRequestedRecommendations(true);  // Prevent multiple requests
-            dispatch(getRecommendations(user_activity, weatherData.weather[0].main)); // Example mood and weather
+            dispatch(getRecommendations(user_activity, weatherData.weather[0].main));
         }
 
         if (error) {
             alert.error(error.message || "Something went wrong!");
             dispatch(clearErrors());
         }
-
+    
         if (activityError) {
             alert.error(activityError.message || "Something went wrong with activity data!");
             dispatch(clearErrors());
         }
-
+    
         if (reccoError) {
             alert.error(reccoError.message || "Something went wrong with recommendations!");
             dispatch(clearErrors());
         }
-    }, [dispatch, alert, error, reccoError, activityError, user_activity, weatherData, hasRequestedRecommendations]);
-
-    return (
+    
+    },[dispatch,alert,error,reccoError,activityError,weatherData,hasRequestedRecommendations])
+    return(
         <Fragment>
-            {loading || reccoloading ? (
-                <ReccoLoader />
-            ) : (
+            {reccoloading  || acloading ? <ReccoLoader /> : (
                 <div>
                     <MetaData title={"Activity"} />
                     <h2>Activity Recommendations</h2>
@@ -102,7 +109,7 @@ const Activity = () => {
                         )}
                     </div>
                     <h2>Activity</h2> 
-                    <div className='container' id='container'>
+                    {/* <div className='container' id='container'>
                         {Array.isArray(activity) && activity.length > 0 ? (
                             activity.map((item, index) => (
                                 <ActivityCard key={index} activity={item} />
@@ -110,16 +117,16 @@ const Activity = () => {
                         ) : (
                             <p>No Activity available.</p>
                         )}
-                    </div>
+                    </div> */}
                     <div className="container" id="container">
                         {activities && activities.map((item, index) => (
                             <ActivityCard key={index} activity={item} />
                         ))}
                     </div>
                 </div>
-            )}  
+            )}
         </Fragment>
-    ); 
+    )
 }
 
 export default Activity;

@@ -62,7 +62,7 @@ const Music = () => {
         } else {
             console.log("Geolocation is not supported by this browser.");
             setLoading(false);
-        }
+        }  
 
         if (!music?.length) {
             dispatch(getMusicAction());
@@ -72,7 +72,7 @@ const Music = () => {
             setHasRequestedRecommendations(true); 
 
             console.log("Requesting song recommendations...");
-            dispatch(getSongRecommendations(user_music, user_artist, weatherData.weather[0].main));
+            dispatch(getSongRecommendations(user_music, 'Atif Aslam', weatherData.weather[0].main));
         }
     }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations]);
 

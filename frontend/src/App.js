@@ -31,12 +31,15 @@ import CreateFeedback from './Component/Feedback/CreateFeedback';
 import Question1 from './Component/User/Q1';
 import Question2 from './Component/User/Q2';
 import Question3 from './Component/User/Q3';
+import Question3_1 from './Component/User/Q3_1';
 import Question4 from './Component/User/Q4';
 import Activity from './Component/Activity/Activity';
 import Food from './Component/Food/Food';
 import Music from './Component/Music/Music';
 import Weather from './Component/Recco/Weather';
 import FoodDetails from './Component/Food/FoodDetails';
+import MusicDetails from './Component/Music/MusicDetail';
+import ActivityData from './Component/Activity/ActivityData';
 
 function App() {
 
@@ -72,12 +75,15 @@ function App() {
                 <Route exact path="/q1" component={Question1} />
                 <Route exact path="/q2" component={Question2} />
                 <Route exact path="/q3" component={Question3} />
-                <Route exact path="/q4" component={Question4} />
+                <Route exact path="/q4" component={Question3_1} />
+                <Route exact path="/q5" component={Question4} />
                 <Route exact path="/view/:id" component={ViewUser} />
                 <Route exact path="/activity" component={Activity} />
+                <Route exact path="/act/:name" component={ActivityData} />
                 <Route exact path="/food" component={Food} />
                 <Route exact path="/food/:name" component={FoodDetails} />
                 <Route exact path="/music" component={Music} />
+                <Route exact path="/music/:name" component={MusicDetails} />
                 <ProtectedRoute exact path="/account" component={Account} />
                 <Route exact path="/login" component={Login} />
                 <Route exact path="/we" component={Weather} />

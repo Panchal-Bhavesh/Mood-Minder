@@ -1,20 +1,20 @@
-import { 
-    LOGOUT_SUCCESS, 
+import {
+    LOGOUT_SUCCESS,
     LOGOUT_FAIL,
-    LOAD_USER_FAIL, 
-    LOAD_USER_REQUEST, 
+    LOAD_USER_FAIL,
+    LOAD_USER_REQUEST,
     LOAD_USER_SUCCESS,
-    UPDATE_PASSWORD_FAIL , 
-    UPDATE_PASSWORD_REQUEST, 
-    UPDATE_PASSWORD_SUCCESS, 
-    UPDATE_PROFILE_FAIL, 
-    UPDATE_PROFILE_REQUEST, 
-    UPDATE_PROFILE_SUCCESS ,
-    RESET_PASSWORD_FAIL, 
-    RESET_PASSWORD_REQUEST, 
+    UPDATE_PASSWORD_FAIL,
+    UPDATE_PASSWORD_REQUEST,
+    UPDATE_PASSWORD_SUCCESS,
+    UPDATE_PROFILE_FAIL,
+    UPDATE_PROFILE_REQUEST,
+    UPDATE_PROFILE_SUCCESS,
+    RESET_PASSWORD_FAIL,
+    RESET_PASSWORD_REQUEST,
     RESET_PASSWORD_SUCCESS,
-    REGISTER_USER_FAIL, 
-    REGISTER_USER_REQUEST, 
+    REGISTER_USER_FAIL,
+    REGISTER_USER_REQUEST,
     REGISTER_USER_SUCCESS,
     ALL_USERS_FAIL,
     ALL_USERS_REQUEST,
@@ -22,13 +22,13 @@ import {
     USER_DETAILS_FAIL,
     USER_DETAILS_REQUEST,
     USER_DETAILS_SUCCESS,
-    LOGIN_FAIL, 
-    LOGIN_REQUEST, 
+    LOGIN_FAIL,
+    LOGIN_REQUEST,
     LOGIN_SUCCESS,
     CLEAR_ERRORS,
     FORGET_PASSWORD_FAIL,
     FORGET_PASSWORD_REQUEST,
-    FORGET_PASSWORD_SUCCESS ,
+    FORGET_PASSWORD_SUCCESS,
     DELETE_USER_FAIL,
     DELETE_USER_REQUEST,
     DELETE_USER_SUCCESS,
@@ -46,42 +46,75 @@ import axios from "axios";
 
 //register
 export const registerAction = (userData) => async (dispatch) => {
-  try {
-    dispatch({ type: REGISTER_USER_REQUEST });
+    try {
+        dispatch({ type: REGISTER_USER_REQUEST });
 
-    const config = { headers: { "Content-Type": "application/json" } };
+        const config = { headers: { "Content-Type": "application/json" } };
 
-    const { data } = await axios.post(`/api/v1/register`, userData, config);
+        const { data } = await axios.post(`/api/v1/register`, userData, config);
 
-    console.log(userData)
-    dispatch({ type: REGISTER_USER_SUCCESS, payload: data.user });
-  } catch (error) {
-    dispatch({
-      type: REGISTER_USER_FAIL,
-      payload: error.response.data.message,
-    });
-  }
-      
+        const userId = data.user._id; // Extract the user ID from the response
+        sessionStorage.setItem("userId", userId); // Store it temporarily
+        console.log("User registered, ID:", userId);
+        console.log(userData)
+        dispatch({ type: REGISTER_USER_SUCCESS, payload: data.user });
+    } catch (error) {
+        dispatch({
+            type: REGISTER_USER_FAIL,
+            payload: error.response.data.message,
+        });
+    }
+
+}
+
+export const questionAction = (userQuestionData) => async (dispatch) => {
+
+    const userId = sessionStorage.getItem("userId"); // Retrieve the stored user ID
+
+    if (!userId) {
+        console.error("User ID not found");
+        return;
+    }
+
+    try {
+
+        dispatch({ type: REGISTER_USER_REQUEST });
+
+        const config = { headers: { "Content-Type": "application/json" } };
+
+        const { data } = await axios.put(`/api/v1/question/${userId}`, userQuestionData, config);
+
+        console.log(userQuestionData)
+        
+        dispatch({ type: REGISTER_USER_SUCCESS, payload: data.user });
+    
+    } catch (error) {
+        dispatch({
+            type: REGISTER_USER_FAIL,
+            payload: error.response.data.message,
+        });
+    }
+
 }
 
 //login
 export const loginAction = (email, password) => async (dispatch) => {
     try {
-      dispatch({ type: LOGIN_REQUEST });
-  
-      const config = { headers: { "Content-Type": "application/json" } };
-  
-      const { data } = await axios.post(
-        `/api/v1/login`,
-        { email, password },
-        config
-      );
-  
-      dispatch({ type: LOGIN_SUCCESS, payload: data.user });
+        dispatch({ type: LOGIN_REQUEST });
+
+        const config = { headers: { "Content-Type": "application/json" } };
+
+        const { data } = await axios.post(
+            `/api/v1/login`,
+            { email, password },
+            config
+        );
+
+        dispatch({ type: LOGIN_SUCCESS, payload: data.user });
     } catch (error) {
-      dispatch({ type: LOGIN_FAIL, payload: error.response.data.message });
+        dispatch({ type: LOGIN_FAIL, payload: error.response.data.message });
     }
-  };
+};
 
 //load user
 export const loadUserAction = () => async (dispatch) => {
@@ -104,7 +137,7 @@ export const logoutAction = () => async (dispatch) => {
     } catch (error) {
         dispatch({ type: LOGOUT_FAIL, payload: error.response.data.message });
     }
-}   
+}
 
 //update profile
 export const updateProfileAction = (userData) => async (dispatch) => {
@@ -114,7 +147,7 @@ export const updateProfileAction = (userData) => async (dispatch) => {
         const config = { headers: { "Content-Type": "multipart/form-data" } };
 
         const { data } = await axios.put(`/api/v1/update/profile`, userData, config);
-    
+
         dispatch({ type: UPDATE_PROFILE_SUCCESS, payload: data.success });
     } catch (error) {
         dispatch({
@@ -126,7 +159,7 @@ export const updateProfileAction = (userData) => async (dispatch) => {
 }
 
 //Forget Password
-  export const forgetPasswordAction = (email) => async (dispatch) => {
+export const forgetPasswordAction = (email) => async (dispatch) => {
     try {
         dispatch({ type: FORGET_PASSWORD_REQUEST });
 
@@ -155,21 +188,21 @@ export const updateProfileAction = (userData) => async (dispatch) => {
 //Reset Password
 export const resetPasswordAction = (token, password) => async (dispatch) => {
     try {
-        dispatch({ type: RESET_PASSWORD_REQUEST }); 
+        dispatch({ type: RESET_PASSWORD_REQUEST });
 
         const config = {
 
             headers: {
                 "Content-Type": "multipart/form-data" // Correct Content-Type for FormData
             }
-        };  
+        };
 
         const { data } = await axios.put(`/api/v1/password/reset/${token}`, password, config);
 
         dispatch({ type: RESET_PASSWORD_SUCCESS, payload: data.success });
 
     } catch (error) {
-        dispatch({  
+        dispatch({
             type: RESET_PASSWORD_FAIL,
             payload: error.response?.data?.message || "Something went wrong",
         });
@@ -188,7 +221,7 @@ export const updatePasswordAction = (passwords) => async (dispatch) => {
         };
 
         const { data } = await axios.put(`/api/v1/password/update`, passwords, config);
-        
+
         dispatch({ type: UPDATE_PASSWORD_SUCCESS, payload: data.success });
     } catch (error) {
         dispatch({ type: UPDATE_PASSWORD_FAIL, payload: error.response.data.message });
@@ -201,7 +234,7 @@ export const listUsersAction = () => async (dispatch) => {
         dispatch({ type: ALL_USERS_REQUEST });
 
         const { data } = await axios.get(`/api/v1/getusers`);
-  
+
         dispatch({ type: ALL_USERS_SUCCESS, payload: data.users });
     } catch (error) {
         dispatch({ type: ALL_USERS_FAIL, payload: error.response.data.message });
@@ -237,25 +270,25 @@ export const deleteUserAction = (id) => async (dispatch) => {
 }
 
 //update user role
-export const updateRoleAction = (id,userData) => async (dispatch) => {
+export const updateRoleAction = (id, userData) => async (dispatch) => {
     try {
         dispatch({ type: UPDATE_USER_REQUEST });
-    
+
         const config = { headers: { "Content-Type": "application/json" } };
-    
+
         const { data } = await axios.put(
-          `/api/v1/updaterole/${id}`,
-          userData,
-          config
+            `/api/v1/updaterole/${id}`,
+            userData,
+            config
         );
-    
+
         dispatch({ type: UPDATE_USER_SUCCESS, payload: data.success });
-      } catch (error) {
+    } catch (error) {
         dispatch({
-          type: UPDATE_USER_FAIL,
-          payload: error.response.data.message,
+            type: UPDATE_USER_FAIL,
+            payload: error.response.data.message,
         });
-      }
+    }
 }
 
 export const allFeedbackaction = () => async (dispatch) => {
@@ -263,7 +296,7 @@ export const allFeedbackaction = () => async (dispatch) => {
         dispatch({ type: ALL_FEEDBACKS_REQUEST });
 
         const { data } = await axios.get(`/api/v1/feedback`);
-  
+
         dispatch({ type: ALL_FEEDBACKS_SUCCESS, payload: data.feedbacks });
     } catch (error) {
         dispatch({ type: ALL_FEEDBACKS_FAIL, payload: error.response.data.message });
@@ -285,7 +318,7 @@ export const newFeedbackaction = (formdata) => async (dispatch) => {
     } catch (error) {
         dispatch({ type: ADD_FEEDBACK_FAIL, payload: error.response.data.message });
     }
-    
+
 
 }
 

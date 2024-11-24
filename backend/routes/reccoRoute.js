@@ -1,7 +1,7 @@
 // routes/reccoRoute.js
 const express = require("express");
 const { isAuthenticatedUser, authorizeRoles } = require("../middleware/auth");
-const { getRecommendation, getFoodRecommendation, getMusicRecommendation, getMusic, getFood, getActivity } = require("../controllers/reccoController");
+const { getRecommendation, getFoodRecommendation, getMusicRecommendation, getMusic, getFood, getActivityDataFunc } = require("../controllers/reccoController");
 
 const router = express.Router();
 
@@ -10,7 +10,7 @@ router.route("/foodrecco").post(getFoodRecommendation);
 router.route("/musicrecco").post(getMusicRecommendation);
 router.route("/music").get(getMusic);
 router.route("/food").get(getFood);
-router.route("/activity").get(getActivity);
+router.route("/activityfunc").get(getActivityDataFunc);
 
 
 module.exports = router;

@@ -19,7 +19,7 @@ const FoodDetails = () => {
             <h1>{food.Food_Name}</h1>
             <img src={food.Links} alt={food.Food_Name} height={300} />
             <p>Ingredients: {food.Ingredients}</p>
-            <p>Diet: {food.diet}</p>
+            <p>Diet: {food.Diet}</p>
             <p>Course: {food.Course}</p>
             <p>Popularity: {food.Popularity}</p>
 

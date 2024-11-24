@@ -8,6 +8,7 @@ const crypto = require('crypto');
 const cloudinary = require('cloudinary');
 
 //register --
+//,artist, music,food,activity
 exports.registerUser = catchAsyncErrors(async (req, res, next) => {
 
     const myCloud = await cloudinary.v2.uploader.upload(req.body.avatar, {
@@ -15,7 +16,7 @@ exports.registerUser = catchAsyncErrors(async (req, res, next) => {
         width: 150,
         crop: "scale",
     })
-    const { name, email, password, gender, phone, dob,artist, music,food,activity } = req.body;
+    const { name, email, password, gender, phone, dob } = req.body;
 
     const user = await User.create({
         name,
@@ -24,10 +25,6 @@ exports.registerUser = catchAsyncErrors(async (req, res, next) => {
         password,
         gender,
         phone,
-        artist,
-        music,
-        food,
-        activity,
         avatar: {
             public_id: myCloud.public_id,
             url: myCloud.secure_url
@@ -36,6 +33,25 @@ exports.registerUser = catchAsyncErrors(async (req, res, next) => {
 
     sendToken(user, 200, res);
 });
+
+exports.questionData = catchAsyncErrors(async (req, res, next) => {
+    
+    const user = await User.findById(req.params.id);
+
+    if(!user){
+        return next(new ErrorHander("User not found", 404))
+    }
+
+    user.music = req.body.music;
+    user.artist = req.body.artist;
+    user.food = req.body.food;
+    user.meal = req.body.meal;
+    user.activity = req.body.activity;
+
+    await user.save();
+
+    sendToken(user, 200, res);
+})
 
 //login --
 exports.loginUser = catchAsyncErrors(async (req, res, next) => {

@@ -128,7 +128,7 @@ exports.getFood = (req,res) => {
       });
 }
   
-exports.getActivity = (req,res) => {
+exports.getActivityDataFunc = (req,res) => {
     fs.readFile(`${__dirname}/csv/activity_final_csv.csv`, 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);

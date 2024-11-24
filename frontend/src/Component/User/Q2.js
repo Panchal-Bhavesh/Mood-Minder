@@ -1,13 +1,15 @@
 import React, { Fragment, useState } from 'react';
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
 import "./Q2.css";
-import artist1 from "../../images/artist1.png";
-import artist2 from "../../images/artis2.png";
-import artist3 from "../../images/artist3.png";
-import artist4 from "../../images/artist4.png";
-import artist5 from "../../images/artist5.png";
-import artist6 from "../../images/artist6.png";
-import artist7 from "../../images/artist7.png";
+import artist1 from "../../images/Neha_Kakkar-removebg-preview.png";
+import artist2 from "../../images/kumarsanu-removebg-preview.png";
+import artist3 from "../../images/sonunigam-removebg-preview.png";
+import artist4 from "../../images/uditnarayan-removebg-preview.png";
+import artist5 from "../../images/shreyaghosal-removebg-preview.png";
+import artist6 from "../../images/arjitsingh-removebg-preview.png";
+import artist7 from "../../images/atif_aslam-removebg-preview.png";
+import artist8 from "../../images/lata_mangeskar-removebg-preview.png";
+
 import { useAlert } from "react-alert";
 
 const Q2 = () => {
@@ -16,17 +18,17 @@ const Q2 = () => {
     const history = useHistory();
 
     const [selectedArtists, setSelectedArtists] = useState([]);
-    const [selectedGenres, setSelectedGenres] = useState([]);
 
-    const genres = ["For You", "Hindi", "Punjabi", "International"];
     const artists = [
-        { id: "artist1", image: artist1 },
-        { id: "artist2", image: artist2 },
-        { id: "artist3", image: artist3 },
-        { id: "artist4", image: artist4 },
-        { id: "artist5", image: artist5 },
-        { id: "artist6", image: artist6 },
-        { id: "artist7", image: artist7 },
+        { id: "Neha Kakkar", image: artist1, backgroundColor: "seagreen" },
+        { id: "Kumar Sanu", image: artist2, backgroundColor: "royalblue" },
+        { id: "Amit Trivedi", image: artist3, backgroundColor: "red" },
+        { id: "Sonu Nigam", image: artist4, backgroundColor: "blue" },
+        { id: "Shreya Ghoshal", image: artist5, backgroundColor: "Gold" },
+        { id: "Arijit Singh", image: artist6, backgroundColor: "maroon" },
+        { id: "Atif Aslam", image: artist7, backgroundColor: "pink" },
+        { id: "Lata Mangeshkar", image: artist8, backgroundColor: "green" }
+
     ];
 
     // Function to toggle artist selection
@@ -39,13 +41,7 @@ const Q2 = () => {
     };
 
     // Function to toggle genre selection
-    const toggleGenreSelection = (genre) => {
-        setSelectedGenres((prevSelected) =>
-            prevSelected.includes(genre)
-                ? prevSelected.filter((g) => g !== genre)
-                : [...prevSelected, genre]
-        );
-    };
+    
     const handleSubmit = () => {
         if (selectedArtists.length === 0) {
             alert.error('Please select at least one artist');
@@ -61,25 +57,14 @@ const Q2 = () => {
     return (
         <Fragment>
             <div className="containers2">
-                <div className="questions2">Choose three or more artists you like!</div>
-
-                {/* <div className="type-options2">
-                    {genres.map((genre) => (
-                        <button
-                            key={genre}
-                            className={`forus2 ${selectedGenres.includes(genre) ? "selected-genre" : ""}`}
-                            onClick={() => toggleGenreSelection(genre)}
-                        >
-                            {genre}
-                        </button>
-                    ))}
-                </div> */}
+                <div className="questions2">Choose artists you like!</div>
 
                 <div className="music-optionss2">
                     {artists.map((artist) => (
                         <div
                             key={artist.id}
                             className={`music-options2 ${selectedArtists.includes(artist.id) ? "selected-artist" : ""}`}
+                            style={{ backgroundColor: artist.backgroundColor || 'transparent' }}
                             onClick={() => toggleArtistSelection(artist.id)}
                         >
                             <img src={artist.image} alt={artist.id} />

@@ -1,13 +1,12 @@
 import React, { Fragment, useState } from 'react';
 import "./Q1.css";
-import hindi from "../../images/Hindi.png";
+
 import punjabi from "../../images/punjabi.png";
 import international from "../../images/international.png";
 import gujrati from "../../images/gujrati.png";
 import marathi from "../../images/marathi.png";
 import bangali from "../../images/bangoli.png";
-import telugu from "../../images/telugo.png";
-import tamil from "../../images/tamil.png";
+
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
 import { useAlert } from "react-alert";
 
@@ -20,14 +19,11 @@ const Q1 = () => {
     const [selectedMusic, setSelectedMusic] = useState([]);
 
     const musicGenres = [
-        { id: "hindi", label: "Hindi", image: hindi },
-        { id: "punjabi", label: "Punjabi", image: punjabi },
-        { id: "international", label: "International", image: international },
-        { id: "gujrati", label: "Gujrati", image: gujrati },
-        { id: "marathi", label: "Marathi", image: marathi },
-        { id: "bangali", label: "Bengali", image: bangali },
-        { id: "telugu", label: "Telugu", image: telugu },
-        { id: "tamil", label: "Tamil", image: tamil }
+        { id: "Calm", label: "Calm", image: punjabi, backgroundColor: "green" },
+        { id: "Motivational", label: "Motivational", image: international, backgroundColor: "blue" },
+        { id: "Happy", label: "Happy", image: gujrati , backgroundColor: "red" },
+        { id: "Romantic", label: "Romantic", image: marathi, backgroundColor: "yellow" },
+        { id: "Energetic", label: "Energetic", image: bangali, backgroundColor: "orange" },
     ];
 
     const toggleMusicSelection = (id) => {
@@ -63,6 +59,7 @@ const Q1 = () => {
                             key={genre.id}
                             className={`music-option ${selectedMusic.includes(genre.id) ? "selected" : ""}`}
                             onClick={() => toggleMusicSelection(genre.id)}
+                            style={{ backgroundColor: genre.backgroundColor }}
                         >
                             <img src={genre.image} alt={genre.label} />
                             <span>{genre.label}</span>

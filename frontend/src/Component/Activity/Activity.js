@@ -3,7 +3,7 @@ import MetaData from "../Layout/MetaData";
 import { useDispatch, useSelector } from "react-redux";
 import { useAlert } from "react-alert";
 import { clearErrors, listActivityAction } from "../../actions/activityAction";
-import { getRecommendations, getActivityAction } from '../../actions/reccoAction';
+import { getRecommendations, activityFuncAction } from '../../actions/reccoAction';
 import "./ActivityCard.css"
 import ActivityCard from './ActivityCard';
 import ReccoLoader from "../Layout/Loader/ReccoLoader";
@@ -17,7 +17,7 @@ const Activity = () => {
      // activity, weather
      const { recommendations, loading: reccoloading, error: reccoError } = useSelector(state => state.reccoActivity);
      const { activity, error: activityError, loading: activityloading } = useSelector((state) => state.activityData);
-     const { activities, error, loading: acloading } = useSelector((state) => state.activities);
+    //  const { activities, error, loading: acloading } = useSelector((state) => state.activities);
      const { user } = useSelector((state) => state.user);
  
      const capitalize = (str) => {
@@ -70,24 +70,24 @@ const Activity = () => {
             setLoading(false);
         }
 
-        // if(!activity?.length){
-        //     dispatch(getActivityAction());
-        // }
-
-
-        if(!activities?.length){ 
-            dispatch(listActivityAction());
+        if(!activity?.length){
+            dispatch(activityFuncAction());
         }
+
+
+        // if(!activities?.length){ 
+        //     dispatch(listActivityAction());
+        // }
 
         if (weatherData && weatherData.weather && weatherData.weather[0] && !hasRequestedRecommendations) {
             setHasRequestedRecommendations(true);
             dispatch(getRecommendations(user_activity, weatherData.weather[0].main));
         }
 
-        if (error) {
-            alert.error(error.message || "Something went wrong!");
-            dispatch(clearErrors());
-        }
+        // if (error) {
+        //     alert.error(error.message || "Something went wrong!");
+        //     dispatch(clearErrors());
+        // }
     
         if (activityError) {
             alert.error(activityError.message || "Something went wrong with activity data!");
@@ -99,10 +99,10 @@ const Activity = () => {
             dispatch(clearErrors());
         }
     
-    },[dispatch,alert,error,reccoError,activityError,weatherData,hasRequestedRecommendations])
+    },[dispatch,alert,reccoError,activityError,weatherData,hasRequestedRecommendations])
     return(
         <Fragment>
-            {reccoloading  || acloading ? <ReccoLoader /> : (
+            {reccoloading  || activityloading ? <ReccoLoader /> : (
                 <div>
                     <MetaData title={"Activity"} />
                     <h2>Activity Recommendations</h2>
@@ -115,8 +115,8 @@ const Activity = () => {
                             <p>No recommendations available.</p>
                         )}
                     </div>
-                    <h2>Activity</h2> 
-                    {/* <div className='container' id='container'>
+                    <h2>Activity</h2>
+                    <div className='container' id='container'>
                         {Array.isArray(activity) && activity.length > 0 ? (
                             activity.map((item, index) => (
                                 <ActivityCard key={index} activity={item} />
@@ -124,12 +124,12 @@ const Activity = () => {
                         ) : (
                             <p>No Activity available.</p>
                         )}
-                    </div> */}
-                    <div className="container" id="container">
+                    </div>
+                    {/* <div className="container" id="container">
                         {activities && activities.map((item, index) => (
                             <ActivityCard key={index} activity={item} />
                         ))}
-                    </div>
+                    </div>   */}
                 </div>
             )}
         </Fragment>

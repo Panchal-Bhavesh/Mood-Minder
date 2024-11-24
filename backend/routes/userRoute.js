@@ -1,10 +1,11 @@
 const express = require("express");
-const { registerUser, loginUser, logout, forgotPassword, updatePassword, resetPassword, getUserDetails, getAllUsers, upadateUserRole, deleteUser, viewUserDatail, giveFeedback, viewFeedback, updateUserProfile } = require("../controllers/userController");
+const { registerUser, loginUser, logout, forgotPassword, updatePassword, resetPassword, getUserDetails, getAllUsers, upadateUserRole, deleteUser, viewUserDatail, giveFeedback, viewFeedback, updateUserProfile, questionData } = require("../controllers/userController");
 const { isAuthenticatedUser, authorizeRoles } = require("../middleware/auth");
 
 const router = express.Router();
 
 router.route("/register").post(registerUser)
+router.route("/question/:id").put(isAuthenticatedUser,questionData)
 router.route("/login").post(loginUser)
 router.route("/logout").get(logout)
 router.route("/forgot").post(forgotPassword)

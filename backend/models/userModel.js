@@ -54,19 +54,18 @@ const userSchema = mongoose.Schema({
     },
     artist: {
         type: String,
-        required: true
+    },
+    meal: {
+        type: String,
     },
     music: {
         type: String,
-        required: true
     },
     food: {
         type: String,
-        required: true
     },
     activity: {
         type: String,
-        required: true
     },
     role: {
         type: String,

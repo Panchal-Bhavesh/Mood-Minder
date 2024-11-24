@@ -48,7 +48,7 @@ const Q3 = () => {
                                     <input
                                         type="radio"
                                         name="status"
-                                        value="nonveg"
+                                        value="non-veg"
                                         onChange={(e) => setStatus(e.target.value)}
                                     />
                                     Non-Veg

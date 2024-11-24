@@ -95,11 +95,12 @@ export const getFoodAction = () => {
         }
     }
 }
-export const getActivityAction = () => {
+
+export const activityFuncAction = () => {
     return async (dispatch) => {
         try {
             dispatch({ type: GET_MUSIC_REQUEST });
-            const { data } = await axios.get(`/api/v1/activiy`);
+            const { data } = await axios.get(`/api/v1/activityfunc`);
             dispatch({ type: GET_MUSIC_SUCCESS, payload: data });
         }
         catch(error){

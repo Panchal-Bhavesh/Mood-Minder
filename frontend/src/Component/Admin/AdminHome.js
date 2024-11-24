@@ -1,162 +1,176 @@
-import React, { Fragment, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import MetaData from "../Layout/MetaData";
 import Loader from "../Layout/Loader/Loader";
 import Sidebar from "./Sidebar";
-import { Chart, ArcElement, Tooltip, Legend, Title, PieController } from 'chart.js';
+import { Bar } from "react-chartjs-2";
+import { useSelector, useDispatch } from "react-redux";
 import "./AdminHome.css";
+import {
+    Chart as ChartJS,
+    CategoryScale,
+    LinearScale,
+    BarElement,
+    Title,
+    Tooltip,
+    Legend,
+} from "chart.js";
+import { allFeedbackaction, clearErrors } from "../../actions/userAction";
+import { useAlert } from "react-alert";
 
-Chart.register(ArcElement, Tooltip, Legend, Title, PieController);
+// Register Chart.js components
+ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend);
 
 const AdminHome = () => {
-    // const loading = useSelector((state) => state.user);
-    const loading = '';
+    const dispatch = useDispatch();
+    const alert = useAlert();
+
+    const [loading, setLoading] = useState(true); // Loading state
+    const [chartData, setChartData] = useState({
+        labels: ["0", "1", "2", "3", "4", "5"], // Default chart labels
+        datasets: [
+            {
+                label: "Number of Users",
+                data: [0, 0, 0, 0, 0, 0], // Default data with zero values
+                backgroundColor: [
+                    "#ff6384",
+                    "#36a2eb",
+                    "#cc65fe",
+                    "#ffce56",
+                    "#8bc34a",
+                    "#ff9800",
+                ],
+            },
+        ],
+    });
+    const [averageRating, setAverageRating] = useState(0);
+    const [totalUsers, setTotalUsers] = useState(0);
+
+    // Bar chart options for vertical bars and size adjustment
+    const chartOptions = {
+        responsive: true,
+        maintainAspectRatio: false, // Prevents the chart from being stretched
+        plugins: {
+            legend: {
+                display: true,
+                position: "top",
+            },
+            title: {
+                display: true,
+                text: "User Ratings Distribution",
+            },
+        },
+        scales: {
+            x: {
+                title: {
+                    display: true,
+                    text: "Ratings",
+                },
+            },
+            y: {
+                beginAtZero: true,
+                title: {
+                    display: true,
+                    text: "Number of Users",
+                },
+            },
+        },
+    };
+
+    // Destructure state from Redux
+    const { loading: sloading, error, feedbacks } = useSelector(
+        (state) => state.allFeedback
+    );
 
     useEffect(() => {
-        const ctx1 = document.getElementById('foodChart').getContext('2d');
-        new Chart(ctx1, {
-            type: 'pie',
-            data: {
-                labels: ['Pizza', 'Sushi', 'Burger', 'Tacos'],
-                datasets: [{
-                    label: 'Food Preferences',
-                    data: [30, 25, 20, 25],
-                    backgroundColor: [
-                        'rgba(255, 99, 132, 0.2)',
-                        'rgba(54, 162, 235, 0.2)',
-                        'rgba(255, 206, 86, 0.2)',
-                        'rgba(75, 192, 192, 0.2)',
-                    ],
-                    borderColor: [
-                        'rgba(255, 99, 132, 1)',
-                        'rgba(54, 162, 235, 1)',
-                        'rgba(255, 206, 86, 1)',
-                        'rgba(75, 192, 192, 1)',
-                    ],
-                    borderWidth: 1
-                }]
-            },
-            options: {
-                responsive: true,
-                plugins: {
-                    legend: {
-                        position: 'top',
-                    },
-                    title: {
-                        display: true,
-                        text: 'Food Preferences'
-                    }
-                }
-            }
-        });
+        if (error) {
+            alert.error(error);
+            dispatch(clearErrors());
+        }
 
-        const ctx2 = document.getElementById('musicChart').getContext('2d');
-        new Chart(ctx2, {
-            type: 'pie',
-            data: {
-                labels: ['Pop', 'Rock', 'Hip Hop', 'Jazz'],
-                datasets: [{
-                    label: 'Music Preferences',
-                    data: [40, 25, 20, 15],
-                    backgroundColor: [
-                        'rgba(255, 159, 64, 0.2)',
-                        'rgba(153, 102, 255, 0.2)',
-                        'rgba(255, 99, 132, 0.2)',
-                        'rgba(54, 162, 235, 0.2)',
-                    ],
-                    borderColor: [
-                        'rgba(255, 159, 64, 1)',
-                        'rgba(153, 102, 255, 1)',
-                        'rgba(255, 99, 132, 1)',
-                        'rgba(54, 162, 235, 1)',
-                    ],
-                    borderWidth: 1
-                }]
-            },
-            options: {
-                responsive: true,
-                plugins: {
-                    legend: {
-                        position: 'top',
-                    },
-                    title: {
-                        display: true,
-                        text: 'Music Preferences'
-                    }
-                }
-            }
-        });
+        if (!feedbacks.length) {
+            dispatch(allFeedbackaction());
+        }
 
-        const ctx3 = document.getElementById('activityChart').getContext('2d');
-        new Chart(ctx3, {
-            type: 'pie',
-            data: {
-                labels: ['Indoor', 'Outdoor', 'Sports', 'Arts'],
-                datasets: [{
-                    label: 'Activity Preferences',
-                    data: [35, 30, 20, 15],
-                    backgroundColor: [
-                        'rgba(255, 99, 132, 0.2)',
-                        'rgba(54, 162, 235, 0.2)',
-                        'rgba(255, 206, 86, 0.2)',
-                        'rgba(75, 192, 192, 0.2)',
-                    ],
-                    borderColor: [
-                        'rgba(255, 99, 132, 1)',
-                        'rgba(54, 162, 235, 1)',
-                        'rgba(255, 206, 86, 1)',
-                        'rgba(75, 192, 192, 1)',
-                    ],
-                    borderWidth: 1
-                }]
-            },
-            options: {
-                responsive: true,
-                plugins: {
-                    legend: {
-                        position: 'top',
-                    },
-                    title: {
-                        display: true,
-                        text: 'Activity Preferences'
-                    }
+        if (feedbacks && Array.isArray(feedbacks) && feedbacks.length > 0) {
+            const ratingsCount = [0, 0, 0, 0, 0, 0]; // Ratings count for 0-5
+
+            feedbacks.forEach((feedback) => {
+                if (feedback.rating >= 0 && feedback.rating <= 5) {
+                    ratingsCount[feedback.rating]++;
                 }
-            }
-        });
-    }, []);
+            });
+
+            const totalFeedbackCount = feedbacks.length;
+            const averageRatingCalc = (
+                feedbacks.reduce((acc, feedback) => acc + feedback.rating, 0) /
+                totalFeedbackCount
+            ).toFixed(1);
+
+            setTotalUsers(totalFeedbackCount);
+            setAverageRating(averageRatingCalc);
+
+            setChartData({
+                labels: ["0", "1", "2", "3", "4", "5"], // Ratings from 0 to 5
+                datasets: [
+                    {
+                        label: "Number of Users",
+                        data: ratingsCount,
+                        backgroundColor: [
+                            "#ff6384",
+                            "#36a2eb",
+                            "#cc65fe",
+                            "#ffce56",
+                            "#8bc34a",
+                            "#ff9800",
+                        ],
+                    },
+                ],
+            });
+
+            setLoading(false); // Stop loading when data is ready
+        } else if (feedbacks) {
+            setLoading(false); // No feedbacks, stop loading
+        }
+    }, [feedbacks, dispatch, alert, error]);
 
     return (
-        <Fragment>
+        <>
             <MetaData title="Admin Home" />
-            {
-                loading ? <Loader /> : (
-                    <Fragment>
-                        <Sidebar />
-                        <div className="admincontent">
-                            <div className="chartheader">
-                                <div className="vr_chart_line1"></div>
-                                <h2 className='charth'>Dash<span className="chart-text">board</span></h2>
-                                <div className="vr_chart_line2"></div>
+            {loading ? (
+                <Loader /> // Loader while data is being processed
+            ) : (
+                <>
+                    <Sidebar />
+                    <div className="admincontent">
+                        <div className="chartheader">
+                            <div className="vr_chart_line1"></div>
+                            <h2 className="charth">
+                                Dash<span className="chart-text">board</span>
+                            </h2>
+                            <div className="vr_chart_line2"></div>
+                        </div>
+
+                        {/* Bar Chart */}
+                        <div className="dashboard-chart" style={{ height: "300px", width: "500px" }}>
+                            <Bar data={chartData} options={chartOptions} />
+                        </div>
+
+                        {/* Stats Section */}
+                        <div className="dashboard-stats">
+                            <div className="stat-box">
+                                <h4>Avg User Rating</h4>
+                                <p>{averageRating}</p>
                             </div>
-                            <div className="chart-container">
-                                <div className="chart">
-                                    <h4>Food Chart</h4>
-                                    <canvas id="foodChart"></canvas>
-                                </div>
-                                <div className="chart">
-                                    <h4>Music Chart</h4>
-                                    <canvas id="musicChart"></canvas>
-                                </div>
-                                <div className="chart">
-                                    <h4>Activity Chart</h4>
-                                    <canvas id="activityChart"></canvas>
-                                </div>
+                            <div className="stat-box">
+                                <h4>No of Users</h4>
+                                <p>{totalUsers}</p>
                             </div>
                         </div>
-                    </Fragment>
-                )
-            }
-        </Fragment>
+                    </div>
+                </>
+            )}
+        </>
     );
-}
+};
 
 export default AdminHome;

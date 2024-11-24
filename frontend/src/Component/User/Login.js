@@ -21,7 +21,7 @@ const Login = ({ history }) => {
         e.preventDefault();
         console.log('Form Submitted');
         dispatch(loginAction(loginEmail, loginPassword));
-        
+
     };
 
     useEffect(() => {
@@ -32,6 +32,11 @@ const Login = ({ history }) => {
 
         if (isAuthenticated) {
             alert.success("Logged In Successfully");
+
+            // Increment login count in localStorage
+            // const loginCount = parseInt(localStorage.getItem("loginCount")) || 0;
+            // localStorage.setItem("loginCount", loginCount + 1);
+
             history.push("/account");
         }
     }, [dispatch, error, alert, history, isAuthenticated]);

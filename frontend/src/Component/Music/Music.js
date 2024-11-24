@@ -1,7 +1,7 @@
 import React, { Fragment, useEffect, useState } from 'react';
 import axios from 'axios';
 import { useDispatch, useSelector } from 'react-redux';
-import { getSongRecommendations, getMusicAction } from '../../actions/reccoAction';
+import { getSongRecommendations, getMusicAction, setReccommendations } from '../../actions/reccoAction';
 import MetaData from '../Layout/MetaData';
 import { useAlert } from 'react-alert';
 import MusicCard from './MusicCard';
@@ -74,8 +74,19 @@ const Music = () => {
             console.log("Requesting song recommendations...");
             dispatch(getSongRecommendations(user_music, user_artist, weatherData.weather[0].main));
         }
+
     }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations]);
 
+    useEffect(() => {
+        updateRecommendations();
+    }, [recommendations, music]);
+
+    const updateRecommendations = () => {
+        if (recommendations?.recommendations?.length && music?.length) {
+            dispatch(setReccommendations(recommendations.recommendations, music));
+        }
+        
+    };
     return (
         <Fragment>
             {loading || music_loading || reccoloading ? <ReccoLoader /> : (

@@ -13,21 +13,19 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    margin-top: 30px;
-    margin-left: 250px;
+    margin-top:30px;
+    margin-bottom: 20px;
 }
 
 .charth {
     font-size: 1.5rem;
     font-weight: 700;
-    /* position: absolute;
-    left: 700px;
-    margin-top: 50px; */
 }
 
 .charth .chart-text {
     color: var(--primary-color);
 }
+
 
 .vr_chart_line1 {
     width: 280px;
@@ -35,9 +33,6 @@
     background-color: #000000;
     opacity: 0.2;
     margin-right: 5px;
-    /* position: relative;
-    left: 410px;
-    top: 70px; */
 }
 
 .vr_chart_line2 {
@@ -46,39 +41,48 @@
     background-color: #000000;
     opacity: 0.2;
     margin-left: 5px;
-    /* position: relative;
-    left: 840px;
-    top: 70px; */
 }
 
-.chart-container {
-    /* position: absolute; */
-    /* left: 350px; */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    justify-self: center;
-    flex-wrap: wrap;
-    /* left: 10px; */
-    width: 1100px;
-    margin-top: 30px;
-    background-color: white;
-    border-radius: 25px;
+/* Bar Chart */
+.dashboard-chart {
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
     padding: 20px;
-    margin-left: 280px;
 }
 
-.chart {
-    width: 350px;
-    padding: 15px;
-}
-
-.chart h4 {
-    margin-bottom: 10px;
-    display: flex;
+/* Stats Section */
+.dashboard-stats {
+    /* display: flex; */
     justify-content: center;
+    margin-top: 20px;
+    gap: 20px;
+    position: absolute;
+    right: 300px;
+    top: 270px;
 }
 
-canvas[Attributes ] {
-    aspect-ratio: auto 658 / 658;
+.stat-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 200px;
+    margin-bottom: 45px;
+}
+
+.stat-box h4 {
+    color: #495057;
+    margin-bottom: 10px;
+}
+
+.stat-box p {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #007bff;
+    padding-left: 62px;
 }

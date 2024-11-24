@@ -3,7 +3,7 @@ import thunk from "redux-thunk"
 import {composeWithDevTools} from "redux-devtools-extension"
 import { allFeedbacksReducer, allUsersReducer, forgetpasswordReducer, newFeedbackReducer, profileReducer, userDetailsReducer, userReducer } from "./reducers/userReducer"
 import { activityAlterReducer, activityDetailsReducer, activityReducer, newActivityReducer } from "./reducers/activityReducer"
-import { socketReducer, reccoActivityReducer, reccoFoodReducer, reccoMusicReducer, MusicReducer, FoodReducer, ActivityReducer}  from "./reducers/reccoReducer"
+import { socketReducer, reccoActivityReducer, reccoFoodReducer, reccoMusicReducer, MusicReducer, FoodReducer, ActivityReducer, sendReccoReducer}  from "./reducers/reccoReducer"
 
 const reducer = combineReducers({
     user: userReducer,
@@ -23,7 +23,8 @@ const reducer = combineReducers({
     reccoMusic: reccoMusicReducer,
     music: MusicReducer,
     food: FoodReducer,
-    activityData: ActivityReducer
+    activityData: ActivityReducer,
+    sendRecc: sendReccoReducer
 })  
 
 let initialState = {}

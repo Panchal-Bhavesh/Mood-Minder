@@ -2,175 +2,291 @@ import React, { useEffect, useState } from "react";
 import MetaData from "../Layout/MetaData";
 import Loader from "../Layout/Loader/Loader";
 import Sidebar from "./Sidebar";
-import { Bar } from "react-chartjs-2";
+import { Bar, Pie } from "react-chartjs-2";
 import { useSelector, useDispatch } from "react-redux";
 import "./AdminHome.css";
 import {
-    Chart as ChartJS,
-    CategoryScale,
-    LinearScale,
-    BarElement,
-    Title,
-    Tooltip,
-    Legend,
+  Chart as ChartJS,
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend,
+  ArcElement,
 } from "chart.js";
-import { allFeedbackaction, clearErrors } from "../../actions/userAction";
+
+import { allFeedbackaction, clearErrors, listUsersAction } from "../../actions/userAction";
 import { useAlert } from "react-alert";
 
 // Register Chart.js components
-ChartJS.register(CategoryScale, LinearScale, BarElement, Title, Tooltip, Legend);
+ChartJS.register(
+  CategoryScale,
+  LinearScale,
+  BarElement,
+  Title,
+  Tooltip,
+  Legend,
+  ArcElement
+);
 
 const AdminHome = () => {
-    const dispatch = useDispatch();
-    const alert = useAlert();
+  const dispatch = useDispatch();
+  const alert = useAlert();
 
-    const [loading, setLoading] = useState(true); // Loading state
-    const [chartData, setChartData] = useState({
-        labels: ["0", "1", "2", "3", "4", "5"], // Default chart labels
-        datasets: [
-            {
-                label: "Number of Users",
-                data: [0, 0, 0, 0, 0, 0], // Default data with zero values
-                backgroundColor: [
-                    "#ff6384",
-                    "#36a2eb",
-                    "#cc65fe",
-                    "#ffce56",
-                    "#8bc34a",
-                    "#ff9800",
-                ],
-            },
+  const [loading, setLoading] = useState(true); // Loading state
+  const [chartData, setChartData] = useState({
+    labels: ["1", "2", "3", "4", "5"], // Default chart labels
+    datasets: [
+      {
+        label: "Number of Users",
+        data: [0, 0, 0, 0, 0], // Default data with zero values
+        backgroundColor: [
+          "#ff6384",
+          "#36a2eb",
+          "#cc65fe",
+          "#ffce56",
+          "#8bc34a",
+          "#ff9800",
         ],
-    });
-    const [averageRating, setAverageRating] = useState(0);
-    const [totalUsers, setTotalUsers] = useState(0);
+      },
+    ],
+  });
 
-    // Bar chart options for vertical bars and size adjustment
-    const chartOptions = {
-        responsive: true,
-        maintainAspectRatio: false, // Prevents the chart from being stretched
-        plugins: {
-            legend: {
-                display: true,
-                position: "top",
-            },
-            title: {
-                display: true,
-                text: "User Ratings Distribution",
-            },
+  const [averageRating, setAverageRating] = useState(0);
+  const [totalUsers, setTotalUsers] = useState(0);
+
+  const [ageChartData, setAgeChartData] = useState({
+    labels: ["0-18","18-24", "25-34", "35-44", "45-54", "55+"], // Age groups
+    datasets: [
+      {
+        label: "Users Distribution by Age Group",
+        data: [0, 0, 0, 0, 0, 0], // Default data
+        backgroundColor: [
+          "#ff9800",  
+          "#ff6384",
+          "#36a2eb",
+          "#cc65fe",
+          "#ffce56",
+          "#8bc34a",
+        ],
+      },
+    ],
+  });
+
+  const {
+    loading: sloading,
+    error,
+    feedbacks,
+  } = useSelector((state) => state.allFeedback);
+
+  const { users } = useSelector((state) => state.users);
+
+  // Bar chart options for vertical bars and size adjustment
+  const chartOptions = {
+    responsive: true,
+    maintainAspectRatio: false, // Prevents the chart from being stretched
+    indexAxis: "y",
+    plugins: {
+      legend: {
+        display: true,
+        position: "top",
+      },
+      title: {
+        display: true,
+        text: "User Ratings Distribution",
+      },
+    },
+    scales: {
+      x: {
+        beginAtZero: true,
+        title: {
+          display: true,
+          text: "Number of Users",
         },
-        scales: {
-            x: {
-                title: {
-                    display: true,
-                    text: "Ratings",
-                },
-            },
-            y: {
-                beginAtZero: true,
-                title: {
-                    display: true,
-                    text: "Number of Users",
-                },
-            },
+        ticks: {
+          callback: function (value) {
+            return Number.isInteger(value) ? value : null;
+          },
+          stepSize: 1,
         },
-    };
+      },
+      y: {
+        title: {
+          display: true,
+          text: "Ratings",
+        },
+      },
+    },
+  };
 
-    // Destructure state from Redux
-    const { loading: sloading, error, feedbacks } = useSelector(
-        (state) => state.allFeedback
-    );
+  const calculateAge = (dob) => {
+    const birthDate = new Date(dob);
+    const today = new Date();
+    let age = today.getFullYear() - birthDate.getFullYear();
+    const month = today.getMonth();
+    if (
+      month < birthDate.getMonth() ||
+      (month === birthDate.getMonth() && today.getDate() < birthDate.getDate())
+    ) {
+      age--;
+    }
+    return age;
+  };
 
-    useEffect(() => {
-        if (error) {
-            alert.error(error);
-            dispatch(clearErrors());
+  useEffect(() => {
+    if (error) {
+      alert.error(error);
+      dispatch(clearErrors());
+    }
+
+    if (!feedbacks.length) {
+      dispatch(allFeedbackaction());
+    }
+
+    if(!users.length) {
+        dispatch(listUsersAction());
+    }
+    if (feedbacks && Array.isArray(feedbacks) && feedbacks.length > 0) {
+      const ratingsCount = [0, 0, 0, 0, 0]; // Ratings count for 1-5
+
+      feedbacks.forEach((feedback) => {
+        if (feedback.rating >= 1 && feedback.rating <= 5) {
+          ratingsCount[feedback.rating - 1]++;
         }
+      });
 
-        if (!feedbacks.length) {
-            dispatch(allFeedbackaction());
-        }
+      const totalFeedbackCount = feedbacks.filter(
+        (feedback) => feedback.rating >= 1 && feedback.rating <= 5
+      ).length; // Count feedbacks with ratings 1-5
+      const averageRatingCalc = (
+        feedbacks
+          .filter((feedback) => feedback.rating >= 1 && feedback.rating <= 5)
+          .reduce((acc, feedback) => acc + feedback.rating, 0) /
+        totalFeedbackCount
+      ).toFixed(1);
 
-        if (feedbacks && Array.isArray(feedbacks) && feedbacks.length > 0) {
-            const ratingsCount = [0, 0, 0, 0, 0, 0]; // Ratings count for 0-5
+      setTotalUsers(totalFeedbackCount);
+      setAverageRating(averageRatingCalc);
 
-            feedbacks.forEach((feedback) => {
-                if (feedback.rating >= 0 && feedback.rating <= 5) {
-                    ratingsCount[feedback.rating]++;
-                }
-            });
+      setChartData({
+        labels: ["1", "2", "3", "4", "5"], // Ratings from 1 to 5
+        datasets: [
+          {
+            label: "Number of Users",
+            data: ratingsCount,
+            backgroundColor: [
+              "#ff6384",
+              "#36a2eb",
+              "#cc65fe",
+              "#ffce56",
+              "#8bc34a",
+              "#ff9800",
+            ],
+          },
+        ],
+      });
+    }
+    // else if (feedbacks) {
+    //    setLoading(false); // No feedbacks, stop loading
+    //}
 
-            const totalFeedbackCount = feedbacks.length;
-            const averageRatingCalc = (
-                feedbacks.reduce((acc, feedback) => acc + feedback.rating, 0) /
-                totalFeedbackCount
-            ).toFixed(1);
+    if (users && Array.isArray(users) && users.length > 0) {
+      const ageGroups = [0, 0, 0, 0, 0, 0]; // Count for age groups: 18-24, 25-34, 35-44, 45-54, 55+
+      users.forEach((user) => {
+        const age = calculateAge(user.dob);
+        if(age > 0 && age < 18) ageGroups[5]++;
+        else if (age >= 18 && age <= 24) ageGroups[0]++;
+        else if (age >= 25 && age <= 34) ageGroups[1]++;
+        else if (age >= 35 && age <= 44) ageGroups[2]++;
+        else if (age >= 45 && age <= 54) ageGroups[3]++;
+        else if (age >= 55) ageGroups[4]++;
+      });
 
-            setTotalUsers(totalFeedbackCount);
-            setAverageRating(averageRatingCalc);
 
-            setChartData({
-                labels: ["0", "1", "2", "3", "4", "5"], // Ratings from 0 to 5
-                datasets: [
-                    {
-                        label: "Number of Users",
-                        data: ratingsCount,
-                        backgroundColor: [
-                            "#ff6384",
-                            "#36a2eb",
-                            "#cc65fe",
-                            "#ffce56",
-                            "#8bc34a",
-                            "#ff9800",
-                        ],
-                    },
-                ],
-            });
+      setAgeChartData({
+        labels: ["0-18","18-24", "25-34", "35-44", "45-54", "55+"],
+        datasets: [
+          {
+            label: "Users Distribution by Age Group",
+            data: ageGroups,
+            backgroundColor: [
+              "#ff9800",
+              "#ff6384",
+              "#36a2eb",
+              "#cc65fe",
+              "#ffce56",
+              "#8bc34a",
+            ],
+          },
+        ],
+      });
+    }
+    setLoading(false);
+  }, [feedbacks, users, dispatch, alert, error]);
 
-            setLoading(false); // Stop loading when data is ready
-        } else if (feedbacks) {
-            setLoading(false); // No feedbacks, stop loading
-        }
-    }, [feedbacks, dispatch, alert, error]);
-
-    return (
+  return (
+    <>
+      <MetaData title="Admin Home" />
+      {loading ? (
+        <Loader /> // Loader while data is being processed
+      ) : (
         <>
-            <MetaData title="Admin Home" />
-            {loading ? (
-                <Loader /> // Loader while data is being processed
-            ) : (
-                <>
-                    <Sidebar />
-                    <div className="admincontent">
-                        <div className="chartheader">
-                            <div className="vr_chart_line1"></div>
-                            <h2 className="charth">
-                                Dash<span className="chart-text">board</span>
-                            </h2>
-                            <div className="vr_chart_line2"></div>
-                        </div>
+          <Sidebar />
+          <div className="admincontent">
+            <div className="chartheader">
+              <div className="vr_chart_line1"></div>
+              <h2 className="charth">
+                Dash<span className="chart-text">board</span>
+              </h2>
+              <div className="vr_chart_line2"></div>
+            </div>
 
-                        {/* Bar Chart */}
-                        <div className="dashboard-chart" style={{ height: "300px", width: "500px" }}>
-                            <Bar data={chartData} options={chartOptions} />
-                        </div>
+            {/* Bar Chart */}
+            <div
+              className="dashboard-chart"
+              style={{ height: "500px", width: "800px" }}
+            >
+              <Bar data={chartData} options={chartOptions} />
+            </div>
 
-                        {/* Stats Section */}
-                        <div className="dashboard-stats">
-                            <div className="stat-box">
-                                <h4>Avg User Rating</h4>
-                                <p>{averageRating}</p>
-                            </div>
-                            <div className="stat-box">
-                                <h4>No of Users</h4>
-                                <p>{totalUsers}</p>
-                            </div>
-                        </div>
-                    </div>
-                </>
-            )}
+            {/* Pie Chart for Age Group Distribution */}
+            <div
+              className="dashboard-chart"
+              style={{ height: "400px", width: "800px" }}
+            >
+              <Pie
+                data={ageChartData}
+                options={{
+                  responsive: true,
+                  plugins: {
+                    legend: {
+                      position: "top",
+                    },
+                    title: {
+                      display: true,
+                      text: "User Age Group Distribution",
+                    },
+                  },
+                }}
+              />
+            </div>
+            {/* Stats Section */}
+            <div className="dashboard-stats">
+              <div className="stat-box">
+                <h4>Avg User Rating</h4>
+                <p>{averageRating}</p>
+              </div>
+              <div className="stat-box">
+                <h4>No of Users</h4>
+                <p>{totalUsers}</p>
+              </div>
+            </div>
+          </div>
         </>
-    );
+      )}
+    </>
+  );
 };
 
 export default AdminHome;

@@ -1,7 +1,11 @@
 const { spawn } = require('child_process');
 const fs = require('fs');
+const { console } = require('inspector');
 const Papa = require('papaparse');
- 
+const RecommendationMetric = require('../models/reccoModel');
+const catchAsyncErrors = require('../middleware/catchAsyncErrors');
+const sendToken = require('../utils/jwtToken');
+
 exports.getRecommendation = (req, res) => {   
     const { activity, weather } = req.body;
   
@@ -146,3 +150,40 @@ exports.getActivityDataFunc = (req,res) => {
 
       });
 }
+
+exports.getMetrics = catchAsyncErrors(async (req, res) => {
+    
+    console.log("Request received at /send/recommendations");
+    console.log("Request Body:", req.body);
+    next();
+    
+        const { tp,fp,fn,reccommendations } = req.body;
+    
+        console.log(tp,fp,fn,reccommendations);
+    
+        if(tp === undefined || fp === undefined || fn === undefined || reccommendations === undefined) {
+            res.status(400).json({ success: false, message: 'Invalid request' });
+        }
+    
+        const accuracy = (tp + fn) / (tp + fp + fn + tp);
+        const precision = tp / (tp + fp);
+        const recall = tp / (tp + fn);
+        const f1Score = 2 * (precision * recall) / (precision + recall);
+    
+        console.log(accuracy,precision,recall,f1Score);
+        console.log(tp,fp,fn);
+
+        const recommendationMetric = await RecommendationMetric.create({
+            date: new Date(),
+            precision,
+            f1Score,
+            accuracy,
+            recall,
+            tp,
+            fp,
+            fn,
+        });
+    
+        sendToken(recommendationMetric,201,res);
+    }
+)

@@ -1,0 +1,27 @@
+.food-details {
+    text-align: center;
+    padding: 20px;
+}
+
+.food-details h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.food-details p {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+.food-details button {
+    padding: 10px 20px;
+    background-color: #FF6347;
+    border: none;
+    color: white;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.food-details button:hover {
+    background-color: #FF4500;
+}

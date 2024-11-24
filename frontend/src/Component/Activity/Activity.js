@@ -20,7 +20,14 @@ const Activity = () => {
      const { activities, error, loading: acloading } = useSelector((state) => state.activities);
      const { user } = useSelector((state) => state.user);
  
-    const user_activity = "Indoor"
+     const capitalize = (str) => {
+        if (typeof str !== 'string') return '';
+        return str.charAt(0).toUpperCase() + str.slice(1).toLowerCase();
+    };
+
+    let user_activity = (user && user.activity) ? user.activity : "Indoor"
+    user_activity = capitalize(user_activity); 
+    console.log(user_activity);
 
     const [weatherData, setWeatherData] = useState(null);
     const [loading, setLoading] = useState(true);
@@ -68,12 +75,12 @@ const Activity = () => {
         // }
 
 
-        if(!activities?.length){
+        if(!activities?.length){ 
             dispatch(listActivityAction());
         }
 
         if (weatherData && weatherData.weather && weatherData.weather[0] && !hasRequestedRecommendations) {
-            setHasRequestedRecommendations(true);  // Prevent multiple requests
+            setHasRequestedRecommendations(true);
             dispatch(getRecommendations(user_activity, weatherData.weather[0].main));
         }
 

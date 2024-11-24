@@ -33,9 +33,9 @@ exports.getRecommendation = (req, res) => {
 };
     
 exports.getFoodRecommendation = (req, res) => {
-    const { diet, course } = req.body;
-    console.log(diet, course);
-    const pythonProcess = spawn('python', ['reccofood.py', diet, course]);
+    const { diet, course, weather } = req.body;
+    console.log(diet, course, weather); 
+    const pythonProcess = spawn('python', ['reccofood.py', diet, course, weather]);
 
     pythonProcess.stdout.on('data', (data) => {
         const output = data.toString().trim();
@@ -121,15 +121,15 @@ exports.getFood = (req,res) => {
           dynamicTyping: true,
         });
       
-        console.log(results.data);
+        console.log(results.data);  
         const result = results.data
         res.status(201).json(result);
 
       });
 }
-
+  
 exports.getActivity = (req,res) => {
-    fs.readFile(`${__dirname}/csv/activity_final.csv`, 'utf8', (err, data) => {
+    fs.readFile(`${__dirname}/csv/activity_final_csv.csv`, 'utf8', (err, data) => {
         if (err) {
           console.error('Error reading the file', err);
           return;

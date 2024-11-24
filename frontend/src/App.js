@@ -3,7 +3,7 @@ import axios from 'axios';
 import { useEffect, useState } from 'react';
 import { BrowserRouter as Router, Route, Switch, Redirect } from 'react-router-dom';
 import { useSelector } from 'react-redux';
-
+ 
 import { loadUserAction } from './actions/userAction';
 import Header from './Component/Layout/Header';
 import UserOptions from './Component/Layout/UserOptions';
@@ -27,7 +27,6 @@ import store from './Store';
 import UpdateActivity from './Component/Admin/activity/UpdateActivity';
 import ViewActivity from './Component/Admin/activity/ViewActivity';
 import FeedbackAll from './Component/Admin/feedback/FeedbackAll';
-import AddFeedback from './Component/Feedback/AddFeedback';
 import CreateFeedback from './Component/Feedback/CreateFeedback';
 import Question1 from './Component/User/Q1';
 import Question2 from './Component/User/Q2';
@@ -37,6 +36,7 @@ import Activity from './Component/Activity/Activity';
 import Food from './Component/Food/Food';
 import Music from './Component/Music/Music';
 import Weather from './Component/Recco/Weather';
+import FoodDetails from './Component/Food/FoodDetails';
 
 function App() {
 
@@ -69,7 +69,6 @@ function App() {
                 <ProtectedRoute exact path="/admin/user/view/:id" component={ViewUser} isAdmin={true} />
                 <ProtectedRoute exact path="/admin/feedback/all" component={FeedbackAll} isAdmin={true} />
                 <Route exact path="/feed" component={CreateFeedback} />
-                <ProtectedRoute exact path="/f" component={AddFeedback} />
                 <Route exact path="/q1" component={Question1} />
                 <Route exact path="/q2" component={Question2} />
                 <Route exact path="/q3" component={Question3} />
@@ -77,6 +76,7 @@ function App() {
                 <Route exact path="/view/:id" component={ViewUser} />
                 <Route exact path="/activity" component={Activity} />
                 <Route exact path="/food" component={Food} />
+                <Route exact path="/food/:name" component={FoodDetails} />
                 <Route exact path="/music" component={Music} />
                 <ProtectedRoute exact path="/account" component={Account} />
                 <Route exact path="/login" component={Login} />

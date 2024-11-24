@@ -25,7 +25,7 @@ export const getRecommendations = (activity, weather) => {
     };
 };
 
-export const getFoodRecommendations = (diet, course) => {
+export const getFoodRecommendations = (diet, course, weather) => {
     return async (dispatch) => {
         dispatch({ type: GET_FOOD_RECOMMENDATIONS });
 
@@ -35,7 +35,7 @@ export const getFoodRecommendations = (diet, course) => {
                 headers: {
                     'Content-Type': 'application/json'
                 },
-                body: JSON.stringify({ diet, course })
+                body: JSON.stringify({ diet, course, weather })
             });
             const data = await response.json();
             console.log('Data received:', data);

@@ -1,13 +1,23 @@
 // src/reducers/socketReducer.js
 import { GET_FOOD_RECOMMENDATIONS_FAILURE, GET_FOOD_RECOMMENDATIONS_SUCCESS, GET_MUSIC_FAIL, GET_MUSIC_RECOMMENDATIONS, GET_MUSIC_RECOMMENDATIONS_FAILURE, GET_MUSIC_RECOMMENDATIONS_SUCCESS, GET_MUSIC_REQUEST, GET_MUSIC_SUCCESS, SOCKET_CONNECT, SOCKET_DISCONNECT } from "../constants/reccoConstants";
-import { GET_RECOMMENDATIONS, GET_RECOMMENDATIONS_SUCCESS, GET_RECOMMENDATIONS_FAILURE, GET_FOOD_RECOMMENDATIONS } from '../constants/reccoConstants';
-const initialState = {
+import { GET_RECOMMENDATIONS, GET_RECOMMENDATIONS_SUCCESS, GET_RECOMMENDATIONS_FAILURE, GET_FOOD_RECOMMENDATIONS ,SEND_RECCOMMENDATIONS_FAIL, SEND_RECCOMMENDATIONS_REQUEST, SEND_RECCOMMENDATIONS_SUCCESS} from '../constants/reccoConstants';const initialState = {
     loading: false,
     recommendations: [], // Ensure this is an array
     error: null
 };
 
-
+export const sendReccoReducer = (state = initialState, action) => {
+    switch (action.type) {
+        case SEND_RECCOMMENDATIONS_REQUEST:
+            return { ...state, loading: true, error: null };
+        case SEND_RECCOMMENDATIONS_SUCCESS:
+            return { ...state, loading: false, data: action.payload || {} };
+        case SEND_RECCOMMENDATIONS_FAIL:
+            return { ...state, loading: false, error: action.payload };
+        default:
+            return state;
+    }
+}
 export const reccoActivityReducer = (state = initialState, action) => {
     switch (action.type) {
         case GET_RECOMMENDATIONS:

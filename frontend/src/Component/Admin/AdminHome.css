@@ -15,11 +15,14 @@
     justify-content: center;
     margin-top:30px;
     margin-bottom: 20px;
+    margin-left: 250px;
 }
 
 .charth {
     font-size: 1.5rem;
     font-weight: 700;
+    align-items: center;
+    margin-bottom: 10px;
 }
 
 .charth .chart-text {
@@ -46,13 +49,13 @@
 /* Bar Chart */
 .dashboard-chart {
     margin: 20px auto;
-    width: 80%;
-    max-width: 800px;
+    width: 100%;
+    max-width: 1200px;
     background: white;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
     border-radius: 10px;
     padding: 20px;
-    
+    margin-left: 495px;
 }
 
 /* Stats Section */
@@ -62,8 +65,8 @@
     margin-top: 20px;
     gap: 20px;
     position: absolute;
-    right: 300px;
-    top: 270px;
+    right: 40px;
+    top: 270px; 
 }
 
 .stat-box {

@@ -1,11 +1,11 @@
 import React, { Fragment, useState } from 'react';
 import "./Q1.css";
 
-import punjabi from "../../images/punjabi.png";
-import international from "../../images/international.png";
-import gujrati from "../../images/gujrati.png";
-import marathi from "../../images/marathi.png";
-import bangali from "../../images/bangoli.png";
+import calm from "../../images/q1_calm.jpg";
+import energetic from "../../images/q1_Energetic.jpg";
+import happy from "../../images/q1_happy.jpg";
+import motivational from "../../images/q1_Motivational.jpg";
+import romentic from "../../images/q1_romentic.jpg";
 
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
 import { useAlert } from "react-alert";
@@ -19,11 +19,11 @@ const Q1 = () => {
     const [selectedMusic, setSelectedMusic] = useState([]);
 
     const musicGenres = [
-        { id: "Calm", label: "Calm", image: punjabi, backgroundColor: "green" },
-        { id: "Motivational", label: "Motivational", image: international, backgroundColor: "blue" },
-        { id: "Happy", label: "Happy", image: gujrati , backgroundColor: "red" },
-        { id: "Romantic", label: "Romantic", image: marathi, backgroundColor: "yellow" },
-        { id: "Energetic", label: "Energetic", image: bangali, backgroundColor: "orange" },
+        { id: "Calm", label: "Calm", image: calm, backgroundColor: "darkseagreen "},
+        { id: "Motivational", label: "Motivational", image: energetic, backgroundColor: "darksalmon" },
+        { id: "Happy", label: "Happy", image: happy , backgroundColor: "deepskyblue" },
+        { id: "Romantic", label: "Romantic", image: motivational, backgroundColor: "hotpink" },
+        { id: "Energetic", label: "Energetic", image: romentic, backgroundColor: "mediumpurple" },
     ];
 
     const toggleMusicSelection = (id) => {

@@ -1,27 +1,51 @@
 .food-details {
-    text-align: center;
+    margin-top: 3rem;
+    background: #ffffff;
+    border-radius: 25px;
+    box-shadow: 0 4px 20px 0 rgba(0, 0, 0, 0.1);
     padding: 20px;
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin: auto;
+    margin-top: 60px;
 }
 
 .food-details h1 {
     font-size: 2em;
-    margin-bottom: 10px;
+    margin: 20px 0 20px 0;
 }
 
 .food-details p {
     font-size: 1.2em;
-    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.food-details div p b {
+    margin-right: 7px;
+}
+
+.food-details a {
+    text-decoration: none;
+    align-items: center;
 }
 
 .food-details button {
-    padding: 10px 20px;
-    background-color: #FF6347;
+    border-radius: 50px;
+    display: flex;
+    width: fit-content;
     border: none;
+    background-color: var(--primary-color);
     color: white;
-    font-size: 1.2em;
+    padding: 6px 50px;
     cursor: pointer;
+    margin-top: 10px;
 }
 
 .food-details button:hover {
-    background-color: #FF4500;
+    background-color: #647afb;
+    text-decoration: none;
 }

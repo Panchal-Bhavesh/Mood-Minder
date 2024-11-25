@@ -6,7 +6,7 @@ import { getFoodAction, getFoodRecommendations } from '../../actions/reccoAction
 import MetaData from '../Layout/MetaData';
 import { useAlert } from 'react-alert';
 import FoodCard from './FoodCard';
-import './FoodCard.css'
+import './Food.css'
 import ReccoLoader from '../Layout/Loader/ReccoLoader';
 const Food = () => {
     const dispatch = useDispatch();

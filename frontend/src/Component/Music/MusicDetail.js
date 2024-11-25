@@ -15,8 +15,10 @@ const MusicDetails = () => {
         <div className="music-details">
             <h1>{music.Song_Name}</h1>
             <img src={music.Links} alt={music.Song_Name} height={300} />
-            <p>Artist: {music.Artist}</p>
-            <p>Genre: {music.Genre}</p>
+            <div>
+                <p><b>Artist:</b> {music.Artist}</p>
+                <p><b>Genre:</b> {music.Genre}</p>
+            </div>
             
             <a 
                 href={`https://www.youtube.com/results?search_query=${encodeURIComponent(music.Song_Name + ' song')}`} 

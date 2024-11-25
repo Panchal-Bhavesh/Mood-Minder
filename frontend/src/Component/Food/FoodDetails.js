@@ -18,11 +18,13 @@ const FoodDetails = () => {
         <div className="food-details">
             <h1>{food.Food_Name}</h1>
             <img src={food.Links} alt={food.Food_Name} height={300} />
-            <p>Ingredients: {food.Ingredients}</p>
-            <p>Diet: {food.Diet}</p>
-            <p>Course: {food.Course}</p>
-            <p>Popularity: {food.Popularity}</p>
-
+            <div>
+                <p><b>Ingredients:</b> {food.Ingredients}</p>
+                <p><b>Diet:</b> {food.Diet}</p>
+                <p><b>Course:</b> {food.Course}</p>
+                <p><b>Popularity:</b> {food.Popularity}</p>
+            </div>
+            
             <h2>Find the best recipe videos for {food.Food_Name}</h2>
             <a 
                 href={`https://www.youtube.com/results?search_query=${encodeURIComponent(food.Food_Name + ' recipe')}`} 
@@ -30,6 +32,7 @@ const FoodDetails = () => {
                 rel="noopener noreferrer"
             >
                 <button>Click to View Recipe Videos</button>
+            </a>    
 
                 <h2>Order {food.Food_Name} from Zomato</h2>
             <a 
@@ -38,7 +41,7 @@ const FoodDetails = () => {
                 rel="noopener noreferrer"
             >
                 <button>Order from Zomato</button>
-            </a>
+            
             </a>
         </div>
     );

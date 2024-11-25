@@ -17,11 +17,11 @@ const Q3_1 = () => {
     const [selectedArtists, setSelectedArtists] = useState([]);
 
     const artists = [
-        { id: "Main Course", image: artist1, backgroundColor: "seagreen" },
-        { id: "Dessert", image: artist2, backgroundColor: "royalblue" },
-        { id: "Snack", image: artist3, backgroundColor: "red" },
-        { id: "Starter", image: artist4, backgroundColor: "blue" },
-        { id: "Breakfast", image: artist5, backgroundColor: "Gold" }
+        { id: "Main Course", label:"Main Course", image: artist1, backgroundColor: "mediumorchid" },
+        { id: "Dessert", label:"Dessert", image: artist2, backgroundColor: "peru" },
+        { id: "Snack", label:"Snack", image: artist3, backgroundColor: "mediumseagreen" },
+        { id: "Starter", label:"Starter", image: artist4, backgroundColor: "moccasin" },
+        { id: "Breakfast", label:"Breakfast", image: artist5, backgroundColor: "paleturquoise" }
     ];
 
     // Function to toggle artist selection
@@ -59,6 +59,7 @@ const Q3_1 = () => {
                             onClick={() => toggleArtistSelection(artist.id)}
                         >
                             <img src={artist.image} alt={artist.id} />
+                            <span>{artist.label}</span>
                         </div>
                     ))}
                 </div>

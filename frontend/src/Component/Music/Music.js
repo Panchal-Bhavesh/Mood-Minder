@@ -4,7 +4,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { getSongRecommendations, getMusicAction, setReccommendations } from '../../actions/reccoAction';import MetaData from '../Layout/MetaData';
 import { useAlert } from 'react-alert';
 import MusicCard from './MusicCard';
-import "./MusicCard.css";
+import "./Music.css";
 import ReccoLoader from '../Layout/Loader/ReccoLoader';
 
 const Music = () => {

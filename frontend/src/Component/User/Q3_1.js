@@ -3,11 +3,11 @@ import './Q3_1.css';
 import { useHistory } from 'react-router-dom/cjs/react-router-dom.min';
 import { useAlert } from "react-alert";
 
-import artist1 from "../../images/Neha_Kakkar-removebg-preview.png";
-import artist2 from "../../images/kumarsanu-removebg-preview.png";
-import artist3 from "../../images/sonunigam-removebg-preview.png";
-import artist4 from "../../images/uditnarayan-removebg-preview.png";
-import artist5 from "../../images/shreyaghosal-removebg-preview.png";
+import MainCourse from "../../images/maincourse.jpg";
+import Dessert from "../../images/Dessert.jpg";
+import Snack from "../../images/Snack.jpg";
+import Starter from "../../images/Starter.jpg";
+import Breakfast from "../../images/Breakfast.jpg";
 
 const Q3_1 = () => {
 
@@ -17,11 +17,11 @@ const Q3_1 = () => {
     const [selectedArtists, setSelectedArtists] = useState([]);
 
     const artists = [
-        { id: "Main Course", label:"Main Course", image: artist1, backgroundColor: "mediumorchid" },
-        { id: "Dessert", label:"Dessert", image: artist2, backgroundColor: "peru" },
-        { id: "Snack", label:"Snack", image: artist3, backgroundColor: "mediumseagreen" },
-        { id: "Starter", label:"Starter", image: artist4, backgroundColor: "moccasin" },
-        { id: "Breakfast", label:"Breakfast", image: artist5, backgroundColor: "paleturquoise" }
+        { id: "Main Course", label:"Main Course", image: MainCourse, backgroundColor: "mediumorchid" },
+        { id: "Dessert", label:"Dessert", image: Dessert, backgroundColor: "peru" },
+        { id: "Snack", label:"Snack", image: Snack, backgroundColor: "mediumseagreen" },
+        { id: "Starter", label:"Starter", image: Starter, backgroundColor: "moccasin" },
+        { id: "Breakfast", label:"Breakfast", image: Breakfast, backgroundColor: "paleturquoise" }
     ];
 
     // Function to toggle artist selection

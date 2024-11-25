@@ -12,7 +12,7 @@
     flex-direction: column;
     margin: auto;
     margin-top: 60px;
-}   
+}
 
 .question {
     font-size: 1.7em;
@@ -43,9 +43,10 @@
 }
 
 .music-option img {
-    border-radius: 8px;
+    border-radius: 100px;
     height: 150px;
     width: 80%;
+    
 }
 
 .music-option span {

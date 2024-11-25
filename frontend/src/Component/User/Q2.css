@@ -48,11 +48,18 @@
 .music-optionss2 {
     display: flex;
     flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+}
+
+.music-optionss2 span {
+    margin-right: 10px;
+    margin-left: 40px;
 }
 
 .music-options2 {
     border-radius: 40px;
-    margin: 10px;
+    margin: 20px;
     padding: 10px;
     text-align: center;
     width: 40%;

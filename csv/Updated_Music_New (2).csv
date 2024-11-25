@@ -1,0 +1,227 @@
+Song_ID,Song_Name,Artist,Genre,Mood,Weather_Condition,Popularity,Links
+1,Namo Namo,Papon,Bollywood,Calm,clear sky,80,https://www.shazam.com/mkimage/image/thumb/Music122/v4/88/a7/26/88a726c0-4a25-9e88-c21e-f8377a08a964/8718857679868.png/1275x1275bb-60.webp
+2,Channa Mereya,Atif Aslam,Romantic,Calm,few clouds,91,https://c.saavncdn.com/103/Channa-Mereya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+3,Tera Ban Jaunga,Sonu Nigam,Rock,Energetic,scattered clouds,99,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+4,Jeene Laga Hoon,Lata Mangeshkar,Rock,Romantic,broken clouds,94,https://i.scdn.co/image/ab67616d0000b2739ca6c8941d918f92885acee8
+5,Tujhe Kitna Chahne Lage,Mohit Chauhan,Bollywood,Energetic,shower rain,82,https://upload.wikimedia.org/wikipedia/en/4/45/Tujhe_Kitna_Chahne_Lage_song.jpg
+6,Tera Ban Jaunga,Harshdeep Kaur,Rock,Energetic,Rain,75,https://www.hinditracks.in/wp-content/uploads/2019/06/tera-ban-jaunga.jpg
+7,Khairiyat,Kavita Krishnamurthy,Friendship,Energetic,Thunderstorm,78,https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgstxT18HuvX4CiQQwM1mCSwbooOgHU8tDAl26p01WJhya5jiTfBXjw0-tqxZGqk8xkuXGmurNL86BYxwM1gr2SCZrnkxcFjbyY_ZQCsOZoMqgXJqh0i1iof7OikLRMG_g3IfMQ2Q7kF5VvxjbfvIJRgssB9dZiRl8Fwk6_MzQSjGf42hPekF_97ON9/s640/Khairiyat_Pucho_Lyrics.jpg
+8,Hasi Ban Gaye,Siddharth Mahadevan,Rock,Happy,Snow,85,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+9,Ve Maahi,Yasser Desai,Romantic,Happy,Mist,91,https://m.media-amazon.com/images/M/MV5BNzQwMGRlNjEtMjViMi00OWE1LTkwNDEtYjQwOWY0M2UwODYxXkEyXkFqcGc@._V1_.jpg
+10,Tum Hi Ho,Mohit Chauhan,Rock,Energetic,thunderstorm with light rain,84,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+11,Chaiyya Chaiyya,Kailash Kher,Romantic,Energetic,thunderstorm with rain,88,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bf/95/e9/bf95e998-e800-dd31-8772-6bd7ecef2df1/cover.jpg/1200x1200bf-60.jpg
+12,Akh Lad Jaave,Sunidhi Chauhan,Rock,Energetic,thunderstorm with heavy rain,94,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+13,Teri Mitti,Neha Bhasin,Rock,Romantic,light thunderstorm,95,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+14,Hasi Ban Gaye,Benny Dayal,Friendship,Romantic,Thunderstorm,96,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+15,Teri Mitti,Neha Kakkar,Romantic,Energetic,heavy thunderstorm,86,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+16,Suno Aisha,Lata Mangeshkar,Romantic,Calm,ragged thunderstorm,90,https://c.saavncdn.com/542/Aisha-Hindi-2010-20190603134712-500x500.jpg
+17,Tera Yaar Hoon Main,Neha Bhasin,Romantic,Motivational,thunderstorm with light drizzle,92,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+18,Pal,Neha Bhasin,Bollywood,Energetic,thunderstorm with drizzle,80,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg
+19,Jab Tak,Amit Trivedi,Rock,Energetic,thunderstorm with heavy drizzle,80,https://c-fa.cdn.smule.com/rs-s79/arr/e9/e5/5e46f54e-e7a5-4dbd-9a88-b13abcdef6e6.jpg
+20,Badtameez Dil,Kumar Sanu,Friendship,Calm,light intensity drizzle,78,https://i1.sndcdn.com/artworks-000045073956-bkfrf8-t500x500.jpg
+21,Teri Mitti,Atif Aslam,Dance,Romantic,Drizzle,86,https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a6/26/67/a62667ab-ea22-e001-f033-d0c0f84d924e/840780180864.png/600x600bf-60.jpg
+22,Sakhiyaan,Yasser Desai,Bollywood,Romantic,heavy intensity drizzle,98,https://c.saavncdn.com/714/Sakhiyaan-Punjabi-2018-20240815044246-500x500.jpg
+23,Thodi Jagah,Siddharth Mahadevan,Rock,Energetic,light intensity drizzle rain,99,https://i.ytimg.com/vi/r46kyA9LlIU/sddefault.jpg
+24,Tera Hone Laga Hoon,Siddharth Mahadevan,Rock,Energetic,drizzle rain,91,https://i.ytimg.com/vi/ll9t6pN3FUg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLACRyiWmOwm5d548QYvQhcHWPCTVQ
+25,Raanjhanaa,Priya Saraiya,Rock,Romantic,heavy intensity drizzle rain,87,https://www.hinditracks.in/wp-content/uploads/2013/07/raanjhanaa.jpg
+26,Tera Hone Laga Hoon,Badshah,Dance,Energetic,shower rain and drizzle,91,https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/800x800cc.jpg
+27,Sakhiyaan,Jubin Nautiyal,Bollywood,Calm,heavy shower rain and drizzle,81,https://c.saavncdn.com/714/Sakhiyaan-Punjabi-2018-20240815044246-500x500.jpg
+28,Genda Phool,Lata Mangeshkar,Bollywood,Calm,shower drizzle,100,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+29,Thodi Jagah,Shreya Ghoshal,Bollywood,Happy,light rain,77,https://a10.gaanacdn.com/gn_img/song/01A3mrWNQX/A3mgz1NjbN/size_m_1571647214.jpg
+30,Tera Hone Laga Hoon,Priya Saraiya,Bollywood,Romantic,moderate rain,92,https://i.scdn.co/image/ab67616d0000b2737993433dcc3c81f8232ce37e
+31,Hawa Hawai,Siddharth Mahadevan,Romantic,Romantic,heavy intensity rain,93,https://a10.gaanacdn.com/gn_img/song/ZaP374RWDy/P37j44jvKD/size_m_1516002879.webp
+32,Dil Dhadakne Do,Shankar Mahadevan,Friendship,Happy,very heavy rain,95,"https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-47654596/47654596.jpg"
+33,Tera Yaar Hoon Main,Lata Mangeshkar,Rock,Energetic,extreme rain,77,https://i1.sndcdn.com/artworks-000359813853-wq37oe-t500x500.jpg
+34,Kyon,Shankar Mahadevan,Friendship,Calm,freezing rain,86,https://a10.gaanacdn.com/gn_img/song/YoEWlwa3zX/EWl1xJkzbz/size_m_1690532363.jpg
+35,Kyon,Kavita Krishnamurthy,Bollywood,Happy,light intensity shower rain,89,https://a10.gaanacdn.com/gn_img/song/YoEWlwa3zX/EWl1xJkzbz/size_m_1690532363.jpg
+36,Hawa Hawai,Badshah,Bollywood,Happy,heavy intensity shower rain,81,https://a10.gaanacdn.com/gn_img/song/ZaP374RWDy/P37j44jvKD/size_m_1516002879.webp
+37,Badtameez Dil,Papon,Rock,Motivational,ragged shower rain,80,https://downloads4djs.co.in/wp-content/uploads/2022/09/BADTAMEEZ-DIL.jpg
+38,Ae Dil Hai Mushkil,Shankar Mahadevan,Bollywood,Calm,light snow,91,https://c.saavncdn.com/793/Ae-Dil-Hai-Mushkil-Title-Track-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+39,Bulleya,Sonu Nigam,Dance,Calm,Snow,93,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+40,Teri Mitti,Neha Bhasin,Dance,Romantic,heavy snow,93,https://i.scdn.co/image/ab67616d0000b273c52f8fa71462756487990ed4
+41,Pal,Jubin Nautiyal,Romantic,Motivational,Sleet,93,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg
+42,Kyon,Benny Dayal,Rock,Energetic,light shower sleet,87,https://a10.gaanacdn.com/gn_img/song/YoEWlwa3zX/EWl1xJkzbz/size_m_1690532363.jpg
+43,Dil Dhadakne Do,Kumar Sanu,Bollywood,Motivational,shower sleet,90,https://stat4.bollywoodhungama.in/wp-content/uploads/2016/05/427915722.jpg
+44,Tujhe Kitna Chahne Lage,Mohit Chauhan,Bollywood,Calm,Snow,87,https://i1.sndcdn.com/artworks-000544557441-uhhzbw-t500x500.jpg
+45,Main Rahoon Ya Na Rahoon,Sunidhi Chauhan,Dance,Energetic,Rain,90,https://c.saavncdn.com/395/Main-Rahoon-Ya-Na-Rahoon-Hindi-2015-500x500.jpg
+46,Tera Yaar Hoon Main,Shankar Mahadevan,Bollywood,Romantic,light shower snow,84,https://i1.sndcdn.com/artworks-000359813853-wq37oe-t500x500.jpg
+47,Shayad,Benny Dayal,Rock,Energetic,shower snow,98,https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/8a/c6/9d8ac667-9857-5794-0a57-b81ebb23aae4/886448257929.jpg/800x800cc.jpg
+48,Khuda Jaane,Amit Trivedi,Bollywood,Calm,heavy shower snow,95,https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f7/b3/71/f7b37100-01f4-fc27-e1cc-7b98c8bf5375/KK-Cover.jpg/600x600bf-60.jpg
+49,Illegal Weapon 2.0,Papon,Bollywood,Calm,Mist,77,https://i1.sndcdn.com/artworks-000662598613-w0kcti-t500x500.jpg
+50,Kabira,Sonu Nigam,Romantic,Romantic,mist,77,https://i.ytimg.com/vi/umOYdDsapok/maxresdefault.jpg
+51,Tera Yaar Hoon Main,Kumar Sanu,Bollywood,Happy,Smoke,91,https://i1.sndcdn.com/artworks-000359813853-wq37oe-t500x500.jpg
+52,Tera Ban Jaunga,Shankar Mahadevan,Friendship,Calm,Haze,80,https://www.hinditracks.in/wp-content/uploads/2019/06/tera-ban-jaunga.jpg
+53,Tum Jo Aaye,Sunidhi Chauhan,Romantic,Happy,Dust,94,https://i1.sndcdn.com/artworks-000350170422-babn22-t500x500.jpg
+54,Phir Bhi Tumko Chahunga,Arijit Singh,Friendship,Happy,Fog,81,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+55,Raabta,Badshah,Friendship,Calm,Sand,99,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/83/b4/9b83b42b-0716-95cf-60f3-701ec9464ada/8902894359023_cover.jpg/1200x1200bf-60.jpg
+56,Bulleya,Siddharth Mahadevan,Dance,Romantic,Rain,80,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+57,Mile Ho Tum,Sunidhi Chauhan,Romantic,Happy,Ash,95,https://i.ytimg.com/vi/WRjzq4HZk08/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGDogWChlMA8=&rs=AOn4CLBj5eYW7LJFONUNW7FVydoXIXMSMg
+58,Ghungroo,Benny Dayal,Bollywood,Romantic,Squall,99,https://i.scdn.co/image/ab67616d0000b273281650a8e8c5d04658d31ac1
+59,Thodi Jagah,Papon,Dance,Calm,tornado,99,https://a10.gaanacdn.com/gn_img/song/01A3mrWNQX/A3mgz1NjbN/size_m_1571647214.jpg
+60,Badtameez Dil,Amit Trivedi,Bollywood,Romantic,Clear,94,https://downloads4djs.co.in/wp-content/uploads/2022/09/BADTAMEEZ-DIL.jpg
+61,Badtameez Dil,Sunidhi Chauhan,Friendship,Energetic,Clouds,89,https://downloads4djs.co.in/wp-content/uploads/2022/09/BADTAMEEZ-DIL.jpg
+62,Phir Bhi Tumko Chahunga,Sunidhi Chauhan,Bollywood,Energetic,Mist,87,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+63,Hasi Ban Gaye,Amit Trivedi,Dance,Motivational,Smoke,77,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+64,Bekhayali,Siddharth Mahadevan,Rock,Energetic,Haze,88,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+65,Ve Maahi,Kavita Krishnamurthy,Friendship,Calm,Dust,97,https://m.media-amazon.com/images/M/MV5BNzQwMGRlNjEtMjViMi00OWE1LTkwNDEtYjQwOWY0M2UwODYxXkEyXkFqcGc@._V1_.jpg
+66,Chaiyya Chaiyya,Harshdeep Kaur,Friendship,Motivational,Rain,95,https://i.ytimg.com/vi/UNv9T_IM86g/maxresdefault.jpg
+67,Agar Tum Saath Ho,Priya Saraiya,Romantic,Calm,Sand,92,https://i1.sndcdn.com/artworks-000303931926-nnu1oy-t500x500.jpg
+68,Galliyan,Lata Mangeshkar,Romantic,Calm,Dust,80,https://gp1.wac.edgecastcdn.net/802892/http_public_production/photos/images/18945615/original/resize:661x600/crop:x0y57w720h540/aspect:1.0/hash:1464315866/1402504845_353743xcitefun-ek-villain-galliyan-song31.jpg?1464315866
+69,Bulleya,Kailash Kher,Bollywood,Motivational,Ash,90,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+70,Pal,Lata Mangeshkar,Dance,Calm,Squall,84,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg
+71,Chaiyya Chaiyya,Harshdeep Kaur,Romantic,Energetic,tornado,99,https://i.ytimg.com/vi/UNv9T_IM86g/maxresdefault.jpg
+72,Galliyan,Papon,Friendship,Romantic,Clear,81,https://gp1.wac.edgecastcdn.net/802892/http_public_production/photos/images/18945615/original/resize:661x600/crop:x0y57w720h540/aspect:1.0/hash:1464315866/1402504845_353743xcitefun-ek-villain-galliyan-song31.jpg?1464315866
+73,Tum Mile,Amit Trivedi,Romantic,Energetic,Clouds,86,https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/1c/e4/6b1ce45a-6350-d999-3172-47c3951bd57b/884977348316.jpg/1200x1200bb.jpg
+74,Genda Phool,Sonu Nigam,Dance,Happy,mist,89,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+75,Ghungroo,Atif Aslam,Friendship,Romantic,Smoke,88,https://i.scdn.co/image/ab67616d0000b273281650a8e8c5d04658d31ac1
+76,Pal,Sunidhi Chauhan,Romantic,Energetic,haze,87,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg
+77,Jeene Laga Hoon,Shreya Ghoshal,Romantic,Energetic,dust,99,https://atifaslammania.wordpress.com/wp-content/uploads/2013/05/atif-aslam-shreya-ghoshal-jeene-laga-hoon.jpg
+78,Sun Saathiya,Sunidhi Chauhan,Dance,Calm,Fog,76,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9PtmbWneiFDKsr0LRT_Z5-C0dtb1yB2kTDQ&s
+79,Ghungroo,A. R. Rahman,Friendship,Happy,sand,99,https://i.scdn.co/image/ab67616d0000b273281650a8e8c5d04658d31ac1
+80,Hasi Ban Gaye,Shankar Mahadevan,Bollywood,Calm,Dust,87,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+81,Qaafirana,Papon,Dance,Motivational,volcanic ash,82,https://m.media-amazon.com/images/M/MV5BNTNlMWJkYmItMGE1Ni00OGY2LTgwMjQtYWUzZWQ4MGQwNmJlXkEyXkFqcGc@._V1_.jpg
+82,Shayad,Benny Dayal,Bollywood,Calm,squalls,80,https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/8a/c6/9d8ac667-9857-5794-0a57-b81ebb23aae4/886448257929.jpg/800x800cc.jpg
+83,Bekhayali,Mohit Chauhan,Rock,Motivational,Tornado,81,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+84,Mile Ho Tum,Sonu Nigam,Bollywood,Happy,clear sky,89,https://i.ytimg.com/vi/WRjzq4HZk08/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGDogWChlMA8=&rs=AOn4CLBj5eYW7LJFONUNW7FVydoXIXMSMg
+85,Hasi Ban Gaye,Kavita Krishnamurthy,Bollywood,Energetic,Clouds,90,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+86,Raabta,Kailash Kher,Friendship,Motivational,Mist,83,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/83/b4/9b83b42b-0716-95cf-60f3-701ec9464ada/8902894359023_cover.jpg/1200x1200bf-60.jpg
+87,Tera Hone Laga Hoon,Kavita Krishnamurthy,Friendship,Calm,smoke,95,https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/43/fb/d8/43fbd870-9a3b-ccd9-8866-2a2c6dc48287/8901854003792.jpg/800x800cc.jpg
+88,Hasi Ban Gaye,Kavita Krishnamurthy,Friendship,Happy,Haze,95,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+89,Hasi Ban Gaye,Arijit Singh,Bollywood,Energetic,Dust,92,https://downloads4djs.co.in/wp-content/uploads/2016/12/Hasi-Ban-Gaye-Remix-1.jpg
+90,Jai Jai Shiv Shankar,Kavita Krishnamurthy,Bollywood,Motivational,Fog,91,"https://static.toiimg.com/thumb/msid-71229806,width-1280,resizemode-4/71229806.jpg"
+91,Mile Ho Tum,Kumar Sanu,Rock,Motivational,sand,83,https://i.ytimg.com/vi/WRjzq4HZk08/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGDogWChlMA8=&rs=AOn4CLBj5eYW7LJFONUNW7FVydoXIXMSMg
+92,Zinda,Shankar Mahadevan,Dance,Motivational,Dust,76,https://c.saavncdn.com/420/Zinda-Spirit-of-India-Hindi-2013-20200715142829-500x500.jpg
+93,Zinda,Lata Mangeshkar,Rock,Motivational,Ash,77,https://c.saavncdn.com/420/Zinda-Spirit-of-India-Hindi-2013-20200715142829-500x500.jpg
+94,Khuda Jaane,Priya Saraiya,Rock,Motivational,Squall,93,https://is1-ssl.mzstatic.com/image/thumb/Music/v4/f7/b3/71/f7b37100-01f4-fc27-e1cc-7b98c8bf5375/KK-Cover.jpg/600x600bf-60.jpg
+95,Kala Chashma,Atif Aslam,Rock,Calm,Tornado,81,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+96,Kaise Hua,Sunidhi Chauhan,Friendship,Calm,Clear,89,https://c.saavncdn.com/980/Kaise-Hua-From-Kabir-Singh--Hindi-2019-20190613075009-500x500.jpg
+97,Kyon,Neha Bhasin,Rock,Romantic,Clouds,76,https://a10.gaanacdn.com/gn_img/song/YoEWlwa3zX/EWl1xJkzbz/size_m_1690532363.jpg
+98,Tum Hi Ho,Badshah,Dance,Calm,Mist,79,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+99,Genda Phool,Jubin Nautiyal,Romantic,Motivational,Smoke,100,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+100,Ghungroo,Atif Aslam,Friendship,Calm,haze,88,https://i.scdn.co/image/ab67616d0000b273281650a8e8c5d04658d31ac1
+101,Jab Tak,Amit Trivedi,Romantic,Energetic,Dust,91,https://s2.dmcdn.net/v/HO8dB1NtKAcUYQLcH/x1080
+102,Agar Tum Saath Ho,Sonu Nigam,Romantic,Motivational,Fog,97,https://i1.sndcdn.com/artworks-000303931926-nnu1oy-t500x500.jpg
+103,Phir Bhi Tumko Chahunga,Priya Saraiya,Friendship,Energetic,Sand,75,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+104,Tum Mile,Neha Bhasin,Friendship,Energetic,dust,100,https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/1c/e4/6b1ce45a-6350-d999-3172-47c3951bd57b/884977348316.jpg/1200x1200bb.jpg
+105,Tum Hi Ho,A. R. Rahman,Bollywood,Happy,Ash,95,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+106,Suno Aisha,Kumar Sanu,Rock,Calm,squalls,92,https://c.saavncdn.com/542/Aisha-Hindi-2010-20190603134712-500x500.jpg
+107,Tum Mile,Priya Saraiya,Bollywood,Romantic,tornado,97,https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6b/1c/e4/6b1ce45a-6350-d999-3172-47c3951bd57b/884977348316.jpg/1200x1200bb.jpg
+108,Dil Dhadakne Do,Arijit Singh,Rock,Energetic,clear sky,98,"https://img.etimg.com/thumb/width-1600,height-900,imgsize-188037,resizemode-75,msid-38978112/industry/media/entertainment/zoya-akhtars-multi-starrer-dil-dhadakne-do-official-poster-out.jpg"
+109,Bekhayali,Shreya Ghoshal,Dance,Happy,Clouds,96,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+110,Kaise Hua,Jubin Nautiyal,Romantic,Calm,Mist,93,https://c.saavncdn.com/980/Kaise-Hua-From-Kabir-Singh--Hindi-2019-20190613075009-500x500.jpg
+111,Suno Aisha,Lata Mangeshkar,Rock,Romantic,Smoke,97,https://c.saavncdn.com/542/Aisha-Hindi-2010-20190603134712-500x500.jpg
+112,Tera Yaar Hoon Main,Lata Mangeshkar,Friendship,Happy,Haze,82,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+113,Phir Bhi Tumko Chahunga,Neha Kakkar,Romantic,Motivational,Dust,84,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+114,Tera Yaar Hoon Main,Neha Kakkar,Romantic,Romantic,volcanic ash,80,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+115,Thodi Jagah,Badshah,Romantic,Romantic,Drizzle,99,https://i.ytimg.com/vi/r46kyA9LlIU/sddefault.jpg
+116,Hawa Hawai,Kavita Krishnamurthy,Friendship,Energetic,broken clouds,93,https://a10.gaanacdn.com/gn_img/song/ZaP374RWDy/P37j44jvKD/size_m_1516002879.webp
+117,Suno Aisha,Siddharth Mahadevan,Bollywood,Energetic,Snow,75,https://c.saavncdn.com/542/Aisha-Hindi-2010-20190603134712-500x500.jpg
+118,Tum Jo Aaye,Papon,Dance,Motivational,snow,96,https://i1.sndcdn.com/artworks-000350170422-babn22-t500x500.jpg
+119,Tera Yaar Hoon Main,Kumar Sanu,Bollywood,Calm,scattered clouds,87,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+120,Tum Hi Ho,Papon,Dance,Calm,thunderstorm,85,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+121,Tera Yaar Hoon Main,Priya Saraiya,Bollywood,Happy,broken clouds,80,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+122,Akh Lad Jaave,Kumar Sanu,Rock,Happy,few clouds,88,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+123,Sun Saathiya,Siddharth Mahadevan,Romantic,Romantic,few clouds,83,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9PtmbWneiFDKsr0LRT_Z5-C0dtb1yB2kTDQ&s
+124,Tera Ban Jaunga,Arijit Singh,Bollywood,Motivational,scattered clouds,84,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+,,,,,,,
+126,Tum Hi Ho,Kailash Kher,Bollywood,Motivational,shower rain,96,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+127,Kala Chashma,Shankar Mahadevan,Friendship,Energetic,broken clouds,90,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+125,Zinda,Kumar Sanu,Rock,Happy,broken clouds,97,https://c.saavncdn.com/420/Zinda-Spirit-of-India-Hindi-2013-20200715142829-500x500.jpg
+129,Jashn-E-Bahaaraa,Sonu Nigam,Dance,Happy,Thunderstorm,100,https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/28/41/0028413b-b395-edc4-b700-ee633e7a3eb6/886449083275.jpg/600x600bf-60.jpg
+130,Illegal Weapon 2.0,Arijit Singh,Romantic,Romantic,clear sky,98,https://i1.sndcdn.com/artworks-000662598613-w0kcti-t500x500.jpg
+131,Raabta,Harshdeep Kaur,Dance,Motivational,Sand,94,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/83/b4/9b83b42b-0716-95cf-60f3-701ec9464ada/8902894359023_cover.jpg/1200x1200bf-60.jpg
+132,Jeene Laga Hoon,Shankar Mahadevan,Rock,Motivational,Dust,92,https://i.scdn.co/image/ab67616d0000b2739ca6c8941d918f92885acee8
+133,Ve Maahi,Yasser Desai,Friendship,Romantic,Ash,99,https://m.media-amazon.com/images/M/MV5BNzQwMGRlNjEtMjViMi00OWE1LTkwNDEtYjQwOWY0M2UwODYxXkEyXkFqcGc@._V1_.jpg
+134,Tera Ban Jaunga,Sunidhi Chauhan,Friendship,Romantic,Squall,92,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+135,Chaiyya Chaiyya,Yasser Desai,Bollywood,Motivational,Tornado,83,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bf/95/e9/bf95e998-e800-dd31-8772-6bd7ecef2df1/cover.jpg/1200x1200bf-60.jpg
+136,Jeene Laga Hoon,Atif Aslam,Romantic,Energetic,Clear,100,https://i.scdn.co/image/ab67616d0000b2739ca6c8941d918f92885acee8
+137,Tera Ban Jaunga,Harshdeep Kaur,Rock,Energetic,drizzle,98,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+138,Jab Tak,Neha Kakkar,Rock,Motivational,Mist,78,https://c-fa.cdn.smule.com/rs-s79/arr/e9/e5/5e46f54e-e7a5-4dbd-9a88-b13abcdef6e6.jpg
+139,Genda Phool,Neha Bhasin,Romantic,Calm,Smoke,92,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+140,Akh Lad Jaave,Neha Kakkar,Rock,Motivational,Haze,93,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+141,Galliyan,Kavita Krishnamurthy,Romantic,Romantic,dust whirls,75,https://gp1.wac.edgecastcdn.net/802892/http_public_production/photos/images/18945615/original/resize:661x600/crop:x0y57w720h540/aspect:1.0/hash:1464315866/1402504845_353743xcitefun-ek-villain-galliyan-song31.jpg?1464315866
+142,Bulleya,Mohit Chauhan,Romantic,Happy,Ash,96,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+143,Tera Ban Jaunga,Mohit Chauhan,Bollywood,Romantic,Squall,94,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+144,Qaafirana,Sunidhi Chauhan,Bollywood,Calm,Tornado,82,https://m.media-amazon.com/images/M/MV5BNTNlMWJkYmItMGE1Ni00OGY2LTgwMjQtYWUzZWQ4MGQwNmJlXkEyXkFqcGc@._V1_.jpg
+145,Namo Namo,Amit Trivedi,Rock,Motivational,Thunderstorm,95,https://www.shazam.com/mkimage/image/thumb/Music122/v4/88/a7/26/88a726c0-4a25-9e88-c21e-f8377a08a964/8718857679868.png/1275x1275bb-60.webp
+146,Qaafirana,Kavita Krishnamurthy,Rock,Romantic,tornado,78,https://m.media-amazon.com/images/M/MV5BNTNlMWJkYmItMGE1Ni00OGY2LTgwMjQtYWUzZWQ4MGQwNmJlXkEyXkFqcGc@._V1_.jpg
+147,Ae Dil Hai Mushkil,Kumar Sanu,Bollywood,Motivational,shower rain,79,https://c.saavncdn.com/793/Ae-Dil-Hai-Mushkil-Title-Track-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+148,Kala Chashma,Badshah,Rock,Calm,broken clouds,78,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+149,Phir Bhi Tumko Chahunga,Atif Aslam,Rock,Happy,Mist,93,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+150,Akh Lad Jaave,Mohit Chauhan,Romantic,Energetic,clear sky,85,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+151,Bekhayali,Jubin Nautiyal,Bollywood,Motivational,Clear,79,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+152,Chaiyya Chaiyya,Sonu Nigam,Dance,Calm,shower rain,75,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bf/95/e9/bf95e998-e800-dd31-8772-6bd7ecef2df1/cover.jpg/1200x1200bf-60.jpg
+153,Mile Ho Tum,A. R. Rahman,Dance,Romantic,few clouds,88,https://i.ytimg.com/vi/WRjzq4HZk08/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGDogWChlMA8=&rs=AOn4CLBj5eYW7LJFONUNW7FVydoXIXMSMg
+154,Tum Hi Ho,Harshdeep Kaur,Dance,Happy,Clouds,76,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+155,Dil Dhadakne Do,Mohit Chauhan,Romantic,Motivational,scattered clouds,80,"https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-47654596/47654596.jpg"
+156,Kaise Hua,Kumar Sanu,Rock,Energetic,few clouds,79,https://c.saavncdn.com/980/Kaise-Hua-From-Kabir-Singh--Hindi-2019-20190613075009-500x500.jpg
+157,Ve Maahi,Amit Trivedi,Rock,Happy,few clouds,81,https://m.media-amazon.com/images/M/MV5BNzQwMGRlNjEtMjViMi00OWE1LTkwNDEtYjQwOWY0M2UwODYxXkEyXkFqcGc@._V1_.jpg
+158,Main Rahoon Ya Na Rahoon,Atif Aslam,Rock,Energetic,mist,98,https://c.saavncdn.com/395/Main-Rahoon-Ya-Na-Rahoon-Hindi-2015-500x500.jpg
+159,Illegal Weapon 2.0,Benny Dayal,Friendship,Energetic,Snow,83,https://i1.sndcdn.com/artworks-000662598613-w0kcti-t500x500.jpg
+160,Genda Phool,Amit Trivedi,Romantic,Energetic,mist,83,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+161,Tera Hone Laga Hoon,Kailash Kher,Rock,Romantic,few clouds,84,https://i.ytimg.com/vi/ll9t6pN3FUg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLACRyiWmOwm5d548QYvQhcHWPCTVQ
+162,Tera Hone Laga Hoon,Neha Bhasin,Dance,Motivational,mist,86,https://i.ytimg.com/vi/ll9t6pN3FUg/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLACRyiWmOwm5d548QYvQhcHWPCTVQ
+163,Badtameez Dil,Priya Saraiya,Romantic,Energetic,snow,75,https://i1.sndcdn.com/artworks-000045073956-bkfrf8-t500x500.jpg
+164,Thodi Jagah,Yasser Desai,Bollywood,Motivational,mist,79,https://i.ytimg.com/vi/r46kyA9LlIU/sddefault.jpg
+165,Jashn-E-Bahaaraa,Mohit Chauhan,Rock,Motivational,few clouds,80,https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/28/41/0028413b-b395-edc4-b700-ee633e7a3eb6/886449083275.jpg/600x600bf-60.jpg
+166,Tujhe Kitna Chahne Lage,Sonu Nigam,Dance,Happy,Mist,93,https://upload.wikimedia.org/wikipedia/en/4/45/Tujhe_Kitna_Chahne_Lage_song.jpg
+167,Teri Mitti,Shankar Mahadevan,Friendship,Motivational,few clouds,81,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+168,Sun Saathiya,Amit Trivedi,Friendship,Happy,snow,92,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9PtmbWneiFDKsr0LRT_Z5-C0dtb1yB2kTDQ&s
+169,Sun Saathiya,Arijit Singh,Bollywood,Motivational,few clouds,98,https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9PtmbWneiFDKsr0LRT_Z5-C0dtb1yB2kTDQ&s
+170,Channa Mereya,Badshah,Rock,Calm,clear sky,100,https://c.saavncdn.com/103/Channa-Mereya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+171,Kala Chashma,Jubin Nautiyal,Bollywood,Romantic,scattered clouds,87,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+172,Sakhiyaan,Neha Bhasin,Dance,Happy,Rain,86,https://c.saavncdn.com/714/Sakhiyaan-Punjabi-2018-20240815044246-500x500.jpg
+173,Bulleya,Arijit Singh,Romantic,Happy,scattered clouds,99,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+174,Agar Tum Saath Ho,Amit Trivedi,Bollywood,Energetic,few clouds,84,https://i1.sndcdn.com/artworks-000303931926-nnu1oy-t500x500.jpg
+175,Nashe Si Chadh Gayi,Amit Trivedi,Friendship,Happy,shower rain,76,https://i1.sndcdn.com/artworks-000429378651-u7jccj-t500x500.jpg
+176,Badtameez Dil,Badshah,Bollywood,Calm,snow,95,https://i1.sndcdn.com/artworks-000045073956-bkfrf8-t500x500.jpg
+177,Thodi Jagah,Harshdeep Kaur,Friendship,Energetic,few clouds,91,https://i.ytimg.com/vi/r46kyA9LlIU/sddefault.jpg
+178,Kala Chashma,Benny Dayal,Dance,Happy,broken clouds,95,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+179,Dil Dhadakne Do,Priya Saraiya,Rock,Calm,thunderstorm,94,"https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-47654596/47654596.jpg"
+180,Bekhayali,A. R. Rahman,Rock,Motivational,mist,89,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+181,Galliyan,Benny Dayal,Friendship,Happy,Mist,79,https://gp1.wac.edgecastcdn.net/802892/http_public_production/photos/images/18945615/original/resize:661x600/crop:x0y57w720h540/aspect:1.0/hash:1464315866/1402504845_353743xcitefun-ek-villain-galliyan-song31.jpg?1464315866
+182,Illegal Weapon 2.0,Atif Aslam,Dance,Romantic,clear sky,92,https://i1.sndcdn.com/artworks-000662598613-w0kcti-t500x500.jpg
+183,Tum Hi Ho,Arijit Singh,Dance,Motivational,few clouds,87,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+184,Nashe Si Chadh Gayi,Siddharth Mahadevan,Rock,Motivational,mist,97,https://i1.sndcdn.com/artworks-000429378651-u7jccj-t500x500.jpg
+185,Kala Chashma,Lata Mangeshkar,Bollywood,Calm,shower rain,92,https://s.saregama.tech/image/c/fw_485/a/fd/91/kala-chashma_1477571181.jpg
+186,Tera Yaar Hoon Main,Amit Trivedi,Rock,Motivational,broken clouds,96,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+187,Qaafirana,Priya Saraiya,Friendship,Calm,Thunderstorm,100,https://m.media-amazon.com/images/M/MV5BNTNlMWJkYmItMGE1Ni00OGY2LTgwMjQtYWUzZWQ4MGQwNmJlXkEyXkFqcGc@._V1_.jpg
+188,Agar Tum Saath Ho,Shankar Mahadevan,Rock,Calm,Clear,84,https://i1.sndcdn.com/artworks-000303931926-nnu1oy-t500x500.jpg
+189,Kabira,Kumar Sanu,Dance,Energetic,clear sky,90,https://i.ytimg.com/vi/umOYdDsapok/maxresdefault.jpg
+190,Tum Hi Ho,Papon,Dance,Calm,mist,75,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+191,Genda Phool,Sunidhi Chauhan,Friendship,Romantic,scattered clouds,96,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+192,Tera Yaar Hoon Main,Harshdeep Kaur,Romantic,Energetic,Thunderstorm,94,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+193,Bulleya,Priya Saraiya,Bollywood,Energetic,few clouds,96,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+194,Shayad,Kavita Krishnamurthy,Bollywood,Motivational,shower rain,77,https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/8a/c6/9d8ac667-9857-5794-0a57-b81ebb23aae4/886448257929.jpg/800x800cc.jpg
+195,Bekhayali,Arijit Singh,Friendship,Romantic,few clouds,81,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+196,Raabta,Neha Bhasin,Rock,Energetic,Clouds,84,https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/83/b4/9b83b42b-0716-95cf-60f3-701ec9464ada/8902894359023_cover.jpg/1200x1200bf-60.jpg
+197,Tujhe Kitna Chahne Lage,Neha Bhasin,Romantic,Romantic,broken clouds,100,https://upload.wikimedia.org/wikipedia/en/4/45/Tujhe_Kitna_Chahne_Lage_song.jpg
+198,Teri Mitti,Shankar Mahadevan,Rock,Happy,Fog,96,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+199,Phir Bhi Tumko Chahunga,A. R. Rahman,Dance,Energetic,Snow,91,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+200,Nashe Si Chadh Gayi,Lata Mangeshkar,Friendship,Energetic,thunderstorm,80,https://i1.sndcdn.com/artworks-000429378651-u7jccj-t500x500.jpg
+201,Teri Mitti,Shankar Mahadevan,Rock,Happy,Smoke,96,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+202,Dil Dhadakne Do,Shankar Mahadevan,Friendship,Happy,Smoke,95,"https://static.toiimg.com/thumb/resizemode-4,width-1280,height-720,msid-47654596/47654596.jpg"
+203,Tum Hi Ho,Arijit Singh,Dance,Motivational,Smoke,87,https://c.saavncdn.com/693/Tum-Hi-Ho-From-Aashiqui-2--English-2019-20200106215945-500x500.jpg
+204,Bekhayali,Arijit Singh,Friendship,Romantic,Smoke,81,https://c.saavncdn.com/608/Bekhayali-From-Kabir-Singh--Hindi-2019-20190524024538-500x500.jpg
+205,Bulleya,Arijit Singh,Romantic,Happy,Smoke,99,https://c.saavncdn.com/545/Bulleya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+206,Thodi Jagah,Shreya Ghoshal,Bollywood,Happy,Smoke,77,https://a10.gaanacdn.com/gn_img/song/01A3mrWNQX/A3mgz1NjbN/size_m_1571647214.jpg
+207,Jeene Laga Hoon,Shreya Ghoshal,Romantic,Energetic,Smoke,99,https://atifaslammania.wordpress.com/wp-content/uploads/2013/05/atif-aslam-shreya-ghoshal-jeene-laga-hoon.jpg
+208,Thodi Jagah,Shreya Ghoshal,Bollywood,Happy,Smoke,77,https://a10.gaanacdn.com/gn_img/song/01A3mrWNQX/A3mgz1NjbN/size_m_1571647214.jpg
+209,Teri Mitti,Neha Kakkar,Romantic,Energetic,Smoke,86,https://images.genius.com/7be8101536b645d62d75ee35f809eb05.640x640x1.jpg
+210,Tera Yaar Hoon Main,Neha Kakkar,Romantic,Romantic,Smoke,80,https://c.saavncdn.com/074/Sonu-Ke-Titu-Ki-Sweety-Hindi-2018-20180214153942-500x500.jpg
+211,Akh Lad Jaave,Neha Kakkar,Rock,Motivational,Smoke,93,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+212,Badtameez Dil,Kumar Sanu,Friendship,Calm,Smoke,78,https://i1.sndcdn.com/artworks-000045073956-bkfrf8-t500x500.jpg
+213,Kabira,Kumar Sanu,Dance,Energetic,Smoke,90,https://i.ytimg.com/vi/umOYdDsapok/maxresdefault.jpg
+214,Ae Dil Hai Mushkil,Kumar Sanu,Bollywood,Motivational,Smoke,79,https://c.saavncdn.com/793/Ae-Dil-Hai-Mushkil-Title-Track-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+215,Zinda,Kumar Sanu,Rock,Happy,Smoke,97,https://c.saavncdn.com/420/Zinda-Spirit-of-India-Hindi-2013-20200715142829-500x500.jpg
+216,Akh Lad Jaave,Kumar Sanu,Rock,Happy,Smoke,88,https://m.media-amazon.com/images/M/MV5BNDYzMDNhYjYtNTc0Mi00ZDEwLTlhZmMtY2E0Zjg2NmNjMmE3XkEyXkFqcGc@._V1_.jpg
+217,Tera Ban Jaunga,Sonu Nigam,Rock,Energetic,Smoke,99,https://c.saavncdn.com/215/Tera-Ban-Jaunga-Remix--Hindi-2020-20200407012836-500x500.jpg
+218,Tujhe Kitna Chahne Lage,Sonu Nigam,Dance,Happy,Smoke,93,https://upload.wikimedia.org/wikipedia/en/4/45/Tujhe_Kitna_Chahne_Lage_song.jpg
+219,Mile Ho Tum,Sonu Nigam,Bollywood,Happy,Smoke,89,https://i.ytimg.com/vi/WRjzq4HZk08/hq720.jpg?sqp=-oaymwE7CK4FEIIDSFryq4qpAy0IARUAAAAAGAElAADIQj0AgKJD8AEB-AH-CYAC0AWKAgwIABABGDogWChlMA8=&rs=AOn4CLBj5eYW7LJFONUNW7FVydoXIXMSMg
+220,Channa Mereya,Atif Aslam,Romantic,Calm,Smoke,91,https://c.saavncdn.com/103/Channa-Mereya-From-Ae-Dil-Hai-Mushkil-Hindi-2016-500x500.jpg
+221,Illegal Weapon 2.0,Atif Aslam,Dance,Romantic,Smoke,92,https://i1.sndcdn.com/artworks-000662598613-w0kcti-t500x500.jpg
+222,Phir Bhi Tumko Chahunga,Atif Aslam,Rock,Happy,Smoke,93,https://img.wynk.in/unsafe/200x200/filters:no_upscale():strip_exif():format(jpg)/http://s3-ap-south-1.amazonaws.com/wynk-music-cms/music/1492518399/srch_zeemusic_ZMC00493-02.jpg
+223,Ghungroo,Atif Aslam,Friendship,Romantic,Smoke,88,https://i.scdn.co/image/ab67616d0000b273281650a8e8c5d04658d31ac1
+224,Pal,Lata Mangeshkar,Dance,Calm,Smoke,84,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg
+225,Genda Phool,Lata Mangeshkar,Bollywood,Calm,Smoke,100,https://c.saavncdn.com/991/Genda-Phool-Hindi-2020-20200325120350-500x500.jpg
+226,Pal,Lata Mangeshkar,Dance,Calm,Smoke,84,https://images.genius.com/b5dcbbe01f6c062d2e6033692c9ccc79.480x480x1.jpg

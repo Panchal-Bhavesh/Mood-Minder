@@ -6,15 +6,13 @@ const connectDatabase = () => {
         .connect(
             process.env.DB_URI,
                 {
-                    useNewUrlParser:true,
+                    useNewUrlParser:true,  
                     useUnifiedTopology:true,
                     useCreateIndex:true
                 })
                 .then((data)=>{
-                    console.log(`Mongodb connected ${data.connection.host}`);
+                    console.log(`Mongodb connected ${data.connection.host}`);  
     });
 }
  
 module.exports = connectDatabase
-
-     

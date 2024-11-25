@@ -71,9 +71,10 @@ const Music = () => {
             setHasRequestedRecommendations(true); 
 
             console.log("Requesting song recommendations...");
+            console.log(user_music,user_artist, weatherData.weather[0].main)
             dispatch(getSongRecommendations(user_music, user_artist, weatherData.weather[0].main));
         }
-    }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations]);
+    }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations,]);
 
     useEffect(() => {
         updateRecommendations();

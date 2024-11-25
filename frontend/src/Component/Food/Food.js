@@ -22,7 +22,7 @@ const Food = () => {
     };
 
     let user_diet = (user && user.food) ? user.food : "Both"
-    user_diet = capitalize(user_diet);
+    // user_diet = capitalize(user_diet);
 
     //Beverage, Snack, Breakfast, Dessert, Bread, Main Course, Condiment, Starter, Side Dish.   
     let user_meal = (user && user.meal) ? user.meal : "Main Course"

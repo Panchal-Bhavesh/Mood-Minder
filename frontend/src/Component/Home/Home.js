@@ -17,7 +17,7 @@ import navlogo from "../../images/navlogo.png";
 // import img12 from "../../images/img12.png";
 // import activityg from "../../images/activity-g.png";
 import "./Home.css";
-import { useSelector } from "react-redux";
+import { useSelector } from "react-redux";  
 
 const Home = () => {
   const { isAuthenticated, user } = useSelector((state) => state.user);

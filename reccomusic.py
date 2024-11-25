@@ -81,6 +81,7 @@ def recommend_songs(music_types, weather, artists):
     else:
         # If music types are invalid, only filter by valid artists
         filtered_songs = data[data['Artist'].isin(artists)].copy()
+        #filtered_songs['Predicted_Popularity'] = model.predict(scaler.transform(filtered_songs[['Mood_encoded', 'Weather_encoded']]))
         filtered_songs['Predicted_Popularity'] = model.predict(scaler.transform(filtered_songs[['Mood_encoded', 'Weather_encoded']]))
         filtered_songs = filtered_songs.sort_values(by='Predicted_Popularity', ascending=False)
     

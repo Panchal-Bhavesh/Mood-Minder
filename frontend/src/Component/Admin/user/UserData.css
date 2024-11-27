@@ -24,10 +24,16 @@
     /* position: absolute;
     left: 700px;
     margin-top: 50px; */
+    margin: auto 0 auto 0;
 }
 
 .userdatah .userdata-text {
     color: var(--primary-color);
+    margin-left: 10px;
+}
+
+.userdatah .userdata-text1 {
+    margin-left: 10px;
 }
 
 .vr_userdata_line1 {

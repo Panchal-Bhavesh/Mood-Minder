@@ -106,14 +106,15 @@ const Q4 = ({ location }) => {
                                                     Both
                                                 </label>
                                             </div>
-
+                                        </div>
+                                        <div className='col-3Q4'>
+                                            <img src={activityque} alt="activityque" />
                                         </div>
                                     </div>
-                                    <div class="col-2Q4">
-                                        <img src={activityque} alt="activityque" /> <br />
-                                        <a href='/register'><button className="back-button4">Back</button></a>
+                                </div>
+                                <div class="col-2Q4">
+                                        <a href='/q4'><button className="back-button4">Back</button></a>
                                         <button onClick={handleSubmit}>Submit</button>
-                                    </div>
                                 </div>
                             </div>
                         </Fragment>

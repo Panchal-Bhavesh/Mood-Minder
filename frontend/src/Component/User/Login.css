@@ -52,12 +52,14 @@ body{
     font-size: 1.5rem;
     font-weight: 700;
     /* position: absolute;
-    left: 700px;
-    margin-top: 50px; */
+    left: 700px; */
+    /* margin-top: -2px;  */
+    margin: auto 0 auto 0;
 }
 
 .loginh .login-text {
     color: var(--primary-color);
+    margin-left: 10px;
 }
 
 .vr_login_line1 {

@@ -6,7 +6,7 @@
     padding: 20px;
     text-align: center;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1000px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -18,7 +18,7 @@
 .questions2 {
     font-size: 1.7em;
     margin-bottom:20px;
-    font-weight: 500;
+    font-weight: 600;
     margin-right: 52%;
 }
 
@@ -59,7 +59,7 @@
 
 .music-options2 {
     border-radius: 40px;
-    margin: 20px;
+    margin: 25px;
     padding: 10px;
     text-align: center;
     width: 40%;
@@ -82,7 +82,7 @@
 
 .music-options2.selected-artist {
     background-color: #d4edda;
-    border: 2px solid #28a745;
+    border: 3px solid #097121;
 }
 
 .back-button2 {
@@ -92,13 +92,14 @@
     color: #ffffff;
     cursor: pointer;
     font-size: 1em;
-    margin-top: 20px;
+    margin-top: 40px;
     padding: 5px 25px;
     transition: background 0.3s ease;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-    position: relative;
+    /* position: relative;
     left: -450px;
-    top: 55px;
+    top: 55px; */
+    margin-right: 700px;
 }
 
 .next-buttons2 {
@@ -108,8 +109,8 @@
     color: #ffffff;
     cursor: pointer;
     font-size: 1em;
-    margin-top: 20px;
-    margin-left: 81%;
+    /* margin-top: 20px;
+    margin-left: 81%; */
     padding: 5px 25px;
     transition: background 0.3s ease;
     box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);

@@ -138,7 +138,7 @@ const UserData = ({ history }) => {
                     <div id="usercontent">
                         <div className="userdataheader">
                             <div className="vr_userdata_line1"></div>
-                            <h2 className='userdatah'>List <span className="userdata-text">User</span> <span>Data</span></h2>
+                            <h2 className='userdatah'><span>List</span><span className="userdata-text">User</span><span className="userdata-text1">Data</span></h2>
                             <div className="vr_userdata_line2"></div>
                         </div>
                         <DataGrid

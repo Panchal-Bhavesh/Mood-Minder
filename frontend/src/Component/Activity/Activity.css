@@ -1,0 +1,48 @@
+h2 {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.activityheader {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.activityh {
+    font-size: 1.5rem;
+    font-weight: 700;
+    /* position: absolute;
+    left: 700px; */
+    /* margin-top: -2px;  */
+    margin: auto 0 auto 0;
+}
+
+.activityh .activity-text {
+    color: var(--primary-color);
+    margin-left: 10px;
+}
+
+.vr_activity_line1 {
+    width: 280px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-right: 5px;
+    /* position: relative;
+    left: 410px;
+    top: 70px; */
+}
+
+.vr_activity_line2 {
+    width: 280px;
+    height: 0.5px;
+    background-color: #000000;
+    opacity: 0.2;
+    margin-left: 5px;
+    /* position: relative;
+    left: 840px;
+    top: 70px; */
+}

@@ -20,10 +20,10 @@ const Q1 = () => {
 
     const musicGenres = [
         { id: "Calm", label: "Calm", image: calm, backgroundColor: "darkseagreen "},
-        { id: "Motivational", label: "Motivational", image: energetic, backgroundColor: "darksalmon" },
+        { id: "Motivational", label: "Motivational", image: motivational, backgroundColor: "darksalmon" },
         { id: "Happy", label: "Happy", image: happy , backgroundColor: "deepskyblue" },
-        { id: "Romantic", label: "Romantic", image: motivational, backgroundColor: "hotpink" },
-        { id: "Energetic", label: "Energetic", image: romentic, backgroundColor: "mediumpurple" },
+        { id: "Romantic", label: "Romantic", image: romentic, backgroundColor: "hotpink" },
+        { id: "Energetic", label: "Energetic", image: energetic, backgroundColor: "mediumpurple" },
     ];
 
     const toggleMusicSelection = (id) => {
@@ -66,7 +66,7 @@ const Q1 = () => {
                         </button>
                     ))}
                 </div>
-                <a href='/register'><button className="back-button">Back</button></a>
+                {/* <a href='/register'><button className="back-button">Back</button></a> */}
                 <button className="next-button" onClick={handleSubmit}>Next</button>
             </div>
         </Fragment>

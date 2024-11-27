@@ -4,7 +4,7 @@ import { useDispatch, useSelector } from "react-redux";
 import { useAlert } from "react-alert";
 import { clearErrors, listActivityAction } from "../../actions/activityAction";
 import { getRecommendations, activityFuncAction } from '../../actions/reccoAction';
-import "./ActivityCard.css"
+import "./Activity.css"
 import ActivityCard from './ActivityCard';
 import ReccoLoader from "../Layout/Loader/ReccoLoader";
 import { useState } from "react";
@@ -105,7 +105,11 @@ const Activity = () => {
             {reccoloading  || activityloading ? <ReccoLoader /> : (
                 <div>
                     <MetaData title={"Activity"} />
-                    <h2>Activity Recommendations</h2>
+                    <div className="activityheader">
+                        <div className="vr_activity_line1"></div>
+                        <h2 className='activityh'>Activity Recommendations</h2>
+                        <div className="vr_activity_line2"></div>
+                    </div>
                     <div className='container' id='container'>
                         {Array.isArray(recommendations) && recommendations.length > 0 ? (
                             recommendations.map((item, index) => (
@@ -115,7 +119,11 @@ const Activity = () => {
                             <p>No recommendations available.</p>
                         )}
                     </div>
-                    <h2>Activity</h2>
+                    <div className="activityheader">
+                        <div className="vr_activity_line1"></div>
+                        <h2 className='activityh'>Activity</h2>
+                        <div className="vr_activity_line2"></div>
+                    </div>
                     <div className='container' id='container'>
                         {Array.isArray(activity) && activity.length > 0 ? (
                             activity.map((item, index) => (

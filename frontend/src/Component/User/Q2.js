@@ -72,8 +72,10 @@ const Q2 = () => {
                         </div>
                     ))}
                 </div>
-                <a href='/register'><button className="back-button2">Back</button></a>
-                <button className="next-buttons2" onClick={handleSubmit}>Next</button>
+                <div className='q2_button'>
+                    <a href='/q1'><button className="back-button2">Back</button></a>
+                    <button className="next-buttons2" onClick={handleSubmit}>Next</button>
+                </div>
             </div>
         </Fragment>
     );

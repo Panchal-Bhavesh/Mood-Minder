@@ -42,6 +42,7 @@ exports.questionData = catchAsyncErrors(async (req, res, next) => {
         return next(new ErrorHander("User not found", 404))
     }
 
+    console.log(req.body)
     user.music = req.body.music;
     user.artist = req.body.artist;
     user.food = req.body.food;

@@ -105,12 +105,14 @@ export const loginAction = (email, password) => async (dispatch) => {
         const config = { headers: { "Content-Type": "application/json" } };
 
         const { data } = await axios.post(
-            `/api/v1/login`,
+            `/api/v1/login`,  
             { email, password },
             config
-        );
+        );   
 
         dispatch({ type: LOGIN_SUCCESS, payload: data.user });
+        const userId = data.user._id; // Extract the user ID from the response
+        sessionStorage.setItem("userId", userId); 
     } catch (error) {
         dispatch({ type: LOGIN_FAIL, payload: error.response.data.message });
     }

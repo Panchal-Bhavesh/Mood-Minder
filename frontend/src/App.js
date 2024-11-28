@@ -3,7 +3,7 @@ import axios from 'axios';
 import { useEffect, useState } from 'react';
 import { BrowserRouter as Router, Route, Switch, Redirect } from 'react-router-dom';
 import { useSelector } from 'react-redux';
- 
+
 import { loadUserAction } from './actions/userAction';
 import Header from './Component/Layout/Header';
 import UserOptions from './Component/Layout/UserOptions';
@@ -45,11 +45,14 @@ function App() {
 
     const { isAuthenticated, user } = useSelector((state) => state.user);
 
-    useEffect(() => {    
+    useEffect(() => {
         store.dispatch(loadUserAction());
     }, []);
 
     // window.addEventListener("contextmenu", (e) => e.preventDefault()); 
+
+    const proxyUrl = process.env.PROXY;
+    console.log(proxyUrl);
 
     return (
         <Router>

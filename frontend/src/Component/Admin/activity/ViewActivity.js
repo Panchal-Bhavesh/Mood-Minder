@@ -55,9 +55,9 @@ const ViewActivity = ({ match }) => {
                             </div>
                             <div className="vr_viewActivity"></div>
                             <div className="col-2_viewActivity">
-                                <p><h3>Name:</h3> {activity.name}</p>
-                                <p><h3>Type:</h3> {activity.type}</p>
-                                <p><h3>Description:</h3> {activity.description}</p>
+                                <p><h3>Name:</h3> {activity.name} {activity.Activity_Name}</p>
+                                <p><h3>Type:</h3> {activity.type} {activity.Activity_Type}</p>
+                                <p><h3>Description:</h3> {activity.description} {activity.Activity_Description}</p>
                             </div>
                         </div>
                     </div >

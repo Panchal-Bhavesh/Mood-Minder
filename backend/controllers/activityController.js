@@ -6,7 +6,7 @@ const cloudinary = require('cloudinary');
 //add activity *
 exports.createActivity = catchAsyncErrors( async (req, res, next) => {
 
-    const myCloud = await cloudinary.v2.uploader.upload(req.body.image, {
+    const myCloud = await cloudinary.v2.uploader.upload(req.body.image, {  
         folder: "activity",
         width: 150,
         crop: "scale",

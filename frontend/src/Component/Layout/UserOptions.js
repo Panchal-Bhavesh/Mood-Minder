@@ -5,6 +5,7 @@ import PersonIcon from '@material-ui/icons/Person';
 import ExitToAppIcon from '@material-ui/icons/ExitToApp';
 import PasswordIcon from '@material-ui/icons/LockOpen';
 import DashboardIcon from '@material-ui/icons/Dashboard';
+import QuestionIcon from '@material-ui/icons/QuestionAnswer';
 import { useDispatch } from "react-redux";
 import { useAlert } from "react-alert";
 import { logoutAction } from "../../actions/userAction";
@@ -21,8 +22,10 @@ const UserOptions = ({ user }) => {
 
     const options = [
         { icon: <PersonIcon />, name: "Profile", func: account },
+        { icon: <QuestionIcon/>, name: "Question", func: question},
         { icon: <PasswordIcon />, name: "Change Password", func: changePassword },
         { icon: <ExitToAppIcon />, name: "Logout", func: logout },
+        
     ];
 
     if (user?.role === "admin") {
@@ -35,6 +38,10 @@ const UserOptions = ({ user }) => {
 
     function account() {
         history.push("/account");
+    }
+
+    function question() {
+        history.push("/q1");
     }
 
     function changePassword() {

@@ -296,12 +296,9 @@ const AdminHome = () => {
           <Sidebar />
           <div className="admincontent">
             <div className="chartheader">
-              
-              <h2 className="charth">
               <div className="vr_chart_line1"></div>
-                Dash<span className="chart-text">board</span>
-                <div className="vr_chart_line2"></div>
-              </h2>
+                <h2 className="charth"><span>Dash</span><span className="chart-text">board</span></h2>
+              <div className="vr_chart_line2"></div>
             </div>
 
             {/* Bar Chart */}

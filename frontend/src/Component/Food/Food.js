@@ -96,7 +96,13 @@ const Food = () => {
             {reccoloading || foodloading ? <ReccoLoader /> : (
                 <div>
                     <MetaData title="Food Recommendations" />
-                    <h2>Food Recommendations</h2>
+
+                    <div className="foodheader">
+                        <div className="vr_food_line1"></div>
+                        <h2 className='foodh'>Food Recommendations</h2>
+                        <div className="vr_food_line2"></div>
+                    </div>
+
                     <div className='container' id='container'>
                         {Array.isArray(recommendations) && recommendations.length > 0 ? (
                             recommendations.map((item, index) => (
@@ -107,7 +113,11 @@ const Food = () => {
                             <p>No recommendations available.</p>
                         )}
                     </div> 
-                    <h2>Food</h2>
+                    <div className="foodheader">
+                        <div className="vr_food_line1"></div>
+                        <h2 className='foodh'>Food</h2>
+                        <div className="vr_food_line2"></div>
+                    </div>
                     <div className='container' id='container'>
                         {Array.isArray(food) && food.length > 0 ? (
                             food.map((item, index) => (

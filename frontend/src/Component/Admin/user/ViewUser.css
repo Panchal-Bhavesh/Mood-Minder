@@ -6,8 +6,24 @@
     margin-left: 250px;
 }
 
+
+.viewuserh {
+  font-size: 1.5rem;
+  font-weight: 700;
+  /* position: absolute;
+  left: 700px;
+  margin-top: 50px; */
+  margin: auto 0 auto 0;
+}
+
+.viewuserh .viewuser-text1 {
+  margin-left: 10px;
+}
+
+
 .viewuserh .viewuser-text {
     color: var(--primary-color);
+    margin-left: 10px;
 }
 
 .vr_viewuser_line1 {

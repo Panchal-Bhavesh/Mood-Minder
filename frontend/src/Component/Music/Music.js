@@ -76,7 +76,7 @@ const Music = () => {
         }
     }, [dispatch, alert, error, music_error, recommendations, music, weatherData, user_music, user_artist, hasRequestedRecommendations,]);
 
-    useEffect(() => {
+    useEffect(() => {   
         updateRecommendations();
     }, [recommendations, music]);
 
@@ -92,8 +92,13 @@ const Music = () => {
             {loading || music_loading || reccoloading ? <ReccoLoader /> : (
                 <div>
                     <MetaData title="Music Recommendations" />
-                    <h2>Music Recommendations</h2>
 
+                    <div className="musicheader">
+                        <div className="vr_music_line1"></div>
+                        <h2 className='musich'>Music Recommendations</h2>
+                        <div className="vr_music_line2"></div>
+                    </div>
+                    
                     <div className='container' id='container'>
                         {recommendations && recommendations.recommendations && recommendations.recommendations.length > 0 ? (
                             recommendations.recommendations.map((item, index) => (
@@ -104,7 +109,11 @@ const Music = () => {
                         )}
                     </div>
 
-                    <h2>Music</h2>
+                    <div className="musicheader">
+                        <div className="vr_music_line1"></div>
+                        <h2 className='musich'>Music</h2>
+                        <div className="vr_music_line2"></div>
+                    </div>
                     <div className='container' id='container'>
                         {Array.isArray(music) && music.length > 0 ? (
                             music.map((item, index) => (

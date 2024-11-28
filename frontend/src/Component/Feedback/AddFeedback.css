@@ -11,10 +11,12 @@
     /* position: absolute;
     left: 700px;
     margin-top: 50px; */
+    margin: auto 0 auto 0 ;
 }
 
 .addfeedbackh .addfeedback-text {
     color: var(--primary-color);
+    margin-left: 10px;
 }
 
 .vr_addfeedback_line1 {

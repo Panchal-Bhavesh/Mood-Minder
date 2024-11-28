@@ -194,7 +194,7 @@ const Register = ({ location, history }) => {
                                             onChange={registerDataChange}
                                         />
                                     </div>
-                                    <button type="submit" className="signup-btn">Next</button>
+                                    <button type="submit" className="signup-btn">Sign Up</button>
                                     <p>Already have an account? <a href="/login">Login</a></p>
                                 </div>
                                 <div className="vr_registration"></div>

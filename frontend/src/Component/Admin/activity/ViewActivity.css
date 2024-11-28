@@ -12,10 +12,12 @@
     /* position: absolute;
     left: 650px;
     margin-top: 50px; */
+    margin: auto 0 auto 0;
 }
 
 .viewActivityh .viewActivity-text {
     color: var(--primary-color);
+    margin-left: 10px;
 }
 
 .vr_viewActivity_line1 {

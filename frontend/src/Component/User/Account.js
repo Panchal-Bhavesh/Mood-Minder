@@ -40,7 +40,7 @@ const Account = () => {
                 <><MetaData title={`My Profile`} />
                     <div className="profileheader">
                         <div className="vr_profile_line1"></div>
-                        <h2 className='profileh'><span>User</span> <span className="profile-text">Profile</span></h2>
+                        <h2 className='profileh'><span >User</span> <span className="profile-text">Profile</span></h2>
                         <div className="vr_profile_line2"></div>
                     </div>
 

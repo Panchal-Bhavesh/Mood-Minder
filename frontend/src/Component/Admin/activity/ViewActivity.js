@@ -37,7 +37,7 @@ const ViewActivity = ({ match }) => {
                     <Sidebar />
                     <div className="viewActivityheader">
                         <div className="vr_viewActivity_line1"></div>
-                        <h2 className='viewActivityh'><span>View</span> <span className="viewActivity-text">Activity</span> Details</h2>
+                        <h2 className='viewActivityh'><span>Activity</span> <span className="viewActivity-text">Details</span></h2>
                         <div className="vr_viewActivity_line2"></div>
                     </div>
 

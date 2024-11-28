@@ -40,7 +40,7 @@ const ViewUser = ({ history,match }) => {
                     <Sidebar />
                     <div className="viewuserheader">
                         <div className="vr_viewuser_line1"></div>
-                        <h2 className='viewuserh'>View <span className="viewuser-text">User</span> <span>Details</span></h2>
+                        <h2 className='viewuserh'><span>View</span><span className="viewuser-text">User</span><span className="viewuser-text1">Details</span></h2>
                         <div className="vr_viewuser_line2"></div>
                     </div>
 

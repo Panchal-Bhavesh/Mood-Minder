@@ -64,15 +64,15 @@ const Q3 = () => {
                                     Both
                                 </label>
                             </div>
-
+                        </div>
+                        <div className='col-3Q3'>
+                                <img src={foodque} alt="foodques" />
                         </div>
                     </div>
-
-                    <div class="col-2Q3">
-                        <img src={foodque} alt="foodques" /> <br />
-                        <a href='/register'><button className="back-button3">Back</button></a>
-                        <button onClick={handleSubmit}>Next</button>
-                    </div>
+                </div>
+                <div class="col-2Q3">
+                    <a href='/q2'><button className="back-button3">Back</button></a>
+                    <button onClick={handleSubmit}>Next</button>
                 </div>
             </div>
         </Fragment>

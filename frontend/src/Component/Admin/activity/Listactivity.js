@@ -99,9 +99,9 @@ const Listactivity = ({ history }) => {
         activities.forEach((item) => {
             rows.push({
                 id: item._id,
-                name: item.name,
-                type: item.type,
-                description: item.description,
+                name: item.name ||item.Activity_Name ,
+                type: item.type || item.Activity_Type,
+                description: item.description || item.Activity_Description,
             });
         });
 
